@@ -1,5 +1,5 @@
 
-# GPIO SCHMITT-TRIGGER PHYSICAL UNCLONABLE FUNCTION (PUF)
+# GPIO SCHMITT-TRIGGER COMPUTATIONAL MODEL PHYSICAL UNCLONABLE FUNCTION (PUF) 
 
 > **Domain:** Hardware Security | Physical Unclonable Functions 
 ---
@@ -10,7 +10,7 @@ This project presents a research-oriented study and implementation of a GPIO-bas
 
 The proposed PUF architecture exploits the inherent electrical characteristics of GPIO interfaces and Schmitt-trigger circuitry to generate device-specific responses. By measuring and comparing oscillation periods associated with selected GPIO pins, the system generates challenge-response pairs that can be investigated for hardware identification and authentication applications.
 
-The project combines a paper-calibrated computational model, statistical evaluation, security analysis, embedded key reconstruction, and FPGA-oriented RTL development. It further investigates environmental variations, response reliability, key generation, authentication threats, and the limitations of comparison-based PUF architectures.
+The project combines calibrated computational model, statistical evaluation, security analysis, embedded key reconstruction, and FPGA-oriented RTL development. It further investigates environmental variations, response reliability, key generation, authentication threats, and the limitations of comparison-based PUF architectures.
 
 The computational study is designed to reproduce and investigate published behaviour while distinguishing experimentally supported observations from model-dependent predictions.
 
@@ -213,7 +213,7 @@ GPIO-SCHMITT-TRIGGER-PUF/
 │   ├── lineage.json
 │   ├── stage_*.json
 │   ├── figures/
-│   └── tab/
+│  
 │
 ├── tests/
 │   ├── test_core.py
