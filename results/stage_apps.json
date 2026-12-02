@@ -1,0 +1,224 @@
+{
+ "stage": "apps",
+ "profile": "full",
+ "seconds": 3.2695510387420654,
+ "schema": 3,
+ "code_hash": "c1b6490c0c07a5e0",
+ "params": {
+  "v8n": 24,
+  "val_quick": false,
+  "fleets": 200,
+  "n1m": 10,
+  "n1rounds": [
+   100,
+   1000,
+   10000
+  ],
+  "n2m": 40,
+  "n3q": false,
+  "hm_reps": 20,
+  "n4m": 10,
+  "n4G": [
+   3,
+   4,
+   5
+  ],
+  "n4t": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "n4tr": 40,
+  "n4modes": [
+   0,
+   1
+  ],
+  "n4margins": [
+   1.0,
+   2.0,
+   3.0
+  ],
+  "ncand": 4,
+  "v6n": 96,
+  "v6m": 6,
+  "v6tr": 20,
+  "kf_m": 8,
+  "kf_tr": 30,
+  "v1dev": 60,
+  "v3cases": 12,
+  "v3reps": 24,
+  "v4f": [
+   0.5,
+   0.75,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "v5f": 200,
+  "v5lr": 60,
+  "v7df": [
+   0,
+   10,
+   5,
+   3
+  ],
+  "v7q": false,
+  "a1q": 500,
+  "a1fleet": [
+   100,
+   1000
+  ],
+  "a2m": 10,
+  "a2s": 200,
+  "a3m": 10,
+  "a3tr": 60,
+  "emb": 8,
+  "n5m": 12,
+  "n5quick": false,
+  "n6quick": false,
+  "n7dev": 300,
+  "n7small": 40,
+  "n8dev": 10,
+  "n8sizes": [
+   25,
+   50,
+   100,
+   200,
+   400,
+   800,
+   1600
+  ],
+  "n8quick": false,
+  "cmdev": 6,
+  "cmquick": false,
+  "n9dev": 16,
+  "n9months": 120,
+  "n9aging": [
+   0.0,
+   1.0,
+   2.0,
+   5.0
+  ],
+  "v9quick": false
+ },
+ "versions": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "cryptography": "50.0.1",
+  "unicorn": "2.1.4",
+  "capstone": "5.0.7",
+  "sklearn": "1.9.1"
+ },
+ "python": "3.13.18",
+ "data": {
+  "a1": [
+   {
+    "fleet": 100,
+    "queries": 500,
+    "avg": 16,
+    "rank1": 1.0,
+    "genuine_mean": 0.979317463848721,
+    "genuine_min": 0.8829810901001114,
+    "impostor_mean": -0.0037090100111234715,
+    "impostor_max": 0.6649610678531702,
+    "eer": 0.0,
+    "eer_threshold": 0.665,
+    "frr_at_far0": 0.0,
+    "decidability": 7.3728575099611
+   },
+   {
+    "fleet": 1000,
+    "queries": 500,
+    "avg": 16,
+    "rank1": 1.0,
+    "genuine_mean": 0.980993993325918,
+    "genuine_min": 0.8718576195773082,
+    "impostor_mean": 0.0005013404951113516,
+    "impostor_max": 0.7850945494994437,
+    "eer": 0.0,
+    "eer_threshold": 0.786,
+    "frr_at_far0": 0.0,
+    "decidability": 7.424706795133812
+   }
+  ],
+  "a2": {
+   "devices": 10,
+   "sessions": 2000,
+   "success_rate": 1.0,
+   "failures": {
+    "reconstruct": 0,
+    "mac": 0,
+    "decrypt": 0
+   },
+   "sizes": {
+    "challenge_B": 16,
+    "device_reply_B": 48,
+    "server_reply_B": 32,
+    "telemetry_B": 60,
+    "helper_B": 99
+   },
+   "config": {
+    "mode": 0,
+    "margin": 3.0,
+    "G": 5,
+    "t": 1
+   }
+  },
+  "a3": {
+   "tau": 19,
+   "frr": 0.01,
+   "genuine_hd_median": 5.0,
+   "genuine_hd_p99": 19.00999999999999,
+   "attack": [
+    {
+     "observed_sessions": 0,
+     "observed_comparisons": 0,
+     "forge_success": 0.0,
+     "forge_hd_median": 65.0
+    },
+    {
+     "observed_sessions": 1,
+     "observed_comparisons": 128,
+     "forge_success": 0.9583333333333334,
+     "forge_hd_median": 12.0
+    },
+    {
+     "observed_sessions": 2,
+     "observed_comparisons": 256,
+     "forge_success": 1.0,
+     "forge_hd_median": 8.0
+    },
+    {
+     "observed_sessions": 3,
+     "observed_comparisons": 384,
+     "forge_success": 1.0,
+     "forge_hd_median": 7.0
+    },
+    {
+     "observed_sessions": 5,
+     "observed_comparisons": 640,
+     "forge_success": 1.0,
+     "forge_hd_median": 6.0
+    },
+    {
+     "observed_sessions": 10,
+     "observed_comparisons": 1280,
+     "forge_success": 1.0,
+     "forge_hd_median": 4.0
+    },
+    {
+     "observed_sessions": 20,
+     "observed_comparisons": 2560,
+     "forge_success": 1.0,
+     "forge_hd_median": 3.0
+    }
+   ],
+   "distinct_pairs": 435
+  }
+ },
+ "code_hash_global": "e1573bf0b6efd26d",
+ "code_hash_note": "per-stage dependency hash stamped 2026-11-30; tree verified identical to global hash e1573bf0b6efd26d"
+}

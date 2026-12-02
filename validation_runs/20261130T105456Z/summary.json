@@ -1,0 +1,272 @@
+{
+ "meta": {
+  "timestamp_utc": "20261130T105456Z",
+  "seconds": 273.7,
+  "python": "3.13.18",
+  "versions": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "matplotlib": "3.11.2",
+   "cryptography": "50.0.1",
+   "unicorn": "2.1.4",
+   "capstone": "5.0.7",
+   "sklearn": "1.9.1"
+  },
+  "code_hash": "6cab911893a4b5ce",
+  "fast": false
+ },
+ "checks": [
+  {
+   "check": "0 results/ untouched",
+   "status": "PASS",
+   "summary": "63 files; changed 0",
+   "seconds": 0.0
+  },
+  {
+   "check": "1 tests (unit, property, adversarial, independent, C vs Python)",
+   "status": "PASS",
+   "summary": "38 passed in 14.25s",
+   "seconds": 15.0
+  },
+  {
+   "check": "2 helper fuzzing (Python, C+ASan/UBSan, emulated M0+)",
+   "status": "PASS",
+   "summary": "718 cases; failures 0",
+   "seconds": 2.2
+  },
+  {
+   "check": "3 numerical convergence",
+   "status": "PASS",
+   "summary": "steadiness finite-k error 0.603 -> 0.0006 (log-log slope -1.21); LHS |err| n=16/64/256: 0.175/0.0531/0.0051; CI-width slope -0.516",
+   "seconds": 3.3
+  },
+  {
+   "check": "4 seed sensitivity (5 seeds)",
+   "status": "PASS",
+   "summary": "BT acc @200 CRPs 92.4 +- 1.4%; key reconstruction 100-100%; key generator's residual bits (median of 3 devices per seed) 26.1-50.1",
+   "seconds": 0.6
+  },
+  {
+   "check": "5 reproducibility (smoke re-run vs reference)",
+   "status": "PASS",
+   "summary": "165 reference numbers, 165 generated, 0 differ",
+   "seconds": 251.9
+  },
+  {
+   "check": "6 versioning and data lineage of results/",
+   "status": "PASS",
+   "summary": "19 stages, stale (code changed since the stage ran): none; profiles ['full']; 168 numbers, untraced 0, stage-file hash mismatches 0, value mismatches 0",
+   "seconds": 0.0
+  }
+ ],
+ "detail": {
+  "1 tests (unit, property, adversarial, independent, C vs Python)": {
+   "tail": "......................................                                   [100%]\n38 passed in 14.25s\n"
+  },
+  "2 helper fuzzing (Python, C+ASan/UBSan, emulated M0+)": {
+   "cases": 718,
+   "python": {
+    "exceptions": 0,
+    "accepted_malformed": 0
+   },
+   "c_sanitized": {
+    "default": {
+     "sanitizers": true,
+     "executed": 717,
+     "crashes_or_sanitizer_reports": 0,
+     "accepted": 0,
+     "status_counts": {
+      "3": 672,
+      "2": 37,
+      "1": 8
+     }
+    },
+    "uniform": {
+     "sanitizers": true,
+     "executed": 717,
+     "crashes_or_sanitizer_reports": 0,
+     "accepted": 0,
+     "status_counts": {
+      "3": 672,
+      "1": 45
+     }
+    }
+   },
+   "m0plus": {
+    "executed": 59,
+    "memory_faults": 0,
+    "accepted": 0
+   }
+  },
+  "3 numerical convergence": {
+   "k": [
+    10,
+    40,
+    160,
+    640,
+    2560
+   ],
+   "steadiness_err": [
+    0.6027499819451521,
+    0.16788379895676542,
+    0.042882993482763254,
+    0.008187993701866958,
+    0.0006432080865863554
+   ],
+   "slope": -1.2050963048609697,
+   "lhs_err": {
+    "16": 0.17545100823974025,
+    "64": 0.05311239758338644,
+    "256": 0.005101530792050823
+   },
+   "ci_width": {
+    "100": 0.1272179085185367,
+    "400": 0.06127156409664766,
+    "1600": 0.030022258028797155,
+    "6400": 0.014855778382223322
+   },
+   "ci_slope": -0.5161901100705375
+  },
+  "4 seed sensitivity (5 seeds)": [
+   {
+    "seed": 0,
+    "bt_acc": 0.9057471264367816,
+    "key_success": 1.0,
+    "residual_bits_median": 26.065426539493764
+   },
+   {
+    "seed": 1,
+    "bt_acc": 0.9126436781609195,
+    "key_success": 1.0,
+    "residual_bits_median": 50.120208698683705
+   },
+   {
+    "seed": 2,
+    "bt_acc": 0.9310344827586207,
+    "key_success": 1.0,
+    "residual_bits_median": 37.57675306488399
+   },
+   {
+    "seed": 3,
+    "bt_acc": 0.9471264367816092,
+    "key_success": 1.0,
+    "residual_bits_median": 26.90608351268407
+   },
+   {
+    "seed": 4,
+    "bt_acc": 0.9241379310344827,
+    "key_success": 1.0,
+    "residual_bits_median": 35.87457902104979
+   }
+  ],
+  "6 versioning and data lineage of results/": {
+   "stages": {
+    "apps": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "60f0a327dd9c682847ebc379ca7a013aac6f2d6944e77eaf89cb07bd8d8a7380"
+    },
+    "calibration": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "ba8634870e23b6eed51c795fb1306de37685870ee6e742021c798f42c4c47c48"
+    },
+    "cm": {
+     "code_hash": "37d329b1f33a61a1",
+     "profile": "full",
+     "sha": "93b9bbe3c7858a4a282935086cebf4e9b4db80986ba0b8857e27e244fbb886b3"
+    },
+    "embedded": {
+     "code_hash": "1eb97ffd6bc5a114",
+     "profile": "full",
+     "sha": "81fea3804ea9cf90c7642c03abbd679e7e5edbff09799d7841d3b9de92fbfb81"
+    },
+    "enrol": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "1ba703d7c4f34be2e43a5382121e11dc7e622534d8e773414a93b89972bef829"
+    },
+    "keyfinal": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "e9d488af9514b59fb335ddeb2caf6ff5d09576828fb7242f26a65a411def368c"
+    },
+    "n1": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "8ba428a4f69013d10bde196ddaa071c428f8ecfb8b747ca3659290c96cdfa0cf"
+    },
+    "n2": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "d8b0ec25c6dd8c6331a6c3e626d4873bccb2f2f5b829195aa54db68b4979b137"
+    },
+    "n3": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "3b62742d7f0350b4607fc15f229b5066ae5f922ec4a623dd25762256cb337c77"
+    },
+    "n4": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "e955aa3818ee354c1b5ea3effc80f46d3690b66fb5f1c3445e3e526701a3b179"
+    },
+    "n5": {
+     "code_hash": "0c560c16034b41ec",
+     "profile": "full",
+     "sha": "2b7044e26264d98ce431a672bbdeb67f6216a7edd3e425ffbd68b36e1c98243a"
+    },
+    "n6": {
+     "code_hash": "37d329b1f33a61a1",
+     "profile": "full",
+     "sha": "34f2a02780b471c142b33a51be62fdd552d727658681237822e71cef77d38c5f"
+    },
+    "n7": {
+     "code_hash": "0c560c16034b41ec",
+     "profile": "full",
+     "sha": "f193df0aea2968770d1261bfa5c040bf45bab4c6847045a63c4088b9f101a62a"
+    },
+    "n8": {
+     "code_hash": "37d329b1f33a61a1",
+     "profile": "full",
+     "sha": "f5555703d6b4d54cf1e759e6d88d4666d13da075502fc704b0f15321f2d60aab"
+    },
+    "n9": {
+     "code_hash": "8c9dd444fd95aaa9",
+     "profile": "full",
+     "sha": "afbe00bd1b05b875a194c7cbe83adbda664f8d9e66d414f2f51c8209bb1518d2"
+    },
+    "robust": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "8d16547d85ef8982e9e3ceb4ea51cc10a44e764e1fe67f551da09aac38277b24"
+    },
+    "v9": {
+     "code_hash": "dc97dd7a80965a11",
+     "profile": "full",
+     "sha": "aa80b7947096bc5e3616f5e775ab71006891e56af13ca703a4142e8b4fc2e4b2"
+    },
+    "validation": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "cbb10b6b0d60072c3da9b2df8e2d27cbc1b12f3724c638fefe54099bd395f667"
+    },
+    "vstats": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "11a85856b4a92cb1ae1e4e270ca28b8a6a6d15a2958eb8b8ab898d0f1be477ae"
+    }
+   },
+   "stale": {},
+   "untraced": [],
+   "badsha": [],
+   "badval": []
+  },
+  "5 reproducibility (smoke re-run vs reference)": {
+   "diff": {}
+  },
+  "0 results/ untouched": {
+   "changed": []
+  }
+ }
+}

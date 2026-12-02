@@ -1,0 +1,8 @@
+stage,bits
+raw response entropy,215.41813468394687
+after grouping,64.42504976631047
+after in-group bias,61.427414322143115
+after feature dependence,30.823180655225528
+after metadata leakage,30.823180655225528
+after BCH helper-data leakage,23.823180655225528
+final conservative (p10 device),13.966960747868534

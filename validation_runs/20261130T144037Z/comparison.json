@@ -1,0 +1,401 @@
+{
+ "ok": true,
+ "stages": {
+  "apps": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "calibration": {
+   "cls": "floating-point",
+   "differing_fields": 28,
+   "worst_relative": 9.783510355249973e-09,
+   "code_hash_identical": true
+  },
+  "cm": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "embedded": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "enrol": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "keyfinal": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n1": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n10": {
+   "cls": "timing-only",
+   "differing_fields": 1,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n2": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n3": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n4": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n5": {
+   "cls": "timing-only",
+   "differing_fields": 305,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n6": {
+   "cls": "timing-only",
+   "differing_fields": 2,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n7": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n8": {
+   "cls": "timing-only",
+   "differing_fields": 2184,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "n9": {
+   "cls": "timing-only",
+   "differing_fields": 1,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "robust": {
+   "cls": "identical",
+   "differing_fields": 0,
+   "worst_relative": 0.0,
+   "code_hash_identical": true
+  },
+  "v10": {
+   "cls": "statistical",
+   "differing_fields": 447,
+   "worst_relative": Infinity,
+   "code_hash_identical": true,
+   "conclusions": [
+    {
+     "item": "sbc cov90_mean",
+     "shipped": 0.909,
+     "reproduced": 0.909,
+     "ok": true
+    },
+    {
+     "item": "sbc cov50_mean",
+     "shipped": 0.507,
+     "reproduced": 0.507,
+     "ok": true
+    },
+    {
+     "item": "recovery cov90_mean",
+     "shipped": 0.871,
+     "reproduced": 0.857,
+     "ok": true
+    },
+    {
+     "item": "recovery cov50_mean",
+     "shipped": 0.443,
+     "reproduced": 0.418,
+     "ok": true
+    },
+    {
+     "item": "emulator vs fresh boards RMS",
+     "shipped": 1.225,
+     "reproduced": 1.238,
+     "ok": true
+    },
+    {
+     "item": "LOO coverage base",
+     "shipped": 36,
+     "reproduced": 38,
+     "ok": true
+    },
+    {
+     "item": "LOO coverage corr",
+     "shipped": 35,
+     "reproduced": 36,
+     "ok": true
+    },
+    {
+     "item": "LOO coverage white",
+     "shipped": 33,
+     "reproduced": 32,
+     "ok": true
+    },
+    {
+     "item": "LOO coverage heavy",
+     "shipped": 37,
+     "reproduced": 34,
+     "ok": true
+    }
+   ]
+  },
+  "v11": {
+   "cls": "statistical",
+   "differing_fields": 337,
+   "worst_relative": Infinity,
+   "code_hash_identical": true,
+   "conclusions": [
+    {
+     "item": "Sobol supply_excess_P: top driver",
+     "shipped": "kappa_h",
+     "reproduced": "kappa_h",
+     "ok": true
+    },
+    {
+     "item": "Sobol temp_excess_P: top driver",
+     "shipped": "a_sigma_x",
+     "reproduced": "a_sigma_x",
+     "ok": true
+    },
+    {
+     "item": "Sobol aging_flips_P: top driver",
+     "shipped": "age_mean_mV",
+     "reproduced": "age_mean_mV",
+     "ok": true
+    },
+    {
+     "item": "Sobol ranking_attack_acc: constant",
+     "shipped": true,
+     "reproduced": true,
+     "ok": true
+    },
+    {
+     "item": "base: weak directions",
+     "shipped": 2,
+     "reproduced": 3,
+     "ok": true
+    },
+    {
+     "item": "white: weak directions",
+     "shipped": 1,
+     "reproduced": 1,
+     "ok": true
+    },
+    {
+     "item": "heavy: weak directions",
+     "shipped": 3,
+     "reproduced": 3,
+     "ok": true
+    }
+   ]
+  },
+  "v12": {
+   "cls": "statistical",
+   "differing_fields": 12213,
+   "worst_relative": 1.998512953931419,
+   "code_hash_identical": true,
+   "conclusions": [
+    {
+     "item": "correlated model converged (PT)",
+     "shipped": true,
+     "reproduced": true,
+     "ok": true
+    },
+    {
+     "item": "rho mass below 0.4",
+     "shipped": 0.939,
+     "reproduced": 0.954,
+     "ok": true
+    },
+    {
+     "item": "base: posterior predictive p (Table 2)",
+     "shipped": 0.44,
+     "reproduced": 0.5,
+     "ok": true
+    },
+    {
+     "item": "corr: posterior predictive p (Table 2)",
+     "shipped": 0.56,
+     "reproduced": 0.55,
+     "ok": true
+    },
+    {
+     "item": "white: posterior predictive p (Table 2)",
+     "shipped": 0.42,
+     "reproduced": 0.4,
+     "ok": true
+    },
+    {
+     "item": "heavy: posterior predictive p (Table 2)",
+     "shipped": 0.47,
+     "reproduced": 0.53,
+     "ok": true
+    }
+   ]
+  },
+  "v9": {
+   "cls": "statistical",
+   "differing_fields": 54909,
+   "worst_relative": Infinity,
+   "code_hash_identical": true,
+   "conclusions": [
+    {
+     "item": "best model by WAIC",
+     "shipped": "heavy",
+     "reproduced": "heavy",
+     "ok": true
+    },
+    {
+     "item": "base: converged",
+     "shipped": true,
+     "reproduced": true,
+     "ok": true
+    },
+    {
+     "item": "base: published values flagged",
+     "shipped": 2,
+     "reproduced": 2,
+     "ok": true
+    },
+    {
+     "item": "base: WAIC",
+     "shipped": 85.5,
+     "reproduced": 85.0,
+     "ok": true
+    },
+    {
+     "item": "base: largest posterior-median shift (posterior sd)",
+     "shipped": "-",
+     "reproduced": 0.31,
+     "ok": true
+    },
+    {
+     "item": "corr: converged",
+     "shipped": false,
+     "reproduced": false,
+     "ok": true
+    },
+    {
+     "item": "corr: published values flagged",
+     "shipped": 2,
+     "reproduced": 2,
+     "ok": true
+    },
+    {
+     "item": "corr: WAIC",
+     "shipped": 80.3,
+     "reproduced": 80.9,
+     "ok": true
+    },
+    {
+     "item": "white: converged",
+     "shipped": true,
+     "reproduced": true,
+     "ok": true
+    },
+    {
+     "item": "white: published values flagged",
+     "shipped": 2,
+     "reproduced": 2,
+     "ok": true
+    },
+    {
+     "item": "white: WAIC",
+     "shipped": 111.7,
+     "reproduced": 111.7,
+     "ok": true
+    },
+    {
+     "item": "white: largest posterior-median shift (posterior sd)",
+     "shipped": "-",
+     "reproduced": 0.18,
+     "ok": true
+    },
+    {
+     "item": "heavy: converged",
+     "shipped": true,
+     "reproduced": true,
+     "ok": true
+    },
+    {
+     "item": "heavy: published values flagged",
+     "shipped": 2,
+     "reproduced": 2,
+     "ok": true
+    },
+    {
+     "item": "heavy: WAIC",
+     "shipped": 56.4,
+     "reproduced": 55.7,
+     "ok": true
+    },
+    {
+     "item": "heavy: largest posterior-median shift (posterior sd)",
+     "shipped": "-",
+     "reproduced": 0.26,
+     "ok": true
+    }
+   ]
+  },
+  "validation": {
+   "cls": "floating-point",
+   "differing_fields": 30,
+   "worst_relative": 9.785654224553075e-10,
+   "code_hash_identical": true
+  },
+  "vstats": {
+   "cls": "floating-point",
+   "differing_fields": 21,
+   "worst_relative": 6.754592166402951e-10,
+   "code_hash_identical": true
+  }
+ },
+ "numbers_differing": {
+  "VTenEmuRMS": {
+   "shipped": "1.23",
+   "reproduced": "1.24",
+   "stage": "v10",
+   "cls": "statistical"
+  },
+  "VTenRecCovNinety": {
+   "shipped": "87",
+   "reproduced": "86",
+   "stage": "v10",
+   "cls": "statistical"
+  },
+  "VTwelveRhat": {
+   "shipped": "1.004",
+   "reproduced": "1.005",
+   "stage": "v12",
+   "cls": "statistical"
+  }
+ },
+ "numbers_compared": 179,
+ "numbers_identical": 176
+}

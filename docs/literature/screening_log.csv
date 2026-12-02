@@ -1,0 +1,848 @@
+id,year,first_author,title,venue,queries,stage1_title_screen,topic_tags,included_in_synthesis
+10.1002/9781394298334.ch04,2026,,Digital Twin as a Behavior Model of a Physical System,The Foundation for Digital Twins,Q4,out,,no
+10.1016/j.cct.2026.108473,2026,Gou,Sample size estimation for a flexible phase II oncology trial design using two dependent endpoints with nested response metrics,Contemporary Clinical Trials,Q9,out,,no
+10.1016/j.cose.2026.104989,2026,Faour,ODHD: On-Demand Helper Data generation for reliable NVM-free key derivation from SRAM PUF,Computers &amp; Security,Q5;Q8,in,C helper-data attack/defence,yes
+10.1016/j.jisa.2026.104442,2026,Kumar,Round key attack: Exploiting AES round key generation reversibility through scan analysis,Journal of Information Security and Applications,Q5,out,,no
+10.1016/j.mejo.2026.107137,2026,Huang,NLFSR PUF: A lightweight and reliable strong PUF with modeling-attack resistance,Microelectronics Journal,Q5;Q7,out,,no
+10.1016/j.micpro.2026.105325,2026,Douadi,Biasing ring oscillator PUF responses on FPGAs via laser-based attacks,Microprocessors and Microsystems,Q6,in,D comparison/RO PUF attacks,no
+10.1016/j.sna.2026.117997,2026,Arai,Turning mechanical relays into a physical unclonable function: Contact bounce based device authentication,Sensors and Actuators A: Physical,Q1,out,,no
+10.1016/j.vehcom.2025.100990,2026,Kumar,LGTWAFIOD: PUF and Fuzzy extractor based lightweight authentication framework for internet of drones,Vehicular Communications,Q8,in,C helper-data attack/defence,no
+10.1016/j.vlsi.2026.102726,2026,Ren,MT-PUF: A reconfigurable intrinsic PUF for MRAM TCAM achieving 0.07%/10 ℃ and 0.44%/0.1 V sensitivity,Integration,Q10,out,,no
+10.1016/j.vlsi.2026.102781,2026,Ni,A Configurable Delay Transient-Effect Ring Oscillator PUF against modeling attacks,Integration,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1039/d5nr04377h/v1/decision1,2026,,"Decision letter for ""Mechanically Encoded Strain-Vector Keys as Physical Unclonable Function""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d5nr04377h/v1/review3,2026,,"Review for ""Mechanically Encoded Strain-Vector Keys as Physical Unclonable Function""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d5nr04377h/v2/decision1,2026,,"Decision letter for ""Mechanically Encoded Strain-Vector Keys as Physical Unclonable Function""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d5nr04377h/v2/response1,2026,Ji-Hoon Choi,"Author response for ""Mechanically Encoded Strain-Vector Keys as Physical Unclonable Function""",,Q1,out,,no
+10.1039/d5nr04377h/v2/review1,2026,,"Review for ""Mechanically Encoded Strain-Vector Keys as Physical Unclonable Function""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d5nr04377h/v2/review2,2026,,"Review for ""Mechanically Encoded Strain-Vector Keys as Physical Unclonable Function""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d5nr04377h/v2/review3,2026,,"Review for ""Mechanically Encoded Strain-Vector Keys as Physical Unclonable Function""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d6tc02099b/v1/decision1,2026,,"Decision letter for ""Recent Advances in Photonic Crystals for Physical Unclonable Function(PUF) Anti-counterfeiting Labels""",,Q1;Q2,out,,no
+10.1039/d6tc02099b/v1/review1,2026,,"Review for ""Recent Advances in Photonic Crystals for Physical Unclonable Function(PUF) Anti-counterfeiting Labels""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d6tc02099b/v1/review2,2026,,"Review for ""Recent Advances in Photonic Crystals for Physical Unclonable Function(PUF) Anti-counterfeiting Labels""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d6tc02099b/v2/decision1,2026,,"Decision letter for ""Recent Advances in Photonic Crystals for Physical Unclonable Function(PUF) Anti-counterfeiting Labels""",,Q1;Q2,out,,no
+10.1039/d6tc02099b/v2/response1,2026,Yingchao Jing,"Author response for ""Recent Advances in Photonic Crystals for Physical Unclonable Function(PUF) Anti-counterfeiting Labels""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d6tc02099b/v2/review1,2026,,"Review for ""Recent Advances in Photonic Crystals for Physical Unclonable Function(PUF) Anti-counterfeiting Labels""",,Q1;Q2;Q3;Q4,out,,no
+10.1080/27525783.2026.2618294,2026,Gebhard,Semantic interoperability for digital twin-driven product development: a maturity model approach,Digital Twin,Q4,out,,no
+10.1080/27525783.2026.2633468,2026,Suvarna,A digital twin simulation framework for assessing the impact of autonomous vehicles on agri-food supply chain performance: a case study,Digital Twin,Q4,out,,no
+10.1080/27525783.2026.2674370,2026,Bagherian,Integrating Digital Twin technology in Quality 5.0 and operational excellence: a Fuzzy COPRAS and Monte Carlo uncertainty simulation approach,Digital Twin,Q4,out,,no
+10.1080/27525783.2026.2694877,2026,Liu,Clarifying digital Twin buzzword: a novel generic evaluation model,Digital Twin,Q4,out,,no
+10.1080/27525783.2026.2712001,2026,Hasan,Occupants-centred Digital Twin model for enhancing indoor environmental quality,Digital Twin,Q4,out,,no
+10.1103/4q4x-k35d,2026,Perkins,Oscillator-based computer as a physical unclonable function,Physical Review Applied,Q1;Q2;Q3;Q4,out,,no
+10.1109/access.2026.3670084,2026,Panja,Robust and Reusable Fuzzy Extractor for Low-Entropy Distributions and Application to User Authentication,IEEE Access,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1109/access.2026.3742543,2026,Hamadeh,Commitment-Based Authentication for Pseudonymous UAV Remote Identification Using Post-Quantum Primitives and Modeled Ring-Oscillator PUF Reconstruction,IEEE Access,Q6,in,D comparison/RO PUF attacks,no
+10.1109/discover70666.2026.11766587,2026,G,Real-Time Secure ECDSA Authentication Using SRAM-PUF with Adaptive Error Correction and Helper Data Integrity,"2026 IEEE International Conference on Distributed Computing, VLSI, Electrical Circuits and Robotics (DISCOVER)",Q5;Q8,in,C helper-data attack/defence,no
+10.1109/iceca70594.2026.11790219,2026,Kumar,FPGA-Based Security IoT System Using Ring Oscillator Physical Unclonable Function,"2026 10th International Conference on Electronics, Communication and Aerospace Technology (ICECA)",Q3,in,D comparison/RO PUF attacks,no
+10.1109/iri69576.2026.00037,2026,Awasthi,Learning-Based Denial-of-Key-Generation (DoKG) Attack Against Quantum Key Distribution,2026 IEEE International Conference on Information Reuse and Integration for Data Science (IRI),Q5,out,,no
+10.1109/iscas66217.2026.11562250,2026,Ma,QT-PUF: Quantum Tunneling Leakage Based PUF for Implantable IoMT Devices,2026 IEEE International Symposium on Circuits and Systems (ISCAS),Q8,out,,no
+10.1109/itc-asia71864.2026.11710911,2026,He,RDL-PUF: A Reconfigurable Double-Latch PUF with Multi-Nonlinear Obfuscation against Modeling-Attack,2026 IEEE International Test Conference in Asia (ITC-Asia),Q5,out,,no
+10.1109/itc-asia71864.2026.11710958,2026,Ren,A Configurable Unified Architecture of Multi-Mode PUF and TRNG Based on Modified Galois Ring Oscillator,2026 IEEE International Test Conference in Asia (ITC-Asia),Q6,in,D comparison/RO PUF attacks,no
+10.1109/jiot.2026.3667421,2026,Yu,A Modeling Attack-Resistant PUF-Enabled Robust Authentication and Key Agreement Scheme for Industrial Wireless Sensor Networks,IEEE Internet of Things Journal,Q5,in,D comparison/RO PUF attacks,no
+10.1109/jiot.2026.3704430,2026,Rabiei,A Stability-Aware Arbiter-Based Ring Oscillator PUF With Massive CRP Support for Secure IoT Applications,IEEE Internet of Things Journal,Q6,in,D comparison/RO PUF attacks,no
+10.1109/les.2026.3694966,2026,Gupta,PEAK: PUF-Based End-to-End Authentication and Key-Exchange for IoT,IEEE Embedded Systems Letters,Q10,out,,no
+10.1109/les.2026.3727320,2026,Gupta,FedSRAM-PUF: Federated Bit-Error Correction for Reliable SRAM PUF Authentication,IEEE Embedded Systems Letters,Q10,out,,no
+10.1109/les.2026.3728037,2026,Besch,Automating Firmware Generation From Schematics for Microcontroller-Based Designs,IEEE Embedded Systems Letters,Q10,out,,no
+10.1109/tdsc.2025.3618910,2026,Lin,EEG-FE_rrRS: A Robust and Reusable EEG Recognition System Using Fuzzy Extractor,IEEE Transactions on Dependable and Secure Computing,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1109/tvlsi.2026.3726358,2026,Ali,High-Entropy Reversible Logic Ring Oscillator PUF With Resistance to ML Modeling and EM Attacks,IEEE Transactions on Very Large Scale Integration (VLSI) Systems,Q7,in,D comparison/RO PUF attacks,no
+10.1142/9789819824625_0004,2026,,Digital Twin Helps Intelligent Transportation Simulation Upgrade,Digital Twin Communication Technologies in Transportation Systems,Q4,out,,no
+10.1186/s42400-026-00689-x,2026,Feng,MATE: target-bit-aware and compression-robust dual-view min-entropy estimation for random number generator evaluation,Cybersecurity,Q9,out,,no
+10.1201/9781003749783-11,2026,Hassan Saneii,Sample Size Estimation for Survival Studies,Practical Sample Size Determination for Medical and Health Researchers,Q9,out,,no
+10.1201/9781003749783-12,2026,Hassan Saneii,Sample Size Estimation for Reliability Studies,Practical Sample Size Determination for Medical and Health Researchers,Q9,out,,no
+10.1201/9781003749783-5,2026,Hassan Saneii,Population Size Estimation Techniques,Practical Sample Size Determination for Medical and Health Researchers,Q9,out,,no
+10.1201/9781003749783-8,2026,Hassan Saneii,Sample Size Estimation for Epidemiological Studies,Practical Sample Size Determination for Medical and Health Researchers,Q9,out,,no
+10.1364/oe.619124,2026,Chang,Physical unclonable function scheme based on a whispering-gallery mode microcavity integrated into an optoelectronic oscillator loop,Optics Express,Q3,out,,no
+10.18178/wcse.2026.06.065,2026,,Metric-Driven Security Analysis of Hybrid Arbiter–Butterfly PUF for Cryptographic Key Generation Using PRESENT Cipher,Proceedings of 2026 the 16th International-Workshop on Computer Science and Engineering,Q5;Q10,in,C helper-data attack/defence,no
+10.2118/236183-ms,2026,Sreerag,Probabilistic Fatigue Digital Twin for Offshore Jackets: Ensemble Kalman Filtering with a Tidal Calibration Signal — A Simulation-Based Feasibility Study,ADIPEC,Q4,out,,no
+10.2139/ssrn.6909999,2026,T,A Co-Evolving PUF and Adaptive Spiking Neural Network for Modeling-Attack-Resilient Internet of Medical Things,,Q5;Q7,out,,no
+10.2139/ssrn.6987096,2026,Alfuhaid,PUF-Based Privacy-Preserving Authentication and Key Exchange Protocol for Internet of Medical Things,,Q5,out,,no
+10.2139/ssrn.7011184,2026,Xin,Real-time geometric-physical co-simulation of milling process: a digital twin method of model-data fusion,,Q4,out,,no
+10.2139/ssrn.7049068,2026,Gou,Sample size estimation for a flexible phase II oncology trial design using two dependent endpoints with nested response metrics,,Q9,out,,no
+10.2139/ssrn.7536641,2026,Hu,CellTrust-PUF: Environment-Calibrated Stable-Cell Selection for Reliable SRAM PUF Key Reconstruction,,Q5;Q10,out,,no
+10.2507/ijsimm25-1-753,2026,Kim,Digital Twin Modelling via Integration of Simulation and Data-Driven Methods,International Journal of Simulation Modelling,Q4,out,,no
+10.32604/cmc.2026.078873,2026,Gu,Peer-to-Peer IoT Authentication Protocol Based on PUF and Multiple Reference Fuzzy Extractor,"Computers, Materials &amp; Continua",Q8,in,C helper-data attack/defence,no
+10.32614/cran.package.findn,2026,Baumann,findn: Simulation Based Sample Size Estimation,CRAN: Contributed Packages,Q9,out,,no
+10.33545/27075923.2026.v7.i3a.150,2026,Mok,Ring-oscillator physical unclonable function response stability under supply voltage and temperature variation on low-cost FPGA,"International Journal of Circuit, Computing and Networking",Q3,in,D comparison/RO PUF attacks,no
+10.3390/electronics15030661,2026,Casado-Galán,Assessment of an FPGA Implementation of a Hybrid PUF Based on a Configurable Transient Effect Ring Oscillator and Ring Oscillator (TERORO-PUF),Electronics,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.3390/engproc2026150060,2026,Ilchev,Microcontroller Firmware for Embedded Systems in Industrial Applications,TechSys 2026,Q10,out,,no
+10.3390/logistics10110271,2026,Tamás,"Digital Model, Digital Shadow or Digital Twin? A Life-Cycle Cost-Based Framework for Integrating Simulation and Artificial Intelligence in Logistics Process Development",Logistics,Q4,out,,no
+10.36334/modsim2025.l04.lai,2026,,Building a water quality model for Receiving Environment Digital Twin (REDiT),"MODSIM2025, 26th International Congress on Modelling and Simulation.",Q4,out,,no
+10.5220/0014319400004070,2026,Georvassilis,Evaluating the Vector Based Selection Algorithm for Sample Entropy Estimation on FHR Time Series with Missing Data,Proceedings of the 19th International Joint Conference on Biomedical Engineering Systems and Technologies,Q9,out,,no
+10.5220/0015230400004094,2026,Yan,A Digital Twin–Oriented Simplified Mathematical Model of RoboSalmon for Multi-Agent Simulation,"Proceedings of the 16th International Conference on Simulation and Modeling Methodologies, Technologies and Applications",Q4,out,,no
+10.55092/esp20260001,2026,Katoh,A weak FPGA physically unclonable function using multiple-parallel single delay-line based time-to-digital converters with linearity self-calibration,Electronics and Signal Processing,Q4,out,,no
+10.5750/ijme.v168ia4(s).1935,2026,Bhagya Lakshmi Narayanapuram,Side Channel Resistant Novel Multi Mode Memory PUF Design for Key Generation and Dual Authentication for IoT,International Journal of Maritime Engineering,Q5,in,C helper-data attack/defence,no
+10.62311/nesx/rb-19sep-978-81-17475-81-2,2026,Pasupuleti,Agentic Clinical Digital Twin Simulation System,,Q4,out,,no
+10.68406/mme.2026.vol7iss3nm2:15-27,2026,Tomasik,Multi-Source Res2Net-CBAM Model for Digital-Twin Calibration in Wind-Tunnel Testing,Mathematical Modeling in Engineering,Q4,out,,no
+arxiv:2601.13232v1,2026,Darvish,MATTERIX: toward a digital twin for robotics-assisted chemistry laboratory automation,arXiv,Q4,out,,no
+arxiv:2602.21804v2,2026,Zheng,Large-Norm Solutions and the Relaxation-Time Limit for Quantum Hydrodynamics on the Two-Dimensional Torus,arXiv,Q3,out,,no
+arxiv:2603.28354v1,2026,Vařeka,Work-Function-Resolved Imaging of Relaxation Oscillations and Chemical Spillover in CO Oxidation over Platinum Surfaces,arXiv,Q3,out,,no
+arxiv:2605.01792v2,2026,Edelstein,Computing with the complex nonlinear dynamics of an optomechanical oscillator,arXiv,Q3,out,,no
+arxiv:2605.07936v2,2026,Fyon,A Fully Tunable Ultra-Low Power Current-Mode Memory Cell in Standard CMOS Technology,arXiv,Q2,out,,no
+arxiv:2605.11682v2,2026,Holmes,HySecTwin: A Knowledge-Driven Digital Twin Framework Augmented with Hybrid Reasoning for Cyber-Physical Systems,arXiv,Q4,out,,no
+arxiv:2605.11878v1,2026,Knobloch,Nonuniform relaxation oscillations near SNIPER bifurcations,arXiv,Q3,out,,no
+arxiv:2606.09546v1,2026,Zhou,An Adaptive Coherent Interferometric Oscillator Based on an Optoelectronic Magnonic Parametric Oscillator,arXiv,Q3,out,,no
+arxiv:2608.01839v1,2026,Seo,tFUSOperator: Operator Learning for Transcranial Focused Ultrasound Digital Twins,arXiv,Q4,out,,no
+arxiv:2608.30186v2,2026,Theos,The PUR-1 Cyber-Physical Digital Twin,arXiv,Q4,out,,no
+arxiv:2609.17258v1,2026,Datongnon,An Exemplar of a Digital Twin in Mechanical Engineering: Understanding Model Hybridization,arXiv,Q4,out,,no
+arxiv:2610.05050v1,2026,Dong,Thermodynamic Digital Twins: Physics-Native Semantic Synchronization for 6G Kinetic Swarms,arXiv,Q4,out,,no
+arxiv:2610.19336v2,2026,Hu,Probabilistic Physics Digital Twin for Human-Robot Interaction,arXiv,Q4,out,,no
+arxiv:2610.31706v1,2026,Cao,Where the Data End and the Mechanism Begins: Doubly Robust Causal Digital Twins for Treatment Strategies,arXiv,Q4,out,,no
+arxiv:2610.38101v1,2026,Alam,AI-Driven Digital Twin Framework for Warehouse Logistics Automation Optimization,arXiv,Q4,out,,no
+arxiv:2611.01206v1,2026,Parsamyan,Relaxation characteristics and spectral compression in the system of coupled radiating oscillators,arXiv,Q3,out,,no
+arxiv:2611.11315v1,2026,Bai,Flash evaporation Riemann Problem: Thermodynamic Relaxation and Oscillation-Free Real Fluid Finite Volume Method,arXiv,Q3,out,,no
+arxiv:2611.15958v1,2026,Imam,DUFT: Device-Unique Feedback Traversal for Entropy-Estimated Response Extraction and Mutual Authentication using SRAM PUFs,arXiv,Q9,out,,no
+arxiv:2611.25082v1,2026,Grijalva-Lugo,A Human-Centric Adaptive Multi-Fidelity Digital Twin Framework for Cyber-Physical Systems,arXiv,Q4,out,,no
+arxiv:2611.29158v1,2026,Amiri,Implementation and Software-in-the-Loop Evaluation of a Trans-Domain Digital Twin Architecture for Autonomous Guidance of the Phoenix VTOL UAV Without Online GNSS,arXiv,Q4,out,,no
+10.1007/978-3-030-71522-9_300697,2025,,Physical(ly) Unclonable Function (alternate spelling),"Encyclopedia of Cryptography, Security and Privacy",Q1;Q2;Q3;Q4,out,,no
+10.1007/978-981-96-0957-4_14,2025,Zhou,Reusable Fuzzy Extractor from Isogeny,Lecture Notes in Computer Science,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1007/978-981-96-6254-8_48,2025,Tyagi,P-MASFEP: Security-Enhanced PUF-Based Mutual Authentication and Session Key Establishment Using Fuzzy Extractor and PKI,"Smart Innovation, Systems and Technologies",Q8,in,C helper-data attack/defence,no
+10.1007/979-8-8688-1874-5_8,2025,Smith,Programming GPIO Pins,Maker Innovations Series,Q1,out,,no
+10.1007/s11768-024-00240-8,2025,Yin,Edge computing aileron mechatronics using antiphase hysteresis Schmitt trigger for fast flutter suppression,Control Theory and Technology,Q2,out,,no
+10.1007/s12043-025-03013-3,2025,Sundari,Piecewise Duffing map embedded in the microcontroller: dynamical probing and pseudo-random number generation,Pramana,Q10,out,,no
+10.1016/j.aeue.2025.156053,2025,Grossi,Feasibility of Physical Unclonable Function (PUF) implementation using the pull-up/pull-down resistances integrated in microcontrollers GPIO,AEU - International Journal of Electronics and Communications,Q1,in,A io-pin/hysteresis/RC PUF,yes
+10.1016/j.ijmecsci.2025.110310,2025,Varedi,A Digital twin framework for Visco-Hyperelasticity calibration: Experiment and simulation,International Journal of Mechanical Sciences,Q4,out,,no
+10.1016/j.mejo.2025.106592,2025,Bian,A chaotic strong transition effect ring oscillator PUF with effective immunity to modeling attacks,Microelectronics Journal,Q7,in,D comparison/RO PUF attacks,no
+10.1016/j.microrel.2025.115592,2025,Hunt-Schroeder,Feedback reinforced accelerated aging for improved physical unclonable function stability,Microelectronics Reliability,Q1,out,,no
+10.1016/j.sysarc.2025.103466,2025,Barbareschi,Engineering SRAM-PUF on Arduino microcontroller,Journal of Systems Architecture,Q10,out,,no
+10.1038/s41598-025-16221-z,2025,Younes,DCDC PUF an enhanced implementation of ring oscillator based PUF,Scientific Reports,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1038/s41598-025-89769-5,2025,Abulibdeh,Kernel-based response extraction approach for efficient configurable ring oscillator PUF,Scientific Reports,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1039/d5nr04377h/v1/review1,2025,,"Review for ""Mechanically Encoded Strain-Vector Keys as Physical Unclonable Function""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d5nr04377h/v1/review2,2025,,"Review for ""Mechanically Encoded Strain-Vector Keys as Physical Unclonable Function""",,Q1;Q2;Q3;Q4,out,,no
+10.1080/03772063.2025.2540042,2025,Maheshwari,BRO PUF: A Bi-directional Ring Oscillator-Based PUF for IoT Security,IETE Journal of Research,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1080/27525783.2025.2533848,2025,Nagrani,Enabling Digital Twins: a simulation software perspective,Digital Twin,Q4,out,,no
+10.1109/access.2024.3523918,2025,Ram,sThing: A Novel Configurable Ring Oscillator Based PUF for Hardware-Assisted Security and Recycled IC Detection,IEEE Access,Q6,in,D comparison/RO PUF attacks,no
+10.1109/buildsec68439.2025.00015,2025,Chakraborty,PFMPUF: A Configurable and Scalable Ring Oscillator PUF Based on Pulse Frequency Modulation,2025 Conference on Building a Secure &amp;amp; Empowered Cyberspace (BuildSEC),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/comp-sif65618.2025.10969901,2025,Chetan,Ring-Oscillator and SRAM-Based PUF Architecture for Hardware Security,2025 International Conference on Computing for Sustainability and Intelligent Future (COMP-SIF),Q6,in,D comparison/RO PUF attacks,no
+10.1109/globecom59602.2025.11432576,2025,Ghosh,Quantum Physical Unclonable Function based on Chaotic Hamiltonians,GLOBECOM 2025 - 2025 IEEE Global Communications Conference,Q1;Q2,out,,no
+10.1109/icaect63952.2025.10958966,2025,Raikwal,Security Key Generation in SRAM based PUF for Cryptographic Applications,"2025 Fifth International Conference on Advances in Electrical, Computing, Communication and Sustainable Technologies (ICAECT)",Q5,in,C helper-data attack/defence,no
+10.1109/icccas65806.2025.11102648,2025,Katoh,A Strong Physical Unclonable Function Using Dual Time-To-Digital Converters for Amd Fpgas,"2025 IEEE 14th International Conference on Communications, Circuits and Systems (ICCCAS)",Q4,out,,no
+10.1109/icecs66544.2025.11270782,2025,Kamal,Microcontroller SRAM PUF for IoT Applications: Experimental Evaluation,"2025 32nd IEEE International Conference on Electronics, Circuits and Systems (ICECS)",Q10,out,,no
+10.1109/icicn67355.2025.11430438,2025,Chen,Fuzzy Extraction Key Generation from Light-Weight Analog PUF,2025 13th International Conference on Information and Communication Networks (ICICN),Q5;Q10,in,C helper-data attack/defence,no
+10.1109/icnc64010.2025.10993685,2025,Cirillo,Lightweight Framework for PUF based IoT Authentication without Fuzzy Extractor,"2025 International Conference on Computing, Networking and Communications (ICNC)",Q8,in,C helper-data attack/defence,no
+10.1109/isctrkiye68593.2025.11224817,2025,Faour,ODHD: on-Demand Helper Data Generation for Reliable NVM-Free Key Derivation from SRAM PUF,2025 18th International Conference on Information Security and Cryptology (ISCTürkiye),Q5;Q8,in,C helper-data attack/defence,no
+10.1109/ises67504.2025.00044,2025,Bodula,Digitally Controlled CMOS Schmitt Trigger with Tunable Hysteresis for Low-Power Applications,2025 IEEE International Symposium on Smart Electronic Systems (iSES),Q2,out,,no
+10.1109/isit63088.2025.11195487,2025,Nilesh,Quantum PUF Based Secret Key Generation and Secure Storage with Side Information,2025 IEEE International Symposium on Information Theory (ISIT),Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1109/isvlsi65124.2025.11130274,2025,Esmaeilian,A PUF-Enhanced Ring Oscillator-Based Authentication System for IoT Devices,2025 IEEE Computer Society Annual Symposium on VLSI (ISVLSI),Q6,in,D comparison/RO PUF attacks,no
+10.1109/jiot.2025.3621271,2025,A,A Ring Oscillator-Based Strong Physical Unclonable Function With Excellent Resilience to Machine Learning Attacks,IEEE Internet of Things Journal,Q3,in,D comparison/RO PUF attacks,no
+10.1109/les.2024.3422294,2025,Rajendran,Securing Binarized Neural Networks via PUF-Based Key Management in Memristive Crossbar Arrays,IEEE Embedded Systems Letters,Q10,out,,no
+10.1109/les.2025.3548895,2025,Rajaiyan,TVI PUF: A Temperature- and Voltage-Independent PUF With High Resistance to Modeling Attacks,IEEE Embedded Systems Letters,Q10,in,D comparison/RO PUF attacks,no
+10.1109/mwscas53549.2025.11244407,2025,Naik,Novel Configurable Hysteresis Schmitt Trigger for General Purpose Input Output Applications,2025 IEEE 68th International Midwest Symposium on Circuits and Systems (MWSCAS),Q2,out,,no
+10.1109/ojcoms.2025.3575206,2025,Bhatia,PUF-AQKD: A Hardware-Assisted Quantum Key Distribution Protocol for Man-in-the-Middle Attack Mitigation,IEEE Open Journal of the Communications Society,Q5,out,,no
+10.1109/satc65530.2025.11136906,2025,Syed,Vulnerability Analysis Employing a Generative Adversarial Network Model for a Ring Oscillator Physical Unclonable Function,"2025 1st International Conference on Secure IoT, Assured and Trusted Computing (SATC)",Q3,in,D comparison/RO PUF attacks,no
+10.1109/smacd65553.2025.11091931,2025,Casado-Galán,TERORO - Transient Effect Ring Oscillator and Ring Oscillator Configurable Hybrid PUF,"2025 21st International Conference on Synthesis, Modeling, Analysis and Simulation Methods, and Applications to Circuits Design (SMACD)",Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/trustcom66490.2025.00124,2025,Chen,PUF-Enhanced Physical-Layer Key Generation for Secure Drone Communication with Untrusted Relays,"2025 IEEE 24th International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",Q5,in,C helper-data attack/defence,no
+10.1109/wsc68292.2025.11338923,2025,Jeon,Dynamic Calibration of Digital Twin via Stochastic Simulation: A Wind Energy Case Study,2025 Winter Simulation Conference (WSC),Q4,out,,no
+10.1145/3672608.3707853,2025,Cirillo,Efficient PUF-Based IoT Authentication Framework without Fuzzy Extractor,Proceedings of the 40th ACM/SIGAPP Symposium on Applied Computing,Q8,in,C helper-data attack/defence,no
+10.1145/3742872.3757080,2025,Hadrich,A Novel PUF Key Generation Method via Variable-Length Subkeys: An Application with Inertial MEMS Sensors,"Proceedings of the International Conference on Compilers, Architecture, and Synthesis for Embedded Systems",Q10,in,C helper-data attack/defence,no
+10.1148/radiol.250239.tweetorial,2025,,Sample Size Estimation: Ten Frequently Unanswered Questions | Tweetorial,Radiology,Q9,out,,no
+10.1186/s42400-024-00294-w,2025,Ma,Reusable and robust fuzzy extractor for CRS-dependent sources,Cybersecurity,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1201/9781003654803-17,2025,Tajul Islam,Sample Size Estimation for Epidemiological Studies,Basic Principles of Epidemiology,Q9,out,,no
+10.1214/25-aoas2021,2025,Liu,Multiple imputation of hierarchical nonlinear time series data with an application to school enrollment data,The Annals of Applied Statistics,Q8,out,,no
+10.12732/ijam.v38i1s.16,2025,Preesat Biswas,DESIGN AND IMPLEMENTATION OF SRAM ARCHITECTURE FOR MULTISTAGE RING OSCILLATOR PUF AND READ-CURRENT DISCHARGE-BASED PUF,International Journal of Applied Mathematics,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.2139/ssrn.5327693,2025,Abulibdeh,Algorithmically Optimized Configurable Ring Oscillator Puf for Iot Devices,,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.28951/bjb.v43i3.754,2025,Vemula,Sample size estimation of skewed distributions in medical research,Brazilian Journal of Biometrics,Q9,out,,no
+10.29292/jics.v20i2.948,2025,Lokhande,Modeling Attack Resistant Encoder-Mux  Based Bistable Ring PUF,Journal of Integrated Circuits and Systems,Q7,in,D comparison/RO PUF attacks,no
+10.32614/cran.package.bbssr,2025,Homma,bbssr: Blinded Sample Size Re-Estimation for Binary Endpoints,CRAN: Contributed Packages,Q9,out,,no
+10.32614/cran.package.simtost,2025,Debray,SimTOST: Sample Size Estimation for Bio-Equivalence Trials Through Simulation,CRAN: Contributed Packages,Q9,out,,no
+10.32614/cran.package.sscsrs,2025,Basak,SscSrs: Sample Size Calculator for Estimation of Population Mean and Proportion under SRS,CRAN: Contributed Packages,Q9,out,,no
+10.3390/chips4040048,2025,Hunt-Schroeder,Exploring Accelerated Aging Stress for Physical Unclonable Function Self-Corruption,Chips,Q1;Q2,out,,no
+10.3390/cryptography9020036,2025,Zulfikar,Reliability Improvement of 28 nm Intel FPGA Ring Oscillator PUF for Chip Identification,Cryptography,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.3390/e27020149,2025,Cabini,Understanding the Impact of Evaluation Metrics in Kinetic Models for Consensus-Based Segmentation,Entropy,Q9,out,,no
+10.3390/e27020156,2025,Blanco-Romero,Machine Learning Predictors for Min-Entropy Estimation,Entropy,Q9,out,,no
+10.3390/sym17071065,2025,Wen,Reusable Fuzzy Extractor from Isogeny-Based Assumptions,Symmetry,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.36227/techrxiv.173747635.56970297/v1,2025,Alheyasat,Estimation during Design Phases of Suitable SRAM Cells for PUF Applications Using Separatrix and Mismatch Metrics,,Q9,out,,no
+10.36227/techrxiv.173835378.80876925/v1,2025,Alheyasat,Bit-Cell Selection Analysis for embedded SRAM-based PUF,,Q10,out,,no
+10.36227/techrxiv.174586666.63812881/v1,2025,Wu,Edge-Cloud Collaborative Calibration of Industrial Digital Twin Models,,Q4,out,,no
+10.36244/icj.2025.4.8,2025,Shah,Dynamic XTEA Optimization and Secure Key Management for Embedded Microcontroller-Based SDN Systems in Smart Cities,Infocommunications journal,Q10,out,,no
+10.37661/1816-0301-2025-22-1-73-89,2025,Ivaniuk,Investigation of the physically unclonable function of a configurable ring oscillator,Informatics,Q3,in,D comparison/RO PUF attacks,no
+10.5220/0013534900004664,2025,Qi,Embedded EDA Recognition Technology Based on STM32 Microcontroller,Proceedings of the 3rd International Conference on Futuristic Technology,Q10,out,,no
+10.5220/0013547700004664,2025,Zhang,Algorithm Optimization and Verification of Transmission Line Digital Twin and Physical Model,Proceedings of the 3rd International Conference on Futuristic Technology,Q4,out,,no
+10.53540/tjer.vol21iss2pp97-104,2025,Reddy,Design of Pseudo-LFSR Based Physical Unclonable Function,The Journal of Engineering Research,Q3,out,,no
+10.61700/pd1w931y14hht1772,2025,Isaraj,ChatGPT as a Data Extractor for Unstructured Text,,Q8,out,,no
+10.61700/pxcql7u2hghuk1357,2025,,Sample Size Estimation and Power Calculations with Excel,,Q9,out,,no
+arxiv:2501.10405v1,2025,Kim,Stochastic resonance in Schmitt trigger and its application towards weak signal detection,arXiv,Q2,out,,no
+arxiv:2501.11625v2,2025,Domenech-Garret,Relaxation times under pulsed ponderomotive forces and the Central Limit Theorem,arXiv,Q3,out,,no
+arxiv:2504.08541v2,2025,Dong,Digital Twin Catalog: A Large-Scale Photorealistic 3D Object Digital Twin Dataset,arXiv,Q4,out,,no
+arxiv:2506.10993v1,2025,Naeem,Contract-based Verification of Digital Twins,arXiv,Q4,out,,no
+arxiv:2507.10402v2,2025,Majumdar,Relaxation dynamics of a mobile impurity injected into a one-dimensional Bose gas,arXiv,Q3,out,,no
+arxiv:2508.08576v1,2025,Karanfil,Developing a Calibrated Physics-Based Digital Twin for Construction Vehicles,arXiv,Q4,out,,no
+arxiv:2509.04704v1,2025,Cañas,Thermoelectric transport in graphene under strain fields modeled by Dirac oscillators,arXiv,Q3,out,,no
+arxiv:2509.16209v1,2025,Karanfil,Scaling Digital Twin Models,arXiv,Q4,out,,no
+arxiv:2510.00937v3,2025,Opper,Digital Twins: McKean-Pontryagin Control for Partially Observed Physical Twins,arXiv,Q4,out,,no
+arxiv:2511.00593v1,2025,Agarwal,Digital Twin of Aerosol Jet Printing,arXiv,Q4,out,,no
+arxiv:2511.20695v1,2025,Zhang,A Brief History of Digital Twin Technology,arXiv,Q4,out,,no
+arxiv:2512.04117v1,2025,Mertens,Reusing Model Validation Methods for the Continuous Validation of Digital Twins of Cyber-Physical Systems,arXiv,Q4,out,,no
+10.1002/9781394257003.ch1,2024,Sharma,Introduction to Different Simulation Techniques of Digital Twin Development,Simulation Techniques of Digital Twin in Real‐Time Applications,Q4,out,,no
+10.1002/9781394257003.ch11,2024,Verma,A Simulation‐Based Study of a Digital Twin Model of the Air Purifier System in Chandigarh Using LabVIEW,Simulation Techniques of Digital Twin in Real‐Time Applications,Q4,out,,no
+10.1002/9781394257003.ch15,2024,Bhati,Advanced Real‐Time Simulation Framework for the Physical Interaction Dynamics of Production Lines Leveraging Digital Twin Paradigms,Simulation Techniques of Digital Twin in Real‐Time Applications,Q4,out,,no
+10.1002/rpm.20230031,2024,Lin,Structural color‐based physical unclonable function,Responsive Materials,Q1,out,,no
+10.1007/979-8-8688-0137-2_8,2024,Smith,Programming GPIO Pins,Maker Innovations Series,Q1,out,,no
+10.1016/b978-0-323-90793-4.00004-0,2024,Yang,Novel memristive physical unclonable function,Nanoscale Memristor Device and Circuits Design,Q1;Q2;Q3;Q4,out,,no
+10.1016/j.aei.2023.102239,2024,Koo,Simultaneous in-situ calibration for physical and virtual sensors towards digital twin-enabled building operations,Advanced Engineering Informatics,Q4,out,,no
+10.1016/j.apenergy.2024.124080,2024,Eneyew,Continuous model calibration framework for smart-building digital twin: A generative model-based approach,Applied Energy,Q4,out,,no
+10.1016/j.autcon.2023.105261,2024,Koo,Neural network-based nonintrusive calibration for an unobserved model in digital twin-enabled building operations,Automation in Construction,Q4,out,,no
+10.1016/j.mejo.2023.106022,2024,Kareem,A robust architecture of ring oscillator PUF: Enhancing cryptographic security with configurability,Microelectronics Journal,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1016/j.mejo.2023.106073,2024,Kannaujiya,Noninverting Schmitt trigger circuit with electronically tunable hysteresis,Microelectronics Journal,Q2,out,,no
+10.1016/j.mejo.2024.106434,2024,Li,Anti-machine-learning-attack strong PUF design based on multi-path delay selection strategy,Microelectronics Journal,Q7,out,,no
+10.1016/j.micpro.2023.104989,2024,Kareem,A novel low hardware configurable ring oscillator (CRO) PUF for lightweight security applications,Microprocessors and Microsystems,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1016/j.tcs.2024.114677,2024,Zhou,Robustly reusable fuzzy extractor from isogeny,Theoretical Computer Science,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1016/j.vehcom.2024.100834,2024,Sharma,HCFAIUN: A novel hyperelliptic curve and fuzzy extractor-based authentication for secure data transmission in IoT-based UAV networks,Vehicular Communications,Q8,in,C helper-data attack/defence,no
+10.1038/s41598-024-65176-0,2024,Divyanshu,Physical unclonable function using photonic spin Hall effect,Scientific Reports,Q1,out,,no
+10.1039/d4nh00420e/v1/decision1,2024,,"Decision letter for ""Concealable Physical Unclonable Function Generation and In-Memory Encryption Machine using Vertical Self-Rectifying Memristors""",,Q1;Q2,out,,no
+10.1039/d4nh00420e/v1/review1,2024,,"Review for ""Concealable Physical Unclonable Function Generation and In-Memory Encryption Machine using Vertical Self-Rectifying Memristors""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d4nh00420e/v1/review2,2024,,"Review for ""Concealable Physical Unclonable Function Generation and In-Memory Encryption Machine using Vertical Self-Rectifying Memristors""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d4nh00420e/v2/decision1,2024,,"Decision letter for ""Concealable Physical Unclonable Function Generation and In-Memory Encryption Machine using Vertical Self-Rectifying Memristors""",,Q1;Q2,out,,no
+10.1039/d4nh00420e/v2/review1,2024,,"Review for ""Concealable Physical Unclonable Function Generation and In-Memory Encryption Machine using Vertical Self-Rectifying Memristors""",,Q1;Q2;Q3;Q4,out,,no
+10.1039/d4nh00420e/v2/review2,2024,,"Review for ""Concealable Physical Unclonable Function Generation and In-Memory Encryption Machine using Vertical Self-Rectifying Memristors""",,Q1;Q2;Q3;Q4,out,,no
+10.1109/access.2024.3502250,2024,Lee,Physical-Unclonable-Function-Based Secure and Anonymous User Authentication for Smart Homes,IEEE Access,Q1,out,,no
+10.1109/asianhost63913.2024.10838475,2024,Moore,A Novel FPGA Mutually Coupled Configurable Ring Oscillator PUF,2024 Asian Hardware Oriented Security and Trust Symposium (AsianHOST),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/eit60633.2024.10609880,2024,Kulkarni,A Zero Trust Architecture employing Blockchain and Ring Oscillator Physical Unclonable Function for Internet-of-Things,2024 IEEE International Conference on Electro Information Technology (eIT),Q3,in,D comparison/RO PUF attacks,no
+10.1109/iccit64611.2024.11022544,2024,Shakil,Modeling Attack Resistant Enhanced Cryptographic Key Generation and Optimized Selection Using Crossover Ring Oscillator PUF,2024 27th International Conference on Computer and Information Technology (ICCIT),Q5;Q6;Q7,in,C helper-data attack/defence;D comparison/RO PUF attacks,no
+10.1109/isvlsi61997.2024.00159,2024,Bhatta,Advancing PUF Security Machine Learning Assisted Modeling Attacks,2024 IEEE Computer Society Annual Symposium on VLSI (ISVLSI),Q7,in,D comparison/RO PUF attacks,no
+10.1109/itc-asia62534.2024.10661320,2024,Peng,SCD-PUF: Shuffled Chaotic-dual-PUF With High Machine Learning Attack Resilience,2024 IEEE International Test Conference in Asia (ITC-Asia),Q5;Q7,in,D comparison/RO PUF attacks,no
+10.1109/itc-cscc62988.2024.10628304,2024,Hata,Leakage-based Strong PUF Operating at Ultra-Low Voltage Using a Leakage Control Approach,"2024 International Technical Conference on Circuits/Systems, Computers, and Communications (ITC-CSCC)",Q8,out,,no
+10.1109/les.2023.3299200,2024,Manivannan,Practical and Efficient PUF-Based Protocol for Authentication and Key Agreement in IoT,IEEE Embedded Systems Letters,Q10,out,,no
+10.1109/meco62516.2024.10577830,2024,Kareem,Assessing Temperature Sensitivity and Ring Oscillator Count Impact on Configurable Ring Oscillator PUF Performance,2024 13th Mediterranean Conference on Embedded Computing (MECO),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/meco62516.2024.10577906,2024,Kareem,Assessing Security and Performance: Varying Ring Oscillator Counts in Configurable Inversion Unit-based PUF,2024 13th Mediterranean Conference on Embedded Computing (MECO),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/melecon56669.2024.10608649,2024,Kareem,Unleashing the Full Potential: Increasing the Bit Configuration Options in Configurable Ring Oscillator PUF,2024 IEEE 22nd Mediterranean Electrotechnical Conference (MELECON),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/rfid-ta64374.2024.10965157,2024,Arciello,eNVM Based Physical Unclonable Function for Enhanced RFID,2024 IEEE International Conference on RFID Technology and Applications (RFID-TA),Q1,out,,no
+10.1109/sceecs61402.2024.10482058,2024,Lakhara,Comparison of Hysteresis margin and Hysteresis width Schmitt Trigger Oscillators using logic gates in 28nm CMOS Technology,"2024 IEEE International Students' Conference on Electrical, Electronics and Computer Science (SCEECS)",Q2,out,,no
+10.1109/tmc.2023.3284216,2024,Karmakar,A PUF and Fuzzy Extractor-Based UAV-Ground Station and UAV-UAV Authentication Mechanism With Intelligent Adaptation of Secure Sessions,IEEE Transactions on Mobile Computing,Q8,in,C helper-data attack/defence,no
+10.1109/wsc63780.2024.10838855,2024,Hu,Data Assimilation for Online Calibration of Simulation Digital Twin - A Case Study With Multiple Model Parameters,2024 Winter Simulation Conference (WSC),Q4,out,,no
+10.1109/wsc63780.2024.10838898,2024,Cheng,Digital Twin Calibration for Biological System-of-Systems: Cell Culture Manufacturing Process,2024 Winter Simulation Conference (WSC),Q4,out,,no
+10.1117/12.3029222,2024,Kou,DA PUF: dynamic adversarial PUF against machine learning attacks,Fourth International Conference on Machine Learning and Computer Application (ICMLCA 2023),Q7,in,D comparison/RO PUF attacks,no
+10.1186/s42400-024-00210-2,2024,Chen,Dynamic group fuzzy extractor,Cybersecurity,Q8,in,C helper-data attack/defence,no
+10.1371/journal.pone.0307801,2024,Wu,Research and application of OPC UA-based digital twin smoke alarm calibration workshop information model,PLOS ONE,Q4,out,,no
+10.2118/222960-ms,2024,Almaazmi,Supply Chain Network Optimization &amp; Simulation Model Digital Twin,ADIPEC,Q4,out,,no
+10.21203/rs.3.rs-4023282/v1,2024,Patel,Efficient Design of True Random Number Generator using multiple Ring Oscillator for key generation,,Q6,out,,no
+10.21203/rs.3.rs-4755548/v1,2024,ABULIBDEH,Kernel-based Response Extraction Approach for Efficient Configurable Ring Oscillator PUF,,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.21203/rs.3.rs-5296629/v1,2024,Narayanapuram,Secure Novel Hybrid PUF Design For Key Generation and Authentication Applications Of IoT,,Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.2139/ssrn.4734325,2024,Li,Key Space Estimation and Security Analysis of Superlattice Physical Unclonable Function,,Q1,out,,no
+10.2139/ssrn.4742807,2024,Podeti,Schmitt Trigger (ST)-Arbiter Physical Unclonable Function (APUF) with Enhanced Reliability in Key Generation for IoT-Constrained Devices,,Q2,in,A io-pin/hysteresis/RC PUF;C helper-data attack/defence,yes
+10.2139/ssrn.4923564,2024,Lee,Digital Twin Model Calibration of Hvac System Using Adaptive Domain Nelder-Mead Method,,Q4,out,,no
+10.23919/date58400.2024.10546861,2024,Dominguez,CycPUF: Cyclic Physical Unclonable Function,"2024 Design, Automation &amp;amp; Test in Europe Conference &amp;amp; Exhibition (DATE)",Q1,out,,no
+10.31234/osf.io/5pfdt,2024,Towse,Random key-press generation: Supplementary data and analysis.,,Q5,out,,no
+10.3390/e26040301,2024,Wang,Influential Metrics Estimation and Dynamic Frequency Selection Based on Two-Dimensional Mapping for JPEG-Reversible Data Hiding,Entropy,Q9,out,,no
+10.3390/e26050387,2024,Álvarez Chaves,On the Accurate Estimation of Information-Theoretic Quantities from Multi-Dimensional Sample Data,Entropy,Q9,out,,no
+10.3390/ecsa-11-20497,2024,Grossi,A Ring Oscillator-Based Physical Unclonable Function with Enhanced Challenge–Response Pairs to Improve the Security of Internet of Things Devices,ICSEE 2024,Q3,in,D comparison/RO PUF attacks,no
+10.3390/s24175674,2024,Sánchez-Solano,Hardware-Efficient Configurable Ring-Oscillator-Based Physical Unclonable Function/True Random Number Generator Module for Secure Key Management,Sensors,Q3,in,D comparison/RO PUF attacks,no
+10.36227/techrxiv.171207533.30573247/v1,2024,Abulibdeh,Area and Power Efficient Implementation of Configurable Ring Oscillator PUF,,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.47701/icohetech.v5i1.4230,2024,Amrih,Discrete Event Simulation Approach for  Pharmaceutical Industry  Calibration Laboratory Service  Digital Twin Model,"Proceeding of International Conference on Science, Health, And Technology",Q4,out,,no
+10.5220/0012449500003654,2024,Luo,Sample Size Estimation of Transfer Learning for Colorectal Cancer Detection,Proceedings of the 13th International Conference on Pattern Recognition Applications and Methods,Q9,out,,no
+10.61700/t3s3fmx8k79ms1091,2024,,Sample Size Estimation and Power Calculations with Excel,,Q9,out,,no
+10.70534/jjbe4602,2024,Liu,Stochastic Simulation and Estimation (SSE) for Design of Sample Size and Time Points in Pediatric Studies,Stochastic Simulation and Estimation (SSE) for Design of Sample Size and Time Points in Pediatric Studies,Q9,out,,no
+10.70534/yjsu8236,2024,Huang,Clinical Trial Simulation to Assess Sample Size and Power For Detecting Differences in Pharmacokinetic Exposure Metrics,Clinical Trial Simulation to Assess Sample Size and Power For Detecting Differences in Pharmacokinetic Exposure Metrics,Q9,out,,no
+arxiv:2401.07985v1,2024,Barbie,"From Digital Twins to Digital Twin Prototypes: Concepts, Formalization, and Applications",arXiv,Q4,out,,no
+arxiv:2402.07922v1,2024,Lauer-Schmaltz,Towards the Human Digital Twin: Definition and Design -- A survey,arXiv,Q4,out,,no
+arxiv:2402.08084v1,2024,Dominguez,CycPUF: Cyclic Physical Unclonable Function,arXiv,Q6;Q7,out,,no
+arxiv:2402.09386v1,2024,Garcia-Bosque,Introduction to Physically Unclonable Fuctions: Properties and Applications,arXiv,Q6,out,,no
+arxiv:2403.00177v3,2024,Kuang,Med-Real2Sim: Non-Invasive Medical Digital Twins using Physics-Informed Self-Supervised Learning,arXiv,Q4,out,,no
+arxiv:2403.07162v3,2024,Michael,Digital Twin Evolution for Sustainable Smart Ecosystems,arXiv,Q4,out,,no
+arxiv:2404.14362v2,2024,Bongartz,Bistable Organic Electrochemical Transistors: Enthalpy vs. Entropy,arXiv,Q2,out,,no
+arxiv:2407.02018v3,2024,Barzaghi,A Proposal for a FAIR Management of 3D Data in Cultural Heritage: The Aldrovandi Digital Twin Case,arXiv,Q4,out,,no
+arxiv:2407.07575v2,2024,Xie,Resource Allocation for Twin Maintenance and Computing Task Processing in Digital Twin Vehicular Edge Computing Network,arXiv,Q4,out,,no
+arxiv:2407.18779v2,2024,Ali,Foundation Models for the Digital Twin Creation of Cyber-Physical Systems,arXiv,Q4,out,,no
+arxiv:2408.12634v1,2024,Sakhinana,Joint Hypergraph Rewiring and Memory-Augmented Forecasting Techniques in Digital Twin Technology,arXiv,Q4,out,,no
+arxiv:2411.00681v1,2024,Al-Shareeda,AI-based traffic analysis in digital twin networks,arXiv,Q4,out,,no
+arxiv:2411.18798v1,2024,Huang,Formal Verification of Digital Twins with TLA and Information Leakage Control,arXiv,Q4,out,,no
+10.1007/s10470-023-02180-w,2023,Srivastava,BTI resilient TG-based high-performance ring oscillator for PUF design,Analog Integrated Circuits and Signal Processing,Q6,in,D comparison/RO PUF attacks,no
+10.1007/s11227-023-05507-6,2023,Singh,TFAS: two factor authentication scheme for blockchain enabled IoMT using PUF and fuzzy extractor,The Journal of Supercomputing,Q8,in,C helper-data attack/defence,no
+10.1016/j.compeleceng.2022.108540,2023,Ni,PI PUF: A Processor-Intrinsic PUF for IoT,Computers and Electrical Engineering,Q10,out,,no
+10.1016/j.ins.2023.01.102,2023,Li,Defending against model extraction attacks with physical unclonable function,Information Sciences,Q4,out,,no
+10.1016/j.tcs.2022.12.031,2023,Zhou,Computational fuzzy extractor from LWE,Theoretical Computer Science,Q8,in,C helper-data attack/defence,no
+10.1016/j.vlsi.2022.12.009,2023,Khan,ProHys PUF: A Proteresis - Hysteresis switch based Physical Unclonable Function,Integration,Q2,in,A io-pin/hysteresis/RC PUF,yes
+10.1080/02564602.2023.2214539,2023,Podeti,Recursive Challenge Feed Arbiter Physical Unclonable Function (RC-FAPUF) In 180nm Process For Reliable Key Generation In IOT Security,IETE Technical Review,Q3,in,A io-pin/hysteresis/RC PUF;C helper-data attack/defence,no
+10.1109/access.2023.3260841,2023,Jiang,A Design Strategy to Improve Machine Learning Resiliency for Ring Oscillator Physically Unclonable Function,IEEE Access,Q3,in,D comparison/RO PUF attacks,no
+10.1109/ants59832.2023.10468928,2023,Shah,Reliable key generation for authentication and encryption using RO PUF on FPGA,2023 IEEE International Conference on Advanced Networks and Telecommunications Systems (ANTS),Q5;Q10,in,C helper-data attack/defence;D comparison/RO PUF attacks,no
+10.1109/asicon58565.2023.10396359,2023,Wu,Design of PUF Circuit Based on Charge Leakage of Cascade Dynamic Gate,2023 IEEE 15th International Conference on ASIC (ASICON),Q8,out,,no
+10.1109/iccad57653.2023.10152413,2023,Kareem,Machine Learning Vulnerability Assessment of Ring Oscillator Physical Unclonable Functions,"2023 International Conference on Control, Automation and Diagnosis (ICCAD)",Q3;Q7,in,D comparison/RO PUF attacks,no
+10.1109/icet58434.2023.10211600,2023,Xu,A High Security Encryption Circuit Based on Ring Oscillator PUF and Secure Scan Chain,2023 6th International Conference on Electronics Technology (ICET),Q6,in,D comparison/RO PUF attacks,no
+10.1109/iscas46773.2023.10181972,2023,Shah,Reconfigurable Leakage-based Weak PUF in 65nm CMOS with 0.63% instability,2023 IEEE International Symposium on Circuits and Systems (ISCAS),Q8,out,,no
+10.1109/mwscas57524.2023.10405893,2023,Sen,Invited: Ring-Oscillator Physical Unclonable Function (RO-PUF) Based PRBS Generation as a Device Signature in Distributed Brain Implants,2023 IEEE 66th International Midwest Symposium on Circuits and Systems (MWSCAS),Q3;Q6,in,D comparison/RO PUF attacks,no
+10.1109/mwscas57524.2023.10406125,2023,Bommana,Schmitt-Trigger Based Physically Unclonable Function with Variable Vt,2023 IEEE 66th International Midwest Symposium on Circuits and Systems (MWSCAS),Q2,in,A io-pin/hysteresis/RC PUF,yes
+10.1109/nrsc58893.2023.10153063,2023,Hamza,FPGA-Based Modified Ring Oscillator Physical Unclonable Function for Internet of Vehicles,2023 40th National Radio Science Conference (NRSC),Q3,in,D comparison/RO PUF attacks,no
+10.1109/piers59004.2023.10221389,2023,Ye,A Novel Frequency-Adjustable RC Relaxation Oscillator with Low Power Consumption,2023 Photonics &amp; Electromagnetics Research Symposium (PIERS),Q3,out,,no
+10.1109/prime58259.2023.10161973,2023,Kannaujiya,Noninverting Schmitt Trigger Circuit with Improved Hysteresis Behavior,2023 18th Conference on Ph.D Research in Microelectronics and Electronics (PRIME),Q2,out,,no
+10.1109/smacd58065.2023.10192224,2023,Aparicio-Téllez,Design Strategies to Select the Best Locations in a Ring Oscillator PUF,"2023 19th International Conference on Synthesis, Modeling, Analysis and Simulation Methods and Applications to Circuit Design (SMACD)",Q7,in,D comparison/RO PUF attacks,no
+10.1109/smacd58065.2023.10192237,2023,Takaloo,Uniformity Adjustment of Delay-Based Physical Unclonable Function: Modeling and Analysis,"2023 19th International Conference on Synthesis, Modeling, Analysis and Simulation Methods and Applications to Circuit Design (SMACD)",Q4,out,,no
+10.1109/tencon58879.2023.10322385,2023,Toledo,Low Power Gate Voltage Controlled Schmitt Trigger with Adjustable Hysteresis and 0.1V<sub>th</sub> Margin in 22nm FDSOI,TENCON 2023 - 2023 IEEE Region 10 Conference (TENCON),Q2,out,,no
+10.1109/wsc60868.2023.10408262,2023,Rao,Cityscape: A City-Level Digital Twin Model Generator for Simulation &amp; Analyses,2023 Winter Simulation Conference (WSC),Q4,out,,no
+10.1201/9781003386599-11,2023,Kumar,Cyber-attack detection applying machine learning approach,"Applications of Mathematical Modeling, Machine Learning, and Intelligent Computing for Industrial Development",Q7,out,,no
+10.1504/ijcc.2023.10053098,2023,Devi M,PUF Based on Chip Comparison Technique for Trustworthy Scan Design Data Security against Side Channel Attack,International Journal of Cloud Computing,Q5,out,,no
+10.1504/ijcc.2023.130899,2023,I.,PUF based on chip comparison technique for trustworthy scan design data security against side channel attack,International Journal of Cloud Computing,Q5,out,,no
+10.21203/rs.3.rs-3178414/v1,2023,Vega,FLEX PUF: A Flexible Physical Unclonable Function Design Using Configurable Templates,,Q1;Q2,out,,no
+10.2139/ssrn.4326598,2023,Koo,Simultaneous In-Situ Calibration for Physical and Virtual Sensor Fusion Towards Digital Twin-Enabled Building Operation,,Q4,out,,no
+10.2139/ssrn.4499569,2023,Lee,Digital Twin Model Calibration of Hvac System Using Adaptive Domain Nelder-Mead Method,,Q4,out,,no
+10.23939/acps2023.01.043,2023,,Embedded Systems Multimedia Framework for Microcontroller Devices,Advances in Cyber-Physical Systems,Q10,out,,no
+10.3390/asec2023-15948,2023,Saadvikaa,PUF Modeling Attacks Using Deep Learning and Machine Learning Algorithms,The 4th International Electronic Conference on Applied Sciences,Q7,in,D comparison/RO PUF attacks,no
+10.3390/e25040611,2023,Guan,Sample Size Calculations in Simple Linear Regression: A New Approach,Entropy,Q9,out,,no
+10.3390/math12010079,2023,Xie,Physical-Unclonable-Function-Based Lightweight Three-Factor Authentication for Multiserver Architectures,Mathematics,Q1;Q2,out,,no
+10.3390/s23094410,2023,Aparicio-Téllez,Oscillator Selection Strategies to Optimize a Physically Unclonable Function for IoT Systems Security,Sensors,Q3,out,,no
+10.3390/s23156769,2023,Vinko,Microcontroller-Based PUF for Identity Authentication and Tamper Resistance of Blockchain-Compliant IoT Devices,Sensors,Q10,out,,no
+10.34028/iajit/20/5/7,2023,Rajendran,Multi-level Attack with Dynamic S-box Variable key Pattern Generation for Key Cohort Using AES,The International Arab Journal of Information Technology,Q5,out,,no
+10.36227/techrxiv.23891277.v2,2023,Sadhu,P M V U Auth: Physical Unclonable Function and Machine Learning based Zero Knowledge Internet of Vehicle Unlock and Authentication Framework,,Q1,out,,no
+10.36334/modsim.2023.seo610,2023,,Digital twin�based river-system model,"MODSIM2023, 25th International Congress on Modelling and Simulation.",Q4,out,,no
+10.3850/978-981-18-8071-1_p739-cd,2023,Antonello,Surrogate Model-Based Calibration of a Flying Satellite Battery Digital Twin,Proceeding of the 33rd European Safety and Reliability Conference,Q4,out,,no
+10.46354/i3m.2023.emss.016,2023,,Comparative Analysis of Digital Twin and Cyber-Physical System Concepts,"Proceedings of the 35th European Modeling &amp; Simulation Symposium, EMSS",Q4,out,,no
+10.5220/0012123100003546,2023,Barbosa,Towards a Digital Twin Simulation for Cycle Times Analysis in a Cyber-Physical Production System,"Proceedings of the 13th International Conference on Simulation and Modeling Methodologies, Technologies and Applications",Q4,out,,no
+10.7287/peerj-cs.1349v0.1/reviews/1,2023,,"Peer Review #1 of ""An anti-collusion attack defense method for physical layer key generation scheme based on transmission delay (v0.1)""",,Q5,out,,no
+10.7287/peerj-cs.1349v0.1/reviews/2,2023,,"Peer Review #2 of ""An anti-collusion attack defense method for physical layer key generation scheme based on transmission delay (v0.1)""",,Q5,out,,no
+10.7287/peerj-cs.1349v0.1/reviews/3,2023,,"Peer Review #3 of ""An anti-collusion attack defense method for physical layer key generation scheme based on transmission delay (v0.1)""",,Q5,out,,no
+10.7287/peerj-cs.1349v0.2/reviews/2,2023,,"Peer Review #2 of ""An anti-collusion attack defense method for physical layer key generation scheme based on transmission delay (v0.2)""",,Q5,out,,no
+10.7287/peerj-cs.1349v0.2/reviews/3,2023,,"Peer Review #3 of ""An anti-collusion attack defense method for physical layer key generation scheme based on transmission delay (v0.2)""",,Q5,out,,no
+arxiv:2301.11283v1,2023,Alkhateeb,Real-Time Digital Twins: Vision and Research Directions for 6G and Beyond,arXiv,Q4,out,,no
+arxiv:2302.01015v1,2023,Modaresi,OpenSpike: An OpenRAM SNN Accelerator,arXiv,Q2,out,,no
+arxiv:2304.01714v4,2023,Kolchinsky,"Thermodynamic bounds on spectral perturbations, with applications to oscillations and relaxation dynamics",arXiv,Q3,out,,no
+arxiv:2305.05775v2,2023,Sen,Modified Ring-Oscillator Physical Unclonable Function (RO-PUF) based PRBS Generation as a Device Signature in Distributed Brain Implants,arXiv,Q6,in,D comparison/RO PUF attacks,no
+arxiv:2306.00706v1,2023,Bikulov,Oscillations in p-adic diffusion processes and simulation of the conformational dynamics of protein,arXiv,Q3,out,,no
+arxiv:2306.01772v2,2023,Moodley,Re-imagining health and well-being in low resource African settings using an augmented AI system and a 3D digital twin,arXiv,Q4,out,,no
+arxiv:2306.03219v3,2023,Spaulding-Astudillo,A simple model for the emergence of relaxation-oscillator convection,arXiv,Q3,out,,no
+arxiv:2308.15168v1,2023,Karabulut,Ontologies in Digital Twins: A Systematic Literature Review,arXiv,Q4,out,,no
+arxiv:2310.06106v2,2023,Santos,Theory and modeling of molecular modes in the NMR relaxation of fluids,arXiv,Q3,out,,no
+arxiv:2310.12880v2,2023,Yigit,TwinPot: Digital Twin-assisted Honeypot for Cyber-Secure Smart Seaports,arXiv,Q4,out,,no
+arxiv:2311.05748v1,2023,Barbie,Enabling Automated Integration Testing of Smart Farming Applications via Digital Twin Prototypes,arXiv,Q4,out,,no
+10.1002/emt.30921,2022,Hope,Better use of data combined with a personalized approach leads to enrollment success,Enrollment Management Report,Q8,out,,no
+10.1007/978-3-030-96466-5_11,2022,Podeti,ReOPUF: Relaxation Oscillator Physical Unclonable Function for Reliable Key Generation in IoT Security,IFIP Advances in Information and Communication Technology,Q3,in,A io-pin/hysteresis/RC PUF;C helper-data attack/defence,yes
+10.1007/978-3-031-19185-5_1,2022,Tehranipoor,Intrinsic Racetrack PUF,Hardware Security Primitives,Q10,out,,no
+10.1007/978-3-031-19185-5_2,2022,Tehranipoor,Intrinsic-Transient PUF,Hardware Security Primitives,Q10,out,,no
+10.1007/978-3-031-19185-5_3,2022,Tehranipoor,Direct Intrinsic Characterization PUF,Hardware Security Primitives,Q10,out,,no
+10.1109/access.2022.3165284,2022,Ali Pour,Helper Data Masking for Physically Unclonable Function-Based Key Generation Algorithms,IEEE Access,Q5,in,C helper-data attack/defence,yes
+10.1109/asiancon55314.2022.9908649,2022,S,PUF Based Cryptographic Key Generation,2022 2nd Asian Conference on Innovation in Technology (ASIANCON),Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1109/csde56538.2022.10089336,2022,Kim,A Secure Authentication and Key Establishment Scheme using PUF in Vehicular Ad-Hoc Network,2022 IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE),Q5,out,,no
+10.1109/ets54262.2022.9810418,2022,Gutierrez,On-Line Reliability Estimation of Ring Oscillator PUF,2022 IEEE European Test Symposium (ETS),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/iaecst57965.2022.10062048,2022,Qu,Multi-physical Field Simulation and Parameter Inversion Method Based on Digital Twin Model,2022 4th International Academic Exchange Conference on Science and Technology Innovation (IAECST),Q4,out,,no
+10.1109/iccs56666.2022.9936428,2022,Zhang,High Precision RC Relaxation Oscillator for Wide Supply Voltage Swing from 2.5V to 5.5V,2022 IEEE 4th International Conference on Circuits and Systems (ICCS),Q3,out,,no
+10.1109/icece57408.2022.10088891,2022,Amin,Design of a Highly Randomized Crossover Ring Oscillator Physical Unclonable Function,2022 12th International Conference on Electrical and Computer Engineering (ICECE),Q3,in,D comparison/RO PUF attacks,no
+10.1109/icee55646.2022.9827203,2022,Varmazabadi,CNTFET Technology-based adjustable Hysteresis Schmitt Trigger circuit for Energy-Efficient application,2022 30th International Conference on Electrical Engineering (ICEE),Q2,out,,no
+10.1109/icfeict57213.2022.00032,2022,He,A Design of Key Generation Unit Based on SRAM PUF,"2022 2nd International Conference on Frontiers of Electronics, Information and Computation Technologies (ICFEICT)",Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1109/icfpt56656.2022.9974597,2022,Cook,Cloning the Unclonable: Physically Cloning an FPGA Ring-Oscillator PUF,2022 International Conference on Field-Programmable Technology (ICFPT),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/iciset54810.2022.9775831,2022,Hu,Transient Effect Ring Oscillator PUF Based on Programmable Delay Lines,"2022 International Conference on Innovations in Science, Engineering and Technology (ICISET)",Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/icm56065.2022.10005496,2022,Al-Tamimi,Memristors Threshold Based Physical Unclonable Function,2022 International Conference on Microelectronics (ICM),Q1;Q2,out,,no
+10.1109/ieem55944.2022.9989841,2022,Lin,An Integrated Digital Twin Simulation and Scheduling System under Cyber-physical Digital Twin Environment,2022 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM),Q4,out,,no
+10.1109/irtm54583.2022.9791645,2022,Manna,Small Sample Estimation of Classification Metrics,2022 Interdisciplinary Research in Technology and Management (IRTM),Q9,out,,no
+10.1109/iscas48785.2022.9937229,2022,Shifman,"Mirror
+                    <sup>N</sup>
+                    PUF: Harvesting Multiple Independent Bits From Each PUF Cell in 65nm",2022 IEEE International Symposium on Circuits and Systems (ISCAS),Q8,out,,no
+10.1109/iscas48785.2022.9937354,2022,Rizk,A Cost-Efficient Reversible-Based Reconfigurable Ring Oscillator Physical Unclonable Function,2022 IEEE International Symposium on Circuits and Systems (ISCAS),Q3,in,D comparison/RO PUF attacks,no
+10.1109/isocc56007.2022.10031300,2022,Dang,A Novel Ring Oscillator PUF for FPGA Based on Feedforward Ring Oscillators,2022 19th International SoC Design Conference (ISOCC),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/pkia56009.2022.9952259,2022,Roy,Random Number Generation for PKI Using Controlled Anderson PUF,2022 IEEE International Conference on Public Key Infrastructure and its Applications (PKIA),Q5;Q10,out,,no
+10.1109/tcad.2022.3197696,2022,Wu,FLAM-PUF: A Response–Feedback-Based Lightweight Anti-Machine-Learning-Attack PUF,IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems,Q7,out,,no
+10.1109/tvlsi.2022.3144236,2022,Elmitwalli,Machine Learning Attack Resistant Area-Efficient Reconfigurable Ising-PUF,IEEE Transactions on Very Large Scale Integration (VLSI) Systems,Q7,in,D comparison/RO PUF attacks,no
+10.20944/preprints202209.0129.v1,2022,Martínez-Rodríguez,Efficient RO-PUF for Generation of Identifiers and Keys in Resource-Constrained Embedded Systems,,Q10,in,D comparison/RO PUF attacks,no
+10.22541/au.166307403.30763992/v1,2022,Wei,A 0.0043mm^2 0.085μW/MHz relaxation oscillator using a charge-prestored asymmetric swing R-RC network,,Q3,out,,no
+10.23919/cisti54924.2022.9820289,2022,Kareem,Towards Performance Optimization of Ring Oscillator PUF using Xilinx FPGA,2022 17th Iberian Conference on Information Systems and Technologies (CISTI),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.25073/2588-1086/vnucsce.306,2022,Hoang,Stabilizing Techniques for Secure On-chip Key Generation Based on RO-PUF,VNU Journal of Science: Computer Science and Communication Engineering,Q5,in,C helper-data attack/defence;D comparison/RO PUF attacks,no
+10.26754/jjii3a.20227127,2022,Fernández,Jorge Fernández - Ring Oscillator PUF on FPGA: Design and Characterisation by Using Second-Order Compensated Measurement,Jornada de Jóvenes Investigadores del I3A,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.3233/jifs-200469,2022,Sathish,RETRACTED: Biometric authentication utilizing fuzzy extractor with PSO based security ensuring the data security mechanism as Trio in Cloud,Journal of Intelligent &amp; Fuzzy Systems,Q8,in,C helper-data attack/defence,no
+10.32614/cran.package.rdssamplesize,2022,Wang,RDSsamplesize: RDS Sample Size Estimation and Power Calculation,CRAN: Contributed Packages,Q9,out,,no
+10.3390/cryptography6040051,2022,Martínez-Rodríguez,Efficient RO-PUF for Generation of Identifiers and Keys in Resource-Constrained Embedded Systems,Cryptography,Q10,in,D comparison/RO PUF attacks,no
+10.3390/electronics11040653,2022,Ali-Pour,Strong PUF Enrollment with Machine Learning: A Methodical Approach,Electronics,Q8,out,,no
+10.3390/electronics11234028,2022,Rojas-Muñoz,True Random Number Generation Capability of a Ring Oscillator PUF for Reconfigurable Devices,Electronics,Q6,in,D comparison/RO PUF attacks,no
+10.3390/s22093446,2022,Chee,Electrocardiogram Biometrics Using Transformer’s Self-Attention Mechanism for Sequence Pair Feature Extractor and Flexible Enrollment Scope Identification,Sensors,Q8,out,,no
+10.35596/2522-9613-2022-28-1-27-38,2022,Shamyna,Investigation of the Timing Parameters of The Arbiter-Based Physically Unclonable Function Using a Ring Oscillator,Digital Transformation,Q3,in,D comparison/RO PUF attacks,no
+10.36227/techrxiv.21761438,2022,Nanditha,Design of a Unified XOR Ring Oscillator PUF-TRNG Circuit in 45nm CMOS Technology,,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.36227/techrxiv.21761438.v1,2022,Nanditha,Design of a Unified XOR Ring Oscillator PUF-TRNG Circuit in 45nm CMOS Technology,,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.4018/978-1-7998-9430-8.ch007,2022,Narasimhan,Masked Transient Effect Ring Oscillator Physical Unclonable Function Against Machine Learning Attacks,"Advances in Information Security, Privacy, and Ethics",Q3;Q7,in,D comparison/RO PUF attacks,no
+10.4324/9781003179757-14,2022,Almonroeder,Sample size estimation,Advanced Statistics for Physical and Occupational Therapy,Q9,out,,no
+10.7249/rra1853-1,2022,,"Imputation of Race and Ethnicity in Health Insurance Marketplace Enrollment Data, 2015&amp;ndash;2022 Open Enrollment Periods",,Q8,out,,no
+10.7554/elife.78520.sa0,2022,Zaidi,Editor's evaluation: Metrics of high cofluctuation and entropy to describe control of cardiac function in the stellate ganglion,,Q9,out,,no
+arxiv:2204.11343v1,2022,Far,"Applying Digital Twins in Metaverse: User Interface, Security and Privacy Challenges",arXiv,Q4,out,,no
+arxiv:2204.13859v1,2022,Zhao,A Digital Twin Framework for Cyber Security in Cyber-Physical Systems,arXiv,Q4,out,,no
+arxiv:2206.03253v1,2022,Mariani,"About Digital Twins, agents, and multiagent systems: a cross-fertilisation journey",arXiv,Q4,out,,no
+arxiv:2206.03440v2,2022,Stangherlin,Enhancing Strong PUF Security with Non-monotonic Response Quantization,arXiv,Q7,out,,no
+arxiv:2206.10462v2,2022,Kunzer,"The Digital Twin Landscape at the Crossroads of Predictive Maintenance, Machine Learning and Physics Based Modeling",arXiv,Q4,out,,no
+arxiv:2208.08945v4,2022,Sen,Physical interpretation of non-normalizable harmonic oscillator states and relaxation to pilot-wave equilibrium,arXiv,Q3,out,,no
+arxiv:2208.12904v1,2022,Thelen,"A Comprehensive Review of Digital Twin -- Part 2: Roles of Uncertainty Quantification and Optimization, a Battery Digital Twin, and Perspectives",arXiv,Q4,out,,no
+arxiv:2208.14197v2,2022,Thelen,A Comprehensive Review of Digital Twin -- Part 1: Modeling and Twinning Enabling Technologies,arXiv,Q4,out,,no
+arxiv:2209.10210v2,2022,Blyth,Numerical methods for control-based continuation of relaxation oscillations,arXiv,Q3,out,,no
+arxiv:2210.17402v2,2022,Auweraer,The Executable Digital Twin: merging the digital and the physics worlds,arXiv,Q4,out,,no
+arxiv:2211.02996v1,2022,Shi,Accurate control to run and stop chemical reactions via relaxation oscillators,arXiv,Q3,out,,no
+arxiv:2212.00865v2,2022,Keilegavlen,PoroTwin: A digital twin for a FluidFlower rig,arXiv,Q4,out,,no
+arxiv:2212.05937v1,2022,Lin,Human Digital Twin: A Survey,arXiv,Q4,out,,no
+10.1007/s10623-021-00843-1,2021,Cui,Robustly reusable fuzzy extractor with imperfect randomness,"Designs, Codes and Cryptography",Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1007/s10836-021-05946-0,2021,Bai,A Secure and Robust PUF-based Key Generation with Wiretap Polar Coset Codes,Journal of Electronic Testing,Q5;Q10,in,C helper-data attack/defence,no
+10.1007/s41980-021-00534-6,2021,Gönen,A Key Manipulation Attack on Some Recent Isogeny-Based Key Agreement Protocols,Bulletin of the Iranian Mathematical Society,Q5,out,,no
+10.1016/j.ins.2021.08.021,2021,Ma,Threshold reusable fuzzy extractor and an application to joint access control via biometric information,Information Sciences,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1016/j.mejo.2021.105129,2021,Nejati,A bulk-driven differential CMOS schmitt trigger with adjustable hysteresis for ultra-low-voltage operation,Microelectronics Journal,Q2,out,,no
+10.1016/j.mejo.2021.105263,2021,Zhang,A high reliability physically unclonable function based on multiple tunable ring oscillator,Microelectronics Journal,Q3,in,D comparison/RO PUF attacks,no
+10.1016/j.micpro.2020.103369,2021,Laban,Leakage free helper data storage in microcontroller based PUF implementation,Microprocessors and Microsystems,Q5;Q8;Q10,in,C helper-data attack/defence,yes
+10.1093/comjnl/bxab185,2021,Ma,Reusable Group Fuzzy Extractor and Group-Shared Bitcoin Wallet,The Computer Journal,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1109/access.2021.3058678,2021,Zayed,Ultra-Low Power Oscillator Collapse Physical Unclonable Function Based on FinFET,IEEE Access,Q3,out,,no
+10.1109/asicon52560.2021.9620491,2021,Zhou,Matrix Encryption based Anti-Machine Learning Attack Algorithm for Strong PUF,2021 IEEE 14th International Conference on ASIC (ASICON),Q7,in,D comparison/RO PUF attacks,no
+10.1109/fuzz45933.2021.9494580,2021,Polap,Image features extractor based on hybridization of fuzzy controller and meta-heuristic,2021 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE),Q8,out,,no
+10.1109/gcce53005.2021.9621806,2021,Soga,Physical Unclonable Function Using Hartley Oscillator,2021 IEEE 10th Global Conference on Consumer Electronics (GCCE),Q1;Q2;Q3,out,,no
+10.1109/icc42927.2021.9500384,2021,Renault,Communication Security in VANETs based on the Physical Unclonable Function,ICC 2021 - IEEE International Conference on Communications,Q1,out,,no
+10.1109/icccs52626.2021.9449179,2021,Alamro,Machine Learning Attack on a Multiplexer PUF Variant Using Silicon Data: a Case Study on rMPUFs,2021 IEEE 6th International Conference on Computer and Communication Systems (ICCCS),Q5;Q7,in,D comparison/RO PUF attacks,no
+10.1109/icta53157.2021.9661756,2021,Duan,A Lightweight Magnetic Strong Physical Unclonable Function,"2021 IEEE International Conference on Integrated Circuits, Technologies and Applications (ICTA)",Q1,out,,no
+10.1109/ictc52510.2021.9621147,2021,Tran,Stabilizing On-chip Secure Key Generation Using RO-PUF,2021 International Conference on Information and Communication Technology Convergence (ICTC),Q5;Q10,in,C helper-data attack/defence;D comparison/RO PUF attacks,no
+10.1109/iscas51556.2021.9401135,2021,Zheng,Secure Mutual Authentication and Key-Exchange Protocol between PUF-Embedded IoT Endpoints,2021 IEEE International Symposium on Circuits and Systems (ISCAS),Q10,out,,no
+10.1109/isqed51717.2021.9424335,2021,Stangherlin,Reliable Strong PUF Enrollment and Operation with Temperature and Voltage Optimization,2021 22nd International Symposium on Quality Electronic Design (ISQED),Q8,out,,no
+10.1109/isscc42613.2021.9365829,2021,Park,36.4 A Physically Unclonable Function Combining a Process Mismatch Amplifier in an Oscillator Collapse Topology,2021 IEEE International Solid- State Circuits Conference (ISSCC),Q3,out,,no
+10.1109/isvlsi51109.2021.00071,2021,Ebrahimabadi,Countering PUF Modeling Attacks through Adversarial Machine Learning,2021 IEEE Computer Society Annual Symposium on VLSI (ISVLSI),Q7,in,D comparison/RO PUF attacks,no
+10.1109/jssc.2021.3050959,2021,Taneja,PUF Architecture with Run-Time Adaptation for Resilient and Energy-Efficient Key Generation via Sensor Fusion,IEEE Journal of Solid-State Circuits,Q5,in,C helper-data attack/defence,no
+10.1109/lcomm.2021.3070845,2021,Bai,A Novel Key Generation Scheme Using Quaternary PUF Responses and Wiretap Polar Coding,IEEE Communications Letters,Q5;Q10,in,C helper-data attack/defence,no
+10.1109/nca53618.2021.9685239,2021,Khalfaoui,Water- PUF: An Insider Threat Resistant PUF Enrollment Protocol Based on Machine Learning Watermarking,2021 IEEE 20th International Symposium on Network Computing and Applications (NCA),Q8,out,,no
+10.1109/socc52499.2021.9739636,2021,Rizk,A Cost-Efficient Reversible-Based Configurable Ring Oscillator Physical Unclonable Function,2021 IEEE 34th International System-on-Chip Conference (SOCC),Q3,in,D comparison/RO PUF attacks,no
+10.1109/tifs.2021.3089854,2021,Zhang,A SC PUF Standard Cell Used for Key Generation and Anti-Invasive-Attack Protection,IEEE Transactions on Information Forensics and Security,Q5,in,C helper-data attack/defence,no
+10.1142/9789811228872_0016,2021,,SAMPLE SIZE ESTIMATION,Statistical Methods for Biomedical Research,Q9,out,,no
+10.1142/s021812662250089x,2021,Li,An Improved PMU Data Manipulation Attack Model,"Journal of Circuits, Systems and Computers",Q5,out,,no
+10.1201/9781003196938-11,2021,Rossi,GPIO Peripheral—Digital Input/Output,Introduction to Microcontroller Programming for Power Electronics Control Applications,Q1,out,,no
+10.1364/aio.2021.w2a.4,2021,Mauldin,Time-Domain Optical Fiber Physical Unclonable Function Reader via Minimal Overhead Reflectometer,Applied Industrial Optics 2021,Q1,out,,no
+10.2139/ssrn.3849487,2021,Das,Scattering of Perfect Optical Vortex Beam: Physical Unclonable Function.,SSRN Electronic Journal,Q1;Q2;Q3;Q4,out,,no
+10.2139/ssrn.4104544,2021,Das,Scattering of Perfect Optical Vortex beams: Physical Unclonable Function,SSRN Electronic Journal,Q1;Q2;Q3;Q4,out,,no
+10.26868/25222708.2021.30117,2021,Vering,Digital Twin Design with on-line calibration for HVAC systems in buildings,Building Simulation Conference Proceedings,Q4,out,,no
+10.3390/electronics10121479,2021,Alheyasat,Estimation during Design Phases of Suitable SRAM Cells for PUF Applications Using Separatrix and Mismatch Metrics,Electronics,Q9,out,,no
+10.3390/electronics10141691,2021,Mehdi,PUF-Based Key Generation Scheme for Secure Group Communication Using MEMS,Electronics,Q5;Q6,in,C helper-data attack/defence,no
+10.3390/s21113920,2021,Matuszewski,Physical Unclonable Function Based on the Internal State Transitions of a Fibonacci Ring Oscillator,Sensors,Q3,in,D comparison/RO PUF attacks,no
+10.3390/s21248415,2021,Khalfaoui,Security Analysis of Machine Learning-Based PUF Enrollment Protocols: A Review,Sensors,Q8,out,,no
+10.36227/techrxiv.14214401,2021,Hu,Compact FPGA Ring Oscillator Physical Unclonable Functions Circuits Based on Intertwined Programmable Delay Paths,,Q3,in,D comparison/RO PUF attacks,no
+10.36227/techrxiv.14214401.v1,2021,Hu,Compact FPGA Ring Oscillator Physical Unclonable Functions Circuits Based on Intertwined Programmable Delay Paths,,Q3,in,D comparison/RO PUF attacks,no
+10.36227/techrxiv.14214401.v2,2021,Hu,Compact FPGA Ring Oscillator Physical Unclonable Functions Circuits Based on Intertwined Programmable Delay Paths,,Q3,in,D comparison/RO PUF attacks,no
+10.3724/sp.j.1089.2021.18561,2021,Ma,Adjustable and Configurable Ring Oscillator Physical Unclonable Function,Journal of Computer-Aided Design &amp; Computer Graphics,Q3,in,D comparison/RO PUF attacks,no
+10.5220/0010550906980703,2021,Roy,PUF based Lightweight Authentication and Key Exchange Protocol for IoT,Proceedings of the 18th International Conference on Security and Cryptography,Q5,out,,no
+10.54499/2021.05692.bd,2021,,,,Q4,out,,no
+10.59350/kd980-hte70,2021,Winston,Reusable Data Attributes,,Q8,out,,no
+10.59350/w3c1y-94169,2021,Winston,Reusable Data Attributes,,Q8,out,,no
+arxiv:2102.02428v1,2021,Xu,A Game-Theoretic Approach to Secure Estimation and Control for Cyber-Physical Systems with a Digital Twin,arXiv,Q4,out,,no
+arxiv:2102.03341v1,2021,Park,Challenges in Digital Twin Development for Cyber-Physical Production Systems,arXiv,Q4,out,,no
+arxiv:2105.05800v1,2021,Schwartz,Linking Physical Objects to Their Digital Twins via Fiducial Markers Designed for Invisibility to Humans,arXiv,Q4,out,,no
+arxiv:2107.14109v1,2021,Yukcu,Digital Twin As A Cost Reduction Method,arXiv,Q4,out,,no
+arxiv:2108.03424v1,2021,Bagchi,Heat transport in long-ranged anharmonic oscillator models,arXiv,Q3,out,,no
+arxiv:2109.08632v1,2021,Mortlock,Graph Learning for Cognitive Digital Twins in Manufacturing Systems,arXiv,Q4,out,,no
+arxiv:2111.14336v2,2021,Lin,Non-minimal Lorentz invariance violation in light of muon anomalous magnetic moment and long-baseline neutrino oscillation data,arXiv,Q3,out,,no
+arxiv:2112.03083v1,2021,Heimburg,"Damped physical oscillators, temperature and chemical clocks",arXiv,Q3,out,,no
+10.1007/978-1-4842-5881-1_8,2020,Smith,Programming GPIO Pins,Programming with 64-Bit ARM Assembly Language,Q1,out,,no
+10.1007/978-3-030-39903-0_1072,2020,Turner,Sample Size Estimation,Encyclopedia of Behavioral Medicine,Q9,out,,no
+10.1007/s13389-020-00240-9,2020,Shiozaki,Simple electromagnetic analysis attack based on geometric leak on ASIC implementation of ring-oscillator PUF,Journal of Cryptographic Engineering,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1016/b978-0-12-815328-4.00021-8,2020,Riffenburgh,Sample size estimation,Statistics in Medicine,Q9,out,,no
+10.1016/j.mejo.2020.104844,2020,Gong,Design and implementation of robust and low-cost SRAM PUF using PMOS and linear shift register extractor,Microelectronics Journal,Q8,out,,no
+10.1016/j.physa.2020.124291,2020,Avaroğlu,The implementation of ring oscillator based PUF designs in Field Programmable Gate Arrays using of different challenge,Physica A: Statistical Mechanics and its Applications,Q6,in,D comparison/RO PUF attacks,no
+10.1080/16168658.2020.1775332,2020,Emovon,FUZZY TOPSIS Application in Materials Analysis for Economic Production of Cashew Juice Extractor,Fuzzy Information and Engineering,Q8,out,,no
+10.1093/comjnl/bxaa010,2020,Li,Reusable Fuzzy Extractor Based on the LPN Assumption,The Computer Journal,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1093/oso/9780190636685.003.0018,2020,Tu,Entropy-Based Model Averaging Estimation of Nonparametric Models,Advances in Info-Metrics,Q9,out,,no
+10.1109/access.2020.2974626,2020,Gong,Secure Secret Key and Private Key Generation in Source-Type Model With a Trusted Helper,IEEE Access,Q5,out,,no
+10.1109/access.2020.3021205,2020,Deng,Configurable Ring Oscillator PUF Using Hybrid Logic Gates,IEEE Access,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/ats49688.2020.9301590,2020,Shintani,LBIST-PUF: An LBIST Scheme Towards Efficient Challenge-Response Pairs Collection and Machine-Learning Attack Tolerance Improvement,2020 IEEE 29th Asian Test Symposium (ATS),Q7,out,,no
+10.1109/cads50570.2020.9211853,2020,Moradi,CMOS Arbiter Physical Unclonable Function with Selecting Modules,2020 20th International Symposium on Computer Architecture and Digital Systems (CADS),Q4,out,,no
+10.1109/ecctd49232.2020.9218444,2020,Martinez-Gomez,Calibration of Ring Oscillator PUF and TRNG,2020 European Conference on Circuit Theory and Design (ECCTD),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/ets48528.2020.9131562,2020,Forlin,G-PUF: An Intrinsic PUF Based on GPU Error Signatures,2020 IEEE European Test Symposium (ETS),Q10,out,,no
+10.1109/gcce50665.2020.9291788,2020,Soga,Physical Unclonable Function Using Carbon Resistor,2020 IEEE 9th Global Conference on Consumer Electronics (GCCE),Q1;Q2;Q3;Q4,out,,no
+10.1109/iccci48352.2020.9104146,2020,Meka,Metastability Influenced PUF for Cryptographic Key Generation: A FPGA Approach,2020 International Conference on Computer Communication and Informatics (ICCCI),Q5;Q10,in,C helper-data attack/defence,no
+10.1109/iccd50377.2020.00020,2020,Ogura,Special Session: An Adiabatic Logic Based Silicon Physical Unclonable Function,2020 IEEE 38th International Conference on Computer Design (ICCD),Q1,out,,no
+10.1109/icsgrc49013.2020.9232581,2020,Martin,Design and Simulation of Low Voltage Dual Supply Schmitt Trigger with Variable Hysteresis,2020 11th IEEE Control and System Graduate Research Colloquium (ICSGRC),Q2,out,,no
+10.1109/iscas45731.2020.9180409,2020,Wu,CT PUF: Configurable Tristate PUF against Machine Learning Attacks,2020 IEEE International Symposium on Circuits and Systems (ISCAS),Q7,in,D comparison/RO PUF attacks,no
+10.1109/iscas45731.2020.9180552,2020,Cui,Programmable Ring Oscillator PUF Based on Switch Matrix,2020 IEEE International Symposium on Circuits and Systems (ISCAS),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/iscas45731.2020.9180582,2020,Zhou,PL-MRO PUF: High Speed Pseudo-LFSR PUF Based on Multiple Ring Oscillators,2020 IEEE International Symposium on Circuits and Systems (ISCAS),Q8,in,D comparison/RO PUF attacks,no
+10.1109/isea-isap49340.2020.235013,2020,Rai,2SPUF: Machine Learning Attack Resistant SRAM PUF,2020 Third ISEA Conference on Security and Privacy (ISEA-ISAP),Q7,in,D comparison/RO PUF attacks,no
+10.1109/ojnano.2020.3040787,2020,Cui,Lightweight Configurable Ring Oscillator PUF Based on RRAM/CMOS Hybrid Circuits,IEEE Open Journal of Nanotechnology,Q6,in,D comparison/RO PUF attacks,no
+10.1109/tifs.2020.2973865,2020,Zhou,Multiple Private Key Generation for Continuous Memoryless Sources With a Helper,IEEE Transactions on Information Forensics and Security,Q5,out,,no
+10.1377/forefront.20200402.109653,2020,,Final Marketplace Enrollment Data For 2020,Forefront Group,Q8,out,,no
+10.1377/forefront.20201221.499996,2020,,HealthCare.gov Enrollment Rises; More Enrollment Data,Forefront Group,Q8,out,,no
+10.1541/ieejeiss.140.1307,2020,Nozaki,Genetic Algorithm based Hybrid Modeling Analysis for Ring Oscillator PUF and its Evaluation,"IEEJ Transactions on Electronics, Information and Systems",Q7,in,D comparison/RO PUF attacks,no
+10.2139/ssrn.3441943,2020,Alsmadi,Does Size Matter? An Evaluation of Institutional Internet Ranking Metrics,,Q9,out,,no
+10.2139/ssrn.3709108,2020,Hong,Sample Size Determination for Credibility Estimation,SSRN Electronic Journal,Q9,out,,no
+10.26634/jes.8.1.16992,2020,,Microcontroller Based An Embedded System For Railway Gate Monitoring And Controlling,i-manager's Journal on Embedded Systems,Q10,out,,no
+10.3030/883356,2020,,,,Q5,out,,no
+10.3390/e23010022,2020,Sanz-Alonso,Bayesian Update with Importance Sampling: Required Sample Size,Entropy,Q9,out,,no
+10.4135/9781529741636,2020,Walters,Sample Size Estimation for Trials and Other Two Group Comparisons,,Q9,out,,no
+arxiv:2004.11356v3,2020,Kapteyn,From Physics-Based Models to Predictive Digital Twins via Interpretable Machine Learning,arXiv,Q4,out,,no
+arxiv:2005.11628v1,2020,Monga,Augmented Phase Reduction for Periodic Orbits Near a Homoclinic Bifurcation and for Relaxation Oscillators,arXiv,Q3,out,,no
+arxiv:2005.14360v3,2020,Ritto,"Digital twin, physics-based model, and machine learning applied to damage detection in structures",arXiv,Q4,out,,no
+arxiv:2006.09290v1,2020,Chauhan,Novel Randomized Placement for FPGA Based Robust ROPUF with Improved Uniqueness,arXiv,Q6,out,,no
+10.1002/emt.30579,2019,Pavlik,Offer multiple interview formats to find best candidates for programs,Enrollment Management Report,Q8,out,,no
+10.1007/978-1-4842-4533-0_21,2019,Kelly,Simple Electronics with the GPIO Pins,"Python, PyGame, and Raspberry Pi Game Development",Q1,out,,no
+10.1007/978-1-4842-5287-1_8,2019,Smith,Programming GPIO Pins,Raspberry Pi Assembly Language Programming,Q1,out,,no
+10.1007/978-3-030-17259-6_12,2019,Wen,Generic Constructions of Robustly Reusable Fuzzy Extractor,Lecture Notes in Computer Science,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1007/978-3-030-22263-5_33,2019,Nozaki,Security Evaluation of Ring Oscillator PUF Against Genetic Algorithm Based Modeling Attack,Advances in Intelligent Systems and Computing,Q7,in,D comparison/RO PUF attacks,no
+10.1109/ccc.2019.00-13,2019,Nozaki,Countermeasure of Lightweight Physical Unclonable Function Against Side-Channel Attack,2019 Cybersecurity and Cyberforensics Conference (CCC),Q1;Q2,out,,no
+10.1109/esscirc.2019.8902733,2019,Taneja,PUF-based Key Generation with Design Margin Reduction via In-Situ and PVT Sensor Fusion,ESSCIRC 2019 - IEEE 45th European Solid State Circuits Conference (ESSCIRC),Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1109/eurospw.2019.00036,2019,Dubrova,CRC-PUF: A Machine Learning Attack Resistant Lightweight PUF Construction,2019 IEEE European Symposium on Security and Privacy Workshops (EuroS&amp;PW),Q5;Q7,in,D comparison/RO PUF attacks,no
+10.1109/iccke48569.2019.8964942,2019,Parvardeh,A Ring Oscillator PUF Architecture With Enhanced Challenge-Response Set,2019 9th International Conference on Computer and Knowledge Engineering (ICCKE),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/icm48031.2019.9021283,2019,Zayed,FinFET Based Low Power Ring Oscillator Physical Unclonable Functions,2019 31st International Conference on Microelectronics (ICM),Q3,in,D comparison/RO PUF attacks,no
+10.1109/ismvl.2019.00017,2019,Kazumori,A Ternary Fuzzy Extractor for Efficient Cryptographic Key Generation,2019 IEEE 49th International Symposium on Multiple-Valued Logic (ISMVL),Q8,in,C helper-data attack/defence,no
+10.1109/isvlsi.2019.00086,2019,Takahashi,Post-Layout Simulation of Quasi-Adiabatic Logic Based Physical Unclonable Function,2019 IEEE Computer Society Annual Symposium on VLSI (ISVLSI),Q4,in,B PUF digital twin/simulation,yes
+10.1109/mcsoc.2019.00052,2019,Tran,Enhanced ID Authentication Scheme Using FPGA-Based Ring Oscillator PUF,2019 IEEE 13th International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC),Q6,in,D comparison/RO PUF attacks,no
+10.1109/mwscas.2019.8885037,2019,Hazari,Analysis and Machine Learning Vulnerability Assessment of XOR-Inverter based Ring Oscillator PUF Design,2019 IEEE 62nd International Midwest Symposium on Circuits and Systems (MWSCAS),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/naecon46414.2019.9058002,2019,Hazari,Performance Analysis of XOR-Inverter based Ring Oscillator PUF for Hardware Security,2019 IEEE National Aerospace and Electronics Conference (NAECON),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/rteict46194.2019.9016894,2019,Batabyal,Design of A Ring Oscillator Based PUF with Enhanced Challenge Response pair and Improved Reliability,"2019 4th International Conference on Recent Trends on Electronics, Information, Communication &amp; Technology (RTEICT)",Q6,in,D comparison/RO PUF attacks,no
+10.1109/southeastcon42311.2019.9020567,2019,Sakib,Flash Memory Based Physical Unclonable Function,2019 SoutheastCon,Q1;Q2;Q3;Q4,out,,no
+10.1109/southeastcon42311.2019.9020626,2019,Worley,Supervised Machine Learning Techniques for Trojan Detection with Ring Oscillator Network,2019 SoutheastCon,Q7,out,,no
+10.1109/tbdata.2017.2726554,2019,Li,Leakage Resilient Leveled FHE on Multiple Bit Message,IEEE Transactions on Big Data,Q8,out,,no
+10.1109/tifs.2018.2886624,2019,Gao,Lightweight (Reverse) Fuzzy Extractor With Multiple Reference PUF Responses,IEEE Transactions on Information Forensics and Security,Q8,in,C helper-data attack/defence,no
+10.1145/3316781.3324890,2019,Mahmoodi,ChipSecure,Proceedings of the 56th Annual Design Automation Conference 2019,Q7,out,,no
+10.1145/3338508.3359569,2019,Shiozaki,Simple Electromagnetic Analysis Attacks based on Geometric Leak on an ASIC Implementation of Ring-Oscillator PUF,Proceedings of the 3rd ACM Workshop on Attacks and Solutions in Hardware Security Workshop,Q6,in,D comparison/RO PUF attacks,no
+10.11591/ijeecs.v13.i3.pp892-901,2019,Loong Teo,Ring oscillator physically unclonable function using sequential ring oscillator pairs for more challenge-response-pairs,Indonesian Journal of Electrical Engineering and Computer Science,Q3,in,D comparison/RO PUF attacks,no
+10.11648/j.ajesa.20190701.12,2019,Ghassoul,A Microcontroller-Based Remote Embedded SCADA Control System With the Aid of a 32-Bit Microcontroller,American Journal of Embedded Systems and Applications,Q10,out,,no
+10.1504/ijcse.2019.100242,2019,Li,A novel computational model for SRAM PUF min-entropy estimation,International Journal of Computational Science and Engineering,Q9,in,F evaluation statistics,yes
+10.1541/ieejeiss.139.692,2019,Nozaki,Hybrid Machine Learning Attack for Feed-Forward Arbiter PUF and Its Evaluation,"IEEJ Transactions on Electronics, Information and Systems",Q7,in,D comparison/RO PUF attacks,no
+10.3233/faia190276,2019,Liu Yanan,Authentication and Key Distribution Scheme for Two-Tiered IoT Based on PUF,Frontiers in Artificial Intelligence and Applications,Q8,out,,no
+10.32545/encyclopedia201806.0001.v4,2019,Anagnostopoulos,Physical Unclonable Function,,Q1;Q2;Q3;Q4,out,,no
+10.3390/e21010041,2019,Lin,Performance Evaluation of an Entropy-Based Structural Health Monitoring System Utilizing Composite Multiscale Cross-Sample Entropy,Entropy,Q9,out,,no
+10.3390/e21020183,2019,Lozano-García,Performance Evaluation of Fixed Sample Entropy in Myographic Signals for Inspiratory Muscle Activity Estimation,Entropy,Q9,out,,no
+10.3390/e21050464,2019,Koplenig,Studying Lexical Dynamics and Language Change via Generalized Entropies: The Problem of Sample Size,Entropy,Q9,out,,no
+10.3390/e21111120,2019,Farmer,Universal Sample Size Invariant Measures for Uncertainty Quantification in Density Estimation,Entropy,Q9,out,,no
+10.3390/s19112428,2019,Chen,Intrinsic Physical Unclonable Function (PUF) Sensors in Commodity Devices,Sensors,Q1;Q2,out,,no
+10.5958/2249-3220.2019.00001.6,2019,Paul,Apriori Extractor and Binomial Heap Extractor — A Comparison,International Journal of Data Mining And Emerging Technologies,Q8,out,,no
+arxiv:1901.06733v1,2019,Shamsoshoara,Ring Oscillator and its application as Physical Unclonable Function (PUF) for Password Management,arXiv,Q6,in,D comparison/RO PUF attacks,no
+arxiv:1902.03467v1,2019,Płociniczak,Asymptotic analysis of internal relaxation-oscillations in a conceptual climate model,arXiv,Q3,out,,no
+arxiv:1903.00296v2,2019,Monnai,Relaxation to Gaussian Generalized Gibbs Ensembles in Quadratic Bosonic Systems in the Thermodynamic Limit,arXiv,Q3,out,,no
+arxiv:1904.12508v1,2019,Bot,Relaxation Tribometry: A Generic Method to Identify the Nature of Contact Forces,arXiv,Q3,out,,no
+arxiv:1909.11093v2,2019,Mendl,Coherent Terahertz Radiation from a Nonlinear Oscillator of Viscous Electrons,arXiv,Q3,out,,no
+10.1007/978-1-4842-3624-6_23,2018,Gay,STM32F103C8T6 GPIO Pins,Beginning STM32,Q1,out,,no
+10.1007/978-1-4842-3826-4_5,2018,Clark,Programming with the GPIO Pins,Practical Tinker Board,Q1,out,,no
+10.1007/978-3-030-03332-3_17,2018,Wen,Robustly Reusable Fuzzy Extractor from Standard Assumptions,Lecture Notes in Computer Science,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1007/978-3-319-93638-3_2,2018,Wen,Reusable Fuzzy Extractor from LWE,Lecture Notes in Computer Science,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1007/978-3-319-93638-3_3,2018,Cheon,A Reusable Fuzzy Extractor with Practical Storage Size: Modifying Canetti et al.’s Construction,Lecture Notes in Computer Science,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1007/978-3-319-98693-7_4,2018,Nozaki,Power Consumption Aware Machine Learning Attack for Feed-Forward Arbiter PUF,Studies in Computational Intelligence,Q7,in,D comparison/RO PUF attacks,no
+10.1007/978-981-13-0680-8_20,2018,Kumar,Challenge-Response Pair (CRP) Generator Using Schmitt Trigger Physical Unclonable Function,Advances in Intelligent Systems and Computing,Q2,in,A io-pin/hysteresis/RC PUF,yes
+10.1007/s10623-018-0459-4,2018,Wen,Reusable fuzzy extractor from the decisional Diffie–Hellman assumption,"Designs, Codes and Cryptography",Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1016/j.micpro.2018.03.012,2018,Sahoo,A novel configurable ring oscillator PUF with improved reliability using reduced supply voltage,Microprocessors and Microsystems,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1016/j.vlsi.2018.04.017,2018,Ardakani,Improving performance of FPGA-based SR-latch PUF using Transient Effect Ring Oscillator and programmable delay lines,Integration,Q6,in,D comparison/RO PUF attacks,no
+10.1101/483909,2018,Mulder,"EXtrACtor, a tool for multiple queries and data extractions from the EXAC and gnomAD database",,Q8,out,,no
+10.1109/access.2018.2868824,2018,Liu,A Novel Security Key Generation Method for SRAM PUF Based on Fourier Analysis,IEEE Access,Q5;Q10,in,C helper-data attack/defence,no
+10.1109/aspdac.2018.8297289,2018,Ma,A machine learning attack resistant multi-PUF design on FPGA,2018 23rd Asia and South Pacific Design Automation Conference (ASP-DAC),Q7,in,D comparison/RO PUF attacks,no
+10.1109/iccia.2018.00047,2018,Umeda,Dynamic Adaptive Mutation Based Genetic Programming for Ring Oscillator PUF,2018 3rd International Conference on Computational Intelligence and Applications (ICCIA),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/icdis.2018.00050,2018,Nichols,Automatic Generation of Attack Scripts from Attack Graphs,2018 1st International Conference on Data Intelligence and Security (ICDIS),Q5,out,,no
+10.1109/icdsp.2018.8631575,2018,Zhao,A Current Comparator Based Physical Unclonable Function with High Reliability and Energy Efficiency,2018 IEEE 23rd International Conference on Digital Signal Processing (DSP),Q4,out,,no
+10.1109/icdsp.2018.8631638,2018,Miskelly,Modelling Attack Analysis of Configurable Ring Oscillator (CRO) PUF Designs,2018 IEEE 23rd International Conference on Digital Signal Processing (DSP),Q7,in,D comparison/RO PUF attacks,no
+10.1109/ictc.2018.8539624,2018,Lee,Implementing a phase detection ring oscillator PUF on FPGA,2018 International Conference on Information and Communication Technology Convergence (ICTC),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/imfedk.2018.8581978,2018,Nozaki,Physical Unclonable Function Using Energy Harvesting,"2018 IEEE International Meeting for Future of Electron Devices, Kansai (IMFEDK)",Q1;Q2,out,,no
+10.1109/iscas.2018.8351302,2018,Wen,PUF Modeling Attack using Active Learning,2018 IEEE International Symposium on Circuits and Systems (ISCAS),Q5;Q7,in,D comparison/RO PUF attacks,no
+10.1109/isesd.2018.8605475,2018,Pramudita,Implementation Ring Oscillator Physical Unclonable Function (PUF) in FPGA,2018 International Symposium on Electronics and Smart Devices (ISESD),Q3;Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/isit.2018.8437662,2018,Kusters,Capacity of a Multiple Enrollment System Based on an SRAM-PUF: Forgetful Setting,2018 IEEE International Symposium on Information Theory (ISIT),Q8,in,E reuse/multiple enrollment,yes
+10.1109/ispacs.2018.8923459,2018,Okura,A Dynamic Soft-Decision Fuzzy Extractor for a CMOS Image Sensor PUF,2018 International Symposium on Intelligent Signal Processing and Communication Systems (ISPACS),Q8,in,C helper-data attack/defence,no
+10.1109/meco.2018.8406028,2018,Obermaier,An embedded key management system for PUF-based security enclosures,2018 7th Mediterranean Conference on Embedded Computing (MECO),Q10,out,,no
+10.1109/naecon.2018.8556746,2018,Hazari,FPGA IP Obfuscation Using Ring Oscillator Physical Unclonable Function,NAECON 2018 - IEEE National Aerospace and Electronics Conference,Q3,in,D comparison/RO PUF attacks,no
+10.1109/naecon.2018.8556818,2018,Kumar,Machine Learning based Modeling Attacks on a Configurable PUF,NAECON 2018 - IEEE National Aerospace and Electronics Conference,Q7,in,D comparison/RO PUF attacks,no
+10.1109/tmscs.2018.2877737,2018,Zhang,Frequency Offset-Based Ring Oscillator Physical Unclonable Function,IEEE Transactions on Multi-Scale Computing Systems,Q3,in,D comparison/RO PUF attacks,no
+10.1109/vlsi-soc.2018.8644737,2018,Mahalat,Design of Latch based Configurable Ring Oscillator PUF Targeting Secure FPGA,2018 IFIP/IEEE International Conference on Very Large Scale Integration (VLSI-SoC),Q6,in,D comparison/RO PUF attacks,no
+10.1109/wispnet.2018.8538547,2018,Bhilare,Ring Oscillator Based Physically Unclonable Function With Arbiter,"2018 International Conference on Wireless Communications, Signal Processing and Networking (WiSPNET)",Q3,in,D comparison/RO PUF attacks,no
+10.1145/3184066.3184100,2018,Nozaki,EM based machine learning attack for XOR arbiter PUF,Proceedings of the 2nd International Conference on Machine Learning and Soft Computing,Q7,in,D comparison/RO PUF attacks,no
+10.1145/3194554.3194590,2018,Wang,A Machine Learning Attack Resistant Dual-mode PUF,Proceedings of the 2018 Great Lakes Symposium on VLSI,Q7,in,D comparison/RO PUF attacks,no
+10.15598/aeee.v15i5.2471,2018,Jani,Low Power Differential CMOS Schmitt Trigger with Adjustable Hysteresis,Advances in Electrical and Electronic Engineering,Q2,out,,no
+10.1587/transfun.e101.a.1035,2018,HIROMOTO,MRO-PUF: Physically Unclonable Function with Enhanced Resistance against Machine Learning Attacks Utilizing Instantaneous Output of Ring Oscillator,"IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences",Q7,in,D comparison/RO PUF attacks,no
+10.21917/ijme.2018.0104,2018,Sivasankari,IMPLEMENTATION OF A HYBRID RING OSCILLATOR PHYSICAL UNCLONABLE FUNCTION,ICTACT Journal on Microelectronics,Q3,in,D comparison/RO PUF attacks,no
+10.23919/date.2018.8342239,2018,Awano,Ising-PUF: A machine learning attack resistant PUF featuring lattice like arrangement of Arbiter-PUFs,"2018 Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE)",Q5;Q7,in,D comparison/RO PUF attacks,no
+10.30837/rt.2018.4.195.23,2018,Kuznetsov,Code based fuzzy extractor for biometric cryptography,Radiotekhnika,Q8,in,C helper-data attack/defence,no
+10.3390/computers7030040,2018,Yan,Phase Calibrated Ring Oscillator PUF Design and Application,Computers,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.3390/cryptography2030022,2018,Guo,Barrel Shifter Physical Unclonable Function Based Encryption,Cryptography,Q1;Q2;Q3;Q4,out,,no
+10.3390/e20100794,2018,Humeau-Heurtier,"Evaluation of Systems’ Irregularity and Complexity: Sample Entropy, Its Derivatives, and Their Applications across Scales and Disciplines",Entropy,Q9,out,,no
+10.4135/9781506326139.n602,2018,,Sample Size,"The SAGE Encyclopedia of Educational Research, Measurement, and
+					Evaluation",Q9,out,,no
+10.7551/mitpress/10290.003.0012,2018,,Ranking,Foundations of Machine Learning,Q7,out,,no
+arxiv:1803.01756v1,2018,Zhao,Numerical Simulation of Oscillating Multiphase Heat Transfer in Parallel plates using Pseudopotential Multiple-Relaxation-Time Lattice Boltzmann Method,arXiv,Q3,out,,no
+arxiv:1807.10884v3,2018,Zhang,Physical Unclonable Function-based Key Sharing for IoT Security,arXiv,Q6,out,,no
+arxiv:1807.11633v1,2018,Zhong,Terahertz Spin Transfer Torque Oscillator Based on a Synthetic Antiferromagnet,arXiv,Q3,out,,no
+arxiv:1808.04851v1,2018,Ng,Microscopic Origin of Regeneration Noise in Relaxation Oscillator and its Macroscopic Circuit Manifestation,arXiv,Q3,out,,no
+10.1002/emt.30375,2017,Langston,Create a data‐driven culture within your enrollment management operations,Enrollment Management Report,Q8,out,,no
+10.1007/s10586-017-1391-5,2017,Narasimhan,Reconfigurable unique key generation using variable duty cycle PUF,Cluster Computing,Q5;Q10,in,C helper-data attack/defence,no
+10.1016/j.micpro.2017.06.021,2017,Buchovecká,True random number generator based on ring oscillator PUF circuit,Microprocessors and Microsystems,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1049/el.2016.4770,2017,Kumar,Fully electronically controllable Schmitt trigger circuit with dual hysteresis,Electronics Letters,Q2,out,,no
+10.1109/cicc.2017.7993612,2017,Yang,An area-efficient microcontroller with an instruction-cache transformable to an ambient temperature sensor and a physically unclonable function,2017 IEEE Custom Integrated Circuits Conference (CICC),Q1,out,,no
+10.1109/gcce.2017.8229225,2017,Katashita,Prototype of USB stick-sized PUF module for authentication and key generation,2017 IEEE 6th Global Conference on Consumer Electronics (GCCE),Q5;Q10,in,C helper-data attack/defence,no
+10.1109/gcce.2017.8229280,2017,Ikeda,Direct challenge ring oscillator PUF (DC-ROPUF) with novel response selection,2017 IEEE 6th Global Conference on Consumer Electronics (GCCE),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/glocom.2017.8254007,2017,Chen,A Robust SRAM-PUF Key Generation Scheme Based on Polar Codes,GLOBECOM 2017 - 2017 IEEE Global Communications Conference,Q5,in,C helper-data attack/defence,no
+10.1109/ic3.2017.8284321,2017,Kaur,Cryptographic key generation from multimodal template using fuzzy extractor,2017 Tenth International Conference on Contemporary Computing (IC3),Q8,in,C helper-data attack/defence,no
+10.1109/icis.2017.7960008,2017,Chen,A high-speed low voltage CMOS Schmitt Trigger with adjustable hysteresis,2017 IEEE/ACIS 16th International Conference on Computer and Information Science (ICIS),Q2,out,,no
+10.1109/icit.2017.7915573,2017,Hu,A session hijacking attack on physical layer key generation agreement,2017 IEEE International Conference on Industrial Technology (ICIT),Q5,out,,no
+10.1109/iedm.2017.8268376,2017,Pang,A novel PUF against machine learning attack: Implementation on a 16 Mb RRAM chip,2017 IEEE International Electron Devices Meeting (IEDM),Q7,in,D comparison/RO PUF attacks,no
+10.1109/isit.2017.8006840,2017,Kusters,Security of helper data schemes for SRAM-PUF in multiple enrollment scenarios,2017 IEEE International Symposium on Information Theory (ISIT),Q5;Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,yes
+10.1109/isqed.2017.7918322,2017,Zihan Pang,Crossover Ring Oscillator PUF,2017 18th International Symposium on Quality Electronic Design (ISQED),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/isvlsi.2017.113,2017,Yanambaka,Dopingless Transistor Based Hybrid Oscillator Arbiter Physical Unclonable Function,2017 IEEE Computer Society Annual Symposium on VLSI (ISVLSI),Q3,out,,no
+10.1109/malware.2017.8323964,2017,Wen,Efficient fuzzy extractor implementations for PUF based authentication,2017 12th International Conference on Malicious and Unwanted Software (MALWARE),Q8,in,C helper-data attack/defence,no
+10.1109/mwscas.2017.8053156,2017,Geis,Optical physical unclonable function,2017 IEEE 60th International Midwest Symposium on Circuits and Systems (MWSCAS),Q1,out,,no
+10.1109/primeasia.2017.8280373,2017,Moghadas,Robust IoT communication physical layer concept with improved physical unclonable function,2017 IEEE Asia Pacific Conference on Postgraduate Research in Microelectronics and Electronics (PrimeAsia),Q1,out,,no
+10.1109/sai.2017.8252190,2017,Cambou,A XOR data compiler: Combined with physical unclonable function for true random number generation,2017 Computing Conference,Q1;Q2,out,,no
+10.1109/smartcloud.2017.14,2017,Yoshikawa,Helper Data Aware Cloning Method for Physical Unclonable Function,2017 IEEE International Conference on Smart Cloud (SmartCloud),Q1;Q2,in,C helper-data attack/defence,yes
+10.1109/tcsi.2017.2729941,2017,Liu,"ACRO-PUF: A Low-power, Reliable and Aging-Resilient Current Starved Inverter-Based Ring Oscillator Physical Unclonable Function",IEEE Transactions on Circuits and Systems I: Regular Papers,Q3,in,D comparison/RO PUF attacks,no
+10.1109/tifs.2017.2697840,2017,Stanko,Optimized Quantization in Zero Leakage Helper Data Systems,IEEE Transactions on Information Forensics and Security,Q8,in,C helper-data attack/defence,no
+10.1145/3077829.3077830,2017,Nozaki,Tamper resistance evaluation of PUF implementation against machine learning attack,Proceedings of the 2017 International Conference on Biometrics Engineering and Application,Q7,in,D comparison/RO PUF attacks,no
+10.1145/3105915,2017,Sutar,D-PUF,ACM Transactions on Embedded Computing Systems,Q10,out,,no
+10.1145/3139324.3139328,2017,Tebelmann,EM Side-Channel Analysis of BCH-based Error Correction for PUF-based Key Generation,Proceedings of the 2017 Workshop on Attacks and Solutions in Hardware Security,Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1201/b11899-6,2017,Sanchez,Introducing the Microcontroller,Embedded Systems Circuits and Programming,Q10,out,,no
+10.1504/ijes.2017.086136,2017,Barbareschi,Designing an SRAM PUF-based secret extractor for resource-constrained devices,International Journal of Embedded Systems,Q8,out,,no
+10.22214/ijraset.2017.9051,2017,Chawla,A Modified High Hysteresis Low Power CMOS Schmitt Trigger,International Journal for Research in Applied Science and Engineering Technology,Q2,out,,no
+10.23883/ijrter.2017.3208.3eksl,2017,,IMPLEMENTATION OF DIGITAL SIGNATURE IN PHYSICALLY UNCLONABLE FUNCTION TO ENSURE DATA SECURITY IN FORENSICS ANALYSIS,International Journal of Recent Trends in Engineering and Research,Q4,out,,no
+10.23919/fpl.2017.8056859,2017,Yan,Phase calibrated ring oscillator PUF design and implementation on FPGAs,2017 27th International Conference on Field Programmable Logic and Applications (FPL),Q6,in,D comparison/RO PUF attacks,no
+10.32614/cran.package.caiser,2017,Campelo,CAISEr: Comparison of Algorithms with Iterative Sample Size Estimation,CRAN: Contributed Packages,Q9,out,,no
+10.3390/e19040150,2017,Ramos,Minimum Sample Size for Reliable Causal Inference Using Transfer Entropy,Entropy,Q9,out,,no
+10.3390/s17092118,2017,Lu,An Anti-Electromagnetic Attack PUF Based on a Configurable Ring Oscillator for Wireless Sensor Networks,Sensors,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.5120/ijca2017912883,2017,Gupta,Key Generation using Ternary Tree based Group Key Generation for Data Encryption and Classification,International Journal of Computer Applications,Q5,out,,no
+10.5120/ijca2017914988,2017,Ahmad,Operational Amplifier based Schmitt Trigger with Digitally Controllable Hysteresis,International Journal of Computer Applications,Q2,out,,no
+arxiv:1703.00073v1,2017,Tanamoto,Physically unclonable function using initial waveform of ring oscillators on 65 nm CMOS technology,arXiv,Q6,in,D comparison/RO PUF attacks,no
+arxiv:1706.01776v1,2017,Baalrud,Temperature Anisotropy Relaxation of the One-Component Plasma,arXiv,Q3,out,,no
+arxiv:1710.02000v1,2017,Wang,Analyzing Oscillators using Describing Functions,arXiv,Q3,out,,no
+arxiv:1711.05332v1,2017,Guo,Barrel Shifter Physical Unclonable Function Based Encryption,arXiv,Q6,out,,no
+10.1002/9781119114710,2016,Lui,Crossover Designs,,Q9,out,,no
+10.1002/9781119114710.ch1,2016,,"Crossover design–definitions, notes, and limitations",Crossover Designs,Q9,out,,no
+10.1002/9781119114710.ch2,2016,,AB/BA design in continuous data,Crossover Designs,Q9,out,,no
+10.1002/9781119114710.ch3,2016,,AB/BA design in dichotomous data,Crossover Designs,Q9,out,,no
+10.1002/9781119114710.ch4,2016,,AB/BA design in ordinal data,Crossover Designs,Q9,out,,no
+10.1002/9781119114710.ch5,2016,,AB/BA design in frequency data,Crossover Designs,Q9,out,,no
+10.1002/9781119114710.fmatter,2016,,Front Matter,Crossover Designs,Q9,out,,no
+10.1002/9781119114710.index,2016,,Index,Crossover Designs,Q9,out,,no
+10.1002/9781119114710.oth,2016,,Statistics in practice,Crossover Designs,Q9,out,,no
+10.1002/9781119114710.refs,2016,,References,Crossover Designs,Q9,out,,no
+10.1002/emt.30227,2016,Sutton,Analyze data to support your institution's enrollment goals,Enrollment Management Report,Q8,out,,no
+10.1002/sem3.20085,2016,Langston,Strategic Enrollment Management for Chief Enrollment ­Officers: Practical Use of Statistical and Mathematical Data in Forecasting First Year and Transfer College Enrollment,Strategic Enrollment Management Quarterly,Q8,out,,no
+10.1016/j.micpro.2016.02.005,2016,Kodýtek,Improved ring oscillator PUF on FPGA and its properties,Microprocessors and Microsystems,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1049/iet-gtd.2016.0350,2016,Khanna,Data integrity attack in smart grid: optimised attack to gain momentary economic profit,"IET Generation, Transmission &amp; Distribution",Q5,out,,no
+10.1109/cjece.2016.2521877,2016,Delavar,A Ring Oscillator-Based PUF With Enhanced Challenge-Response Pairs,Canadian Journal of Electrical and Computer Engineering,Q6,in,D comparison/RO PUF attacks,no
+10.1109/dsd.2016.100,2016,Surita,Cylindrical Reconvergence Physical Unclonable Function,2016 Euromicro Conference on Digital System Design (DSD),Q4,out,,no
+10.1109/fpl.2016.7577307,2016,Vyas,Improving the efficiency of PUF-based key generation in FPGAs using variation-aware placement,2016 26th International Conference on Field Programmable Logic and Applications (FPL),Q5,in,C helper-data attack/defence,no
+10.1109/gcce.2016.7800478,2016,Ikezaki,Deep learning attack for physical unclonable function,2016 IEEE 5th Global Conference on Consumer Electronics,Q1,out,,no
+10.1109/inis.2016.053,2016,Yanambaka,Secure Multi-key Generation Using Ring Oscillator Based Physical Unclonable Function,2016 IEEE International Symposium on Nanoelectronic and Information Systems (iNIS),Q3;Q6,in,C helper-data attack/defence;D comparison/RO PUF attacks,no
+10.1109/iscas.2016.7527301,2016,Cui,Low-cost configurable ring oscillator PUF with improved uniqueness,2016 IEEE International Symposium on Circuits and Systems (ISCAS),Q6,in,D comparison/RO PUF attacks;F evaluation statistics,no
+10.1145/2966986.2967051,2016,Miao,LRR-DPUF,Proceedings of the 35th International Conference on Computer-Aided Design,Q4,out,,no
+10.1145/2968455.2968519,2016,Sutar,D-PUF,"Proceedings of the International Conference on Compilers, Architectures and Synthesis for Embedded Systems",Q10,out,,no
+10.1145/2995289.2995293,2016,Hiller,Online Reliability Testing for PUF Key Derivation,Proceedings of the 6th International Workshop on Trustworthy Embedded Devices,Q10,out,,no
+10.1186/s13634-016-0353-z,2016,de Groot,Quantization in zero leakage helper data schemes,EURASIP Journal on Advances in Signal Processing,Q8,in,C helper-data attack/defence,no
+10.1201/b15337-11,2016,,- Data Envelopment Analysis,Fuzzy Multiple Objective Decision Making,Q8,out,,no
+10.21275/v5i5.nov163909,2016,,Estimation of Population Size Using Sample Maximum,International Journal of Science and Research (IJSR),Q9,out,,no
+arxiv:1605.03290v1,2016,Tanamoto,Physically Unclonable Function using Initial Waveform of Ring Oscillators,arXiv,Q6,in,D comparison/RO PUF attacks,no
+10.1049/el.2014.4375,2015,Chen,Reconfigurable physical unclonable function based on probabilistic switching of RRAM,Electronics Letters,Q1,out,,no
+10.1088/1674-4926/36/3/035005,2015,Bai,A new physical unclonable function architecture,Journal of Semiconductors,Q1;Q2,out,,no
+10.1109/asicon.2015.7517076,2015,Hang,A new Schmitt trigger with adjustable hysteresis using floating-gate MOS threshold inverter,2015 IEEE 11th International Conference on ASIC (ASICON),Q2,out,,no
+10.1109/ddecs.2015.21,2015,Kodytek,A Design of Ring Oscillator Based PUF on FPGA,2015 IEEE 18th International Symposium on Design and Diagnostics of Electronic Circuits &amp; Systems,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/dsd.2015.57,2015,Jeon,Towards Zero Bit-Error-Rate Physical Unclonable Function: Mismatch-Based vs. Physical-Based Approaches in Standard CMOS Technology,2015 Euromicro Conference on Digital System Design,Q4,out,,no
+10.1109/ficloud.2015.116,2015,Duwairi,RUM Extractor: A Facebook Extractor for Data Analysis,2015 3rd International Conference on Future Internet of Things and Cloud,Q8,out,,no
+10.1109/fuzz-ieee.2015.7338084,2015,Karem,Fuzzy clustering of multiple instance data,2015 IEEE International Conference on Fuzzy Systems (FUZZ-IEEE),Q8,out,,no
+10.1109/hst.2015.7140230,2015,Becker,Security analysis of index-based syndrome coding for PUF-based key generation,2015 IEEE International Symposium on Hardware Oriented Security and Trust (HOST),Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1109/iccw.2015.7247217,2015,Tu,Key generation with a Byzantine helper,2015 IEEE International Conference on Communication Workshop (ICCW),Q5,out,,no
+10.1109/iolts.2015.7229850,2015,Ye,OPUF: Obfuscation logic based physical unclonable function,2015 IEEE 21st International On-Line Testing Symposium (IOLTS),Q1,out,,no
+10.1109/isit.2015.7282548,2015,Zhang,Two-key generation for a cellular model with a helper,2015 IEEE International Symposium on Information Theory (ISIT),Q5,out,,no
+10.1109/reconfig.2015.7393289,2015,Gehrer,Aging effects on ring-oscillator-based physical unclonable functions on FPGAs,2015 International Conference on ReConFigurable Computing and FPGAs (ReConFig),Q3,in,D comparison/RO PUF attacks,no
+10.1109/recosoc.2015.7238105,2015,Gehrer,Using the reconfigurability of modern FPGAs for highly efficient PUF-based key generation,2015 10th International Symposium on Reconfigurable Communication-centric Systems-on-Chip (ReCoSoC),Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1109/tcad.2014.2370531,2015,Delvaux,Helper Data Algorithms for PUF-Based Key Generation: Overview and Analysis,IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems,Q5;Q8,in,C helper-data attack/defence,yes
+10.1109/tetc.2015.2474741,2015,Rahman,An Aging-Resistant RO-PUF for Reliable Key Generation,IEEE Transactions on Emerging Topics in Computing,Q5;Q10,in,C helper-data attack/defence;D comparison/RO PUF attacks,no
+10.1142/s0218126615501479,2015,He,Relaxation Oscillator Exploiting PTAT Hysteresis of Differential Schmitt Trigger,"Journal of Circuits, Systems and Computers",Q2,out,,no
+10.1142/s0218126616400028,2015,Gehrer,Area-Efficient PUF-Based Key Generation on System-on-Chips with FPGAs,"Journal of Circuits, Systems and Computers",Q5;Q10,in,C helper-data attack/defence,no
+10.1142/s0218126616400168,2015,Kodýtek,Proposal and Properties of Ring Oscillator-Based PUF on FPGA,"Journal of Circuits, Systems and Computers",Q6;Q7,in,D comparison/RO PUF attacks,no
+10.32614/cran.package.easypower,2015,,easypower: Sample Size Estimation for Experimental Designs,CRAN: Contributed Packages,Q9,out,,no
+10.5005/jp/books/12430_11,2015,Kazmi,Sample Size Estimation,Basics in Epidemiology and Biostatistics,Q9,out,,no
+arxiv:1510.07331v2,2015,Kenig,Frequency Precision of Oscillators Based on High-Q Resonators,arXiv,Q3,out,,no
+arxiv:1511.07615v1,2015,Zheng,NMR relaxation and rattling phonons in type-I Ba8Ga16Sn30 clathrate,arXiv,Q3,out,,no
+10.1002/9781118445112.stat01947,2014,Grevstad,Binomial Distribution: Sample Size Estimation,Wiley StatsRef: Statistics Reference Online,Q9,out,,no
+10.1002/9781118445112.stat03983,2014,Shore,Sample Size Determination in Hypothesis Testing and Estimation,Wiley StatsRef: Statistics Reference Online,Q9,out,,no
+10.1002/emt.30010,2014,Hope,Base planning on data to meet enrollment targets,Enrollment Management Report,Q8,out,,no
+10.1007/978-3-319-04852-9_6,2014,Delvaux,Attacking PUF-Based Pattern Matching Key Generators via Helper Data Manipulation,Lecture Notes in Computer Science,Q5;Q8,in,C helper-data attack/defence,yes
+10.1007/978-3-319-09420-5_8,2014,Francq,Secure Key Generator Using a Loop-PUF,Trusted Computing for Embedded Systems,Q10,in,C helper-data attack/defence,no
+10.1007/978-3-642-41671-2_36,2014,Kang,Performance Analysis for PUF Data Using Fuzzy Extractor,Lecture Notes in Electrical Engineering,Q8,in,C helper-data attack/defence,no
+10.1016/b978-0-12-801314-4.00015-6,2014,Siegesmund,PIC® Microcontroller,Embedded C Programming,Q10,out,,no
+10.1049/iet-cdt.2014.0042,2014,Saqib,ASIC implementation of a hardware‐embedded physical unclonable function,IET Computers &amp; Digital Techniques,Q4,out,,no
+10.1109/acssc.2014.7094398,2014,Zhang,Helper-assisted asymmetric two key generation,"2014 48th Asilomar Conference on Signals, Systems and Computers",Q5,out,,no
+10.1109/apccas.2014.7032714,2014,Sato,Frequency-to-voltage converter for temperature compensation of CMOS RC relaxation oscillator,2014 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS),Q3,out,,no
+10.1109/cse.2014.129,2014,Du,A Novel Relative Frequency Based Ring Oscillator Physical Unclonable Function,2014 IEEE 17th International Conference on Computational Science and Engineering,Q3,in,D comparison/RO PUF attacks,no
+10.1109/fskd.2014.6980974,2014,Chen,Optional multi-biometric cryptosystem based on fuzzy extractor,2014 11th International Conference on Fuzzy Systems and Knowledge Discovery (FSKD),Q8,in,C helper-data attack/defence,no
+10.1109/hst.2014.6855566,2014,Koeberl,Entropy loss in PUF-based key generation schemes: The repetition code pitfall,2014 IEEE International Symposium on Hardware-Oriented Security and Trust (HOST),Q5;Q10,in,C helper-data attack/defence,no
+10.1109/icact.2014.6778915,2014,Kang,Cryptographie key generation from PUF data using efficient fuzzy extractors,16th International Conference on Advanced Communication Technology,Q5;Q8;Q10,in,C helper-data attack/defence,no
+10.1109/icassp.2014.6855199,2014,Gunlu,DCT based ring oscillator Physical Unclonable Functions,"2014 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",Q3,in,D comparison/RO PUF attacks,no
+10.1109/is3c.2014.188,2014,Liu,A Trustworthy Key Generation Prototype Based on DDR3 PUF for Wireless Sensor Networks,"2014 International Symposium on Computer, Consumer and Control",Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1109/isqed.2014.6783360,2014,Ganta,Study of IC aging on ring oscillator physical unclonable functions,Fifteenth International Symposium on Quality Electronic Design,Q3,in,D comparison/RO PUF attacks,no
+10.1109/tetc.2013.2287182,2014,Bossuet,A PUF Based on a Transient Effect Ring Oscillator and Insensitive to Locking Phenomenon,IEEE Transactions on Emerging Topics in Computing,Q6,in,D comparison/RO PUF attacks,no
+10.1145/2554688.2554745,2014,Silwal,Asynchronous physical unclonable function using FPGA-based self-timed ring oscillator (abstract only),Proceedings of the 2014 ACM/SIGDA international symposium on Field-programmable gate arrays,Q3,in,D comparison/RO PUF attacks,no
+10.1145/2593069.2593072,2014,Gao,A Highly Flexible Ring Oscillator PUF,Proceedings of the 51st Annual Design Automation Conference,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.32614/cran.package.sse,2014,,sse: Sample Size Estimation,CRAN: Contributed Packages,Q9,out,,no
+10.3390/s140711542,2014,Liu,A Trustworthy Key Generation Prototype Based on DDR3 PUF for Wireless Sensor Networks,Sensors,Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.4103/1658-600x.142783,2014,Omair,Sample size estimation and sampling techniques for selecting a representative sample,Journal of Health Specialties,Q9,out,,no
+10.5220/0004877702370246,2014,,Measured Firmware Deployment for Embedded Microcontroller Platforms,Proceedings of the 4th International Conference on Pervasive and Embedded Computing and Communication Systems,Q10,out,,no
+10.5220/0005049803070314,2014,Camilo Corena,A Multiple-server Efficient Reusable Proof of Data Possesion from Private Information Retrieval Techniques,Proceedings of the 11th International Conference on Security and Cryptography,Q8,out,,no
+10.7873/date.2014.082,2014,Rahman,ARO-PUF: An aging-resistant ring oscillator PUF design,"Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE), 2014",Q6;Q7,in,D comparison/RO PUF attacks,no
+10.7873/date.2014.085,2014,Delvaux,Key-recovery attacks on various RO PUF constructions via helper data manipulation,"Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE), 2014",Q5;Q8,in,C helper-data attack/defence;D comparison/RO PUF attacks,yes
+10.7873/date2014.082,2014,Rahman,ARO-PUF: An aging-resistant ring oscillator PUF design,"Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE), 2014",Q6;Q7,in,D comparison/RO PUF attacks,no
+10.7873/date2014.085,2014,Delvaux,Key-recovery attacks on various RO PUF constructions via helper data manipulation,"Design, Automation &amp; Test in Europe Conference &amp; Exhibition (DATE), 2014",Q5;Q8,in,C helper-data attack/defence;D comparison/RO PUF attacks,no
+arxiv:1402.2958v2,2014,Eckel,"Hysteresis in a quantized, superfluid atomtronic circuit",arXiv,Q2,out,,no
+arxiv:1403.6578v1,2014,Monnai,General relaxation time of the fidelity for isolated quantum thermodynamic systems,arXiv,Q3,out,,no
+arxiv:1403.6721v2,2014,Klahr,Convective Overstability in radially stratified accretion disks under thermal relaxation,arXiv,Q3,out,,no
+arxiv:1407.7877v2,2014,Leung,Noise Model of Relaxation Oscillators Due to Feedback Regeneration Based on Physical Phase Change,arXiv,Q3,out,,no
+10.1002/9781118548516.ch3,2013,,Sample Size Estimation,Success Probability Estimation with Applications to Clinical Trials,Q9,out,,no
+10.1002/9781118548516.ch4,2013,,Robustness and Corrections in Sample Size Estimation,Success Probability Estimation with Applications to Clinical Trials,Q9,out,,no
+10.1007/978-1-4419-1005-9_1072,2013,Turner,Sample Size Estimation,Encyclopedia of Behavioral Medicine,Q9,out,,no
+10.1007/978-3-642-41395-7_6,2013,Maes,PUF-Based Key Generation,Physically Unclonable Functions,Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1016/b978-0-7020-4312-3.00020-9,2013,Schmitt,Physical procedures,Myofascial Trigger Points,Q2,out,,no
+10.1016/b978-0-7020-4312-3.00021-0,2013,Schmitt,Trigger point infiltration,Myofascial Trigger Points,Q2,out,,no
+10.1109/gcce.2013.6664910,2013,Taniguchi,A stable key generation from PUF responses with a Fuzzy Extractor for cryptographic authentications,2013 IEEE 2nd Global Conference on Consumer Electronics (GCCE),Q5;Q8;Q10,in,C helper-data attack/defence,no
+10.1109/hst.2013.6581581,2013,Aarestad,Error-tolerant bit generation techniques for use with a hardware-embedded path delay PUF,2013 IEEE International Symposium on Hardware-Oriented Security and Trust (HOST),Q10,out,,no
+10.1109/indcon.2013.6725885,2013,Dokania,Design of variation-resilient CNFET-based Schmitt trigger circuits with optimum hysteresis at 16-nm technology node,2013 Annual IEEE India Conference (INDICON),Q2,out,,no
+10.1109/isqed.2013.6523692,2013,Ganta,Easy-to-build Arbiter Physical Unclonable Function with enhanced challenge/response set,International Symposium on Quality Electronic Design (ISQED),Q1,out,,no
+10.1109/mwscas.2013.6674686,2013,Mustapa,Frequency uniqueness in ring oscillator Physical Unclonable Functions on FPGAs,2013 IEEE 56th International Midwest Symposium on Circuits and Systems (MWSCAS),Q3,in,D comparison/RO PUF attacks;F evaluation statistics,no
+10.1109/mwscas.2013.6674705,2013,Silwal,Asynchronous approach to ring oscillator for FPGA-based Physical Unclonable Function design,2013 IEEE 56th International Midwest Symposium on Circuits and Systems (MWSCAS),Q3,in,D comparison/RO PUF attacks,no
+10.1109/reconfig.2013.6732277,2013,Sahoo,Design of low area-overhead ring oscillator PUF with large challenge space,2013 International Conference on Reconfigurable Computing and FPGAs (ReConFig),Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1145/2463209.2488806,2013,Chakraborty,A transmission gate physical unclonable function and on-chip voltage-to-digital conversion technique,Proceedings of the 50th Annual Design Automation Conference,Q4,out,,no
+10.3724/sp.j.1087.2012.03115,2013,ZHANG,Survey of physical unclonable function,Journal of Computer Applications,Q1;Q2;Q3;Q4,out,,no
+10.5220/0004524205060511,2013,,Diagnostic Category Leakage in Helper Data Schemes for Biometric Authentication,Proceedings of the 10th International Conference on Security and Cryptography,Q8,in,C helper-data attack/defence,no
+10.5539/mas.v7n4p47,2013,Rashid,Design of a Low Voltage Schmitt Trigger in 0.18 um CMOS Process With Tunable Hysteresis,Modern Applied Science,Q2,out,,no
+10.9790/1676-0422027,2013,Gopi,Microcontroller Based Cryptosystem with Key Generation Unit,IOSR Journal of Electrical and Electronics Engineering,Q10,out,,no
+arxiv:1301.4188v1,2013,Araújo,Optimal synchronizability of bearings,arXiv,Q3,out,,no
+arxiv:1302.3384v1,2013,Wei,A Matlab toolbox for fractional relaxation-oscillation equations,arXiv,Q3,out,,no
+arxiv:1304.4845v2,2013,Thakore,Charge relaxation dynamics of an electrolytic nanocapacitor,arXiv,Q3,out,,no
+10.1007/978-1-4614-5040-5_15,2012,Böhm,Using the SRAM of a Microcontroller as a PUF,Physical Unclonable Functions in Theory and Practice,Q1;Q10,out,,no
+10.1007/978-3-642-27576-0_16,2012,Rührmair,An Attack on PUF-Based Session Key Exchange and a Hardware-Based Countermeasure: Erasable PUFs,Lecture Notes in Computer Science,Q5,out,,no
+10.1016/b978-0-12-384864-2.00018-4,2012,Riffenburgh,Sample Size Estimation and Meta-Analysis,Statistics in Medicine,Q9,out,,no
+10.1109/cis.2012.52,2012,Hang,Neuron-MOS Based Schmitt Trigger with Controllable Hysteresis,2012 Eighth International Conference on Computational Intelligence and Security,Q2,out,,no
+10.1109/dsd.2012.22,2012,Cherif,An Easy-to-Design PUF Based on a Single Oscillator: The Loop PUF,2012 15th Euromicro Conference on Digital System Design,Q6,out,,no
+10.1109/fpl.2012.6339208,2012,Maiti,A novel microprocessor-intrinsic Physical Unclonable Function,22nd International Conference on Field Programmable Logic and Applications (FPL),Q1;Q2,out,,no
+10.1109/hst.2012.6224329,2012,Yu,Performance metrics and empirical results of a PUF cryptographic key generation ASIC,2012 IEEE International Symposium on Hardware-Oriented Security and Trust,Q5,in,C helper-data attack/defence,no
+10.1109/iccd.2012.6378703,2012,Mansouri,Ring oscillator physical unclonable function with multi level supply voltages,2012 IEEE 30th International Conference on Computer Design (ICCD),Q1;Q3,in,D comparison/RO PUF attacks,no
+10.1109/iri.2012.6303069,2012,Yoshikawa,Multiplexing aware arbiter physical unclonable function,2012 IEEE 13th International Conference on Information Reuse &amp; Integration (IRI),Q1;Q2,out,,no
+10.1109/socc.2012.6398341,2012,Perez-Puigdemont,Variation tolerant self-adaptive clock generation architecture based on a ring oscillator,2012 IEEE International SOC Conference,Q6,out,,no
+10.11601/ijates.v1i1.9,2012,Misurec,Schmitt Trigger with Controllable Hysteresis Using Current Conveyors,"International Journal of Advances in Telecommunications, Electrotechnics, Signals and Systems",Q2,out,,no
+10.32614/cran.package.kappasize,2012,,kappaSize: Sample Size Estimation Functions for Studies of Interobserver Agreement,CRAN: Contributed Packages,Q9,out,,no
+10.5121/acij.2012.3214,2012,Sadr,Physical Unclonable Function (PUF) Based Random Number Generator,Advanced Computing: An International Journal,Q1,out,,no
+10.7763/ijet.2012.v4.483,2012,Todani,Low Frequency Ring Oscillator and Its Use in Non Overlapping Clock Generation,International Journal of Engineering and Technology,Q6,out,,no
+arxiv:1207.0395v1,2012,Wu,"Dynamics of relaxation, decoherence and entropy of a qubit in anisotropic photonic crystals",arXiv,Q3,out,,no
+arxiv:1207.4017v1,2012,Mansouri,Ring Oscillator Physical Unclonable Function with Multi Level Supply Voltages,arXiv,Q6,in,D comparison/RO PUF attacks,no
+arxiv:1211.6735v1,2012,Ragni,Nanocurrent oscillator indefinitely powered by a capacitor battery,arXiv,Q3,out,,no
+10.1038/scientificamericanmind0112-7a,2011,Westly,When Helper Cells Attack,Scientific American Mind,Q5,out,,no
+10.1109/dsd.2011.88,2011,Xin,A Configurable Ring-Oscillator-Based PUF for Xilinx FPGAs,2011 14th Euromicro Conference on Digital System Design,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/fpt.2011.6132673,2011,Eiroa,An analysis of ring oscillator PUF behavior on FPGAs,2011 International Conference on Field-Programmable Technology,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/hst.2011.5955010,2011,Paral,Reliable and efficient PUF-based key generation using pattern matching,2011 IEEE International Symposium on Hardware-Oriented Security and Trust,Q5;Q6;Q10,in,C helper-data attack/defence,no
+10.1109/icccet.2011.5762479,2011,Senthil Kumar,Microcontroller based cryptosystem with Key Generation Unit,"2011 International Conference on Computer, Communication and Electrical Technology (ICCCET)",Q10,out,,no
+10.1109/icnss.2011.6060013,2011,Bohm,A microcontroller SRAM-PUF,2011 5th International Conference on Network and System Security,Q10,out,,no
+10.1109/ispacs.2011.6146089,2011,Hu Bin,A Multiple Bits Output Ring-Oscillator Physical Unclonable Function,2011 International Symposium on Intelligent Signal Processing and Communications Systems (ISPACS),Q3,in,D comparison/RO PUF attacks,no
+10.1115/1.859902.paper167,2011,,A Lightweight RFID Authentication Protocol Using Physical Unclonable Function,"International Conference on Instrumentation, Measurement, Circuits and Systems (ICIMCS 2011)",Q1;Q2,out,,no
+10.1201/b11505-17,2011,,Sample Size and Power Estimation,Adaptive Design Methods in Clinical Trials,Q9,out,,no
+10.2514/6.2011-6933,2011,Fuentes,Key Factors to Design a Next Generation Light Attack/Armed Reconnaissance Aircraft,"11th AIAA Aviation Technology, Integration, and Operations (ATIO) Conference",Q5,out,,no
+10.32614/cran.package.crtsize,2011,,CRTSize: Sample Size Estimation Functions for Cluster Randomized Trials,CRAN: Contributed Packages,Q9,out,,no
+10.3724/sp.j.1087.2010.03380,2011,HE,Weighted fuzzy clustering algorithm for relational data with-multiple medoids,Journal of Computer Applications,Q8,out,,no
+10.5121/ijesa.2011.1202,2011,Karthick Kumar Reddy,Traffic Signals Generation with Bicolor LEDS using PIC 18F Series Microcontroller,International Journal of Embedded Systems and Applications,Q10,out,,no
+arxiv:1103.3393v2,2011,Crucifix,Oscillators and relaxation phenomena in Pleistocene climate theory,arXiv,Q3,out,,no
+arxiv:1106.5344v1,2011,Gebhard,Relaxation of ideal classical particles in a one-dimensional box,arXiv,Q3,out,,no
+10.1007/978-1-4419-6418-2_11,2010,Turner,Sample Size Estimation,New Drug Development,Q9,out,,no
+10.1007/978-3-642-13636-8_2,2010,Gupta,Introduction to Silicon Labs C8051F020 Microcontroller,Lecture Notes in Electrical Engineering,Q10,out,,no
+10.1007/978-3-642-13636-8_3,2010,Gupta,C Programming for Silabs C8051F020 Microcontroller,Lecture Notes in Electrical Engineering,Q10,out,,no
+10.1007/978-3-642-13636-8_4,2010,Gupta,Design Issues of Microcontroller Interfacing,Lecture Notes in Electrical Engineering,Q10,out,,no
+10.1007/978-3-642-13636-8_5,2010,Gupta,Embedded Microcontroller Based DC Motor Control: A Project Based Approach,Lecture Notes in Electrical Engineering,Q10,out,,no
+10.1007/978-3-642-13636-8_6,2010,Gupta,Embedded Microcontroller Based Switched Mode Power Supply: A Student Project,Lecture Notes in Electrical Engineering,Q10,out,,no
+10.1007/978-3-642-13636-8_7,2010,Gupta,Embedded Microcontroller Based Magnetic Levitation,Lecture Notes in Electrical Engineering,Q10,out,,no
+10.1007/978-3-642-13636-8_8,2010,Gupta,Embedded Microcontroller Based Fireworks Detonation System,Lecture Notes in Electrical Engineering,Q10,out,,no
+10.1007/978-3-642-13636-8_9,2010,Gupta,Embedded Microcontroller Based Non-destructive Seafood Inspection System,Lecture Notes in Electrical Engineering,Q10,out,,no
+10.1007/s00145-010-9088-4,2010,Maiti,Improved Ring Oscillator PUF: An FPGA-friendly Secure Primitive,Journal of Cryptology,Q6;Q7,in,D comparison/RO PUF attacks,yes
+10.1109/fuzzy.2010.5584804,2010,Israel,Multiple fuzzy neural networks modeling with sparse data,International Conference on Fuzzy Systems,Q8,out,,no
+10.1109/hst.2010.5513106,2010,Bhargava,Attack resistant sense amplifier based PUFs (SA-PUF) with deterministic and controllable reliability of PUF responses,2010 IEEE International Symposium on Hardware-Oriented Security and Trust (HOST),Q5,out,,no
+10.1111/j.1440-1797.2010.01432.x,2010,KELLY,How many patients do we need for a clinical trial? Demystifying sample size calculations,Nephrology,Q9,out,,no
+10.59350/5ktnb-wyf23,2010,Turner,Seminar: Sample size estimation and power analysis,,Q9,out,,no
+10.59350/qw439-7eg07,2010,Turner,Seminar: Sample size estimation and power analysis,,Q9,out,,no
+10.1002/cta.584,2009,Lo,Current‐input OTRA Schmitt trigger with dual hysteresis modes,International Journal of Circuit Theory and Applications,Q2,out,,no
+10.1007/978-0-387-73003-5_2224,2009,,Fuzzy Extractor,Encyclopedia of Biometrics,Q8,in,C helper-data attack/defence,no
+10.1007/978-3-211-89836-9_1261,2009,Nahler,sample size estimation,Dictionary of Pharmaceutical Medicine,Q9,out,,no
+10.1007/s10470-009-9366-y,2009,Yuan,Differential CMOS Schmitt trigger with tunable hysteresis,Analog Integrated Circuits and Signal Processing,Q2,out,,no
+10.1007/s10470-009-9374-y,2009,Yuan,A high-speed differential CMOS Schmitt trigger with regenerative current feedback and adjustable hysteresis,Analog Integrated Circuits and Signal Processing,Q2,out,,no
+10.1037/e609922009-001,2009,Zhang,Revisiting Sample Size Requirement for IRT Calibration Using Alternative Estimation Procedures,PsycEXTRA Dataset,Q9,out,,no
+10.1109/hst.2009.5225055,2009,Chi-En Yin,Temperature-aware cooperative ring oscillator PUF,2009 IEEE International Workshop on Hardware-Oriented Security and Trust,Q6;Q7,in,D comparison/RO PUF attacks,yes
+10.1145/1508128.1508201,2009,Maiti,Impact and compensation of correlated process variation on ring oscillator based puf,Proceedings of the ACM/SIGDA international symposium on Field programmable gate arrays,Q6;Q7,in,D comparison/RO PUF attacks,no
+arxiv:0901.1453v3,2009,Devi,Dynamical evolution of quantum oscillators towards equilibrium,arXiv,Q3,out,,no
+10.1007/978-1-4020-5614-7_3091,2008,,Sample Size Estimation,Encyclopedia of Public Health,Q9,out,,no
+10.1016/b978-075068276-3.50002-x,2008,Davies,Embedded Electronic Systems and Microcontrollers,MSP430 Microcontroller Basics,Q10,out,,no
+10.1016/j.fss.2008.01.011,2008,Choong,Mining multiple-level fuzzy blocks from multidimensional data,Fuzzy Sets and Systems,Q8,out,,no
+10.1109/iciea.2008.4582898,2008,Beng,Secure biometric-key generation with biometric helper,2008 3rd IEEE Conference on Industrial Electronics and Applications,Q5,out,,no
+10.1109/iscas.2008.4542137,2008,Ozturk,Physical unclonable function with tristate buffers,2008 IEEE International Symposium on Circuits and Systems,Q1;Q2,out,,no
+10.1002/9780470174340.ch9,2007,,Sample‐Size Estimation,New Drug Development,Q9,out,,no
+10.1007/978-1-84628-984-2_6,2007,Boyen,Robust and Reusable Fuzzy Extractors,Security with Noisy Data,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,yes
+10.1016/j.fss.2007.04.011,2007,Bargiela,Multiple regression with fuzzy data,Fuzzy Sets and Systems,Q8,out,,no
+10.1016/j.ydbio.2006.12.004,2007,Lublin,"The RNA-binding proteins PUF-5, PUF-6, and PUF-7 reveal multiple systems for maternal mRNA regulation during C. elegans oogenesis",Developmental Biology,Q8,out,,no
+10.1109/icis.2007.76,2007,Pham,CMOS Schmitt Trigger Circuit with Controllable Hysteresis Using Logical Threshold Voltage Control Circuit,6th IEEE/ACIS International Conference on Computer and Information Science (ICIS 2007),Q2,out,,no
+10.1109/radar.2007.374284,2007,He,Sample Size Analysis for Confidence Interval Estimation of Performance Metrics in ATR Evaluation,2007 IEEE Radar Conference,Q9,out,,no
+10.1109/vlsisoc.2007.4402512,2007,Sen,Circuit prospects of DGFET: Variable gain differential amplifier an a schmitt trigger with adjustable hysteresis,2007 IFIP International Conference on Very Large Scale Integration,Q2,out,,no
+10.4135/9789351507741.n4,2007,,Sampling and Sample Size Estimation,Quantitative Social Research Methods,Q9,out,,no
+arxiv:0706.4209v1,2007,Muller,Elastic relaxation during 2D epitaxial growth: a study of in-plane lattice spacing oscillations,arXiv,Q3,out,,no
+10.1016/b978-075066471-4/50020-7,2006,Williams,Microcontroller embedded systems,Real-Time Systems Development,Q10,out,,no
+10.1109/icct.2006.341971,2006,Cao,Collusion Attack on a Server-Aided Unbalanced RSA Key Generation Protocol,2006 International Conference on Communication Technology,Q5,out,,no
+arxiv:cond-mat/0601160v1,2006,Vasin,Structural transitions and nonmonotonic relaxation processes in liquid metals,arXiv,Q3,out,,no
+arxiv:cond-mat/0604676v1,2006,Spiegel,Amplitude Modulation and Relaxation-Oscillation of Counterpropagating Rolls within a Broken-Symmetry Laser-Induced Electroconvection Strip,arXiv,Q3,out,,no
+10.1002/0471667196.ess3122,2005,Grevstad,Binomial Distribution: Sample Size Estimation,Encyclopedia of Statistical Sciences,Q9,out,,no
+10.1093/ietele/e88-c.3.437,2005,MIYAZAKI,A Performance Prediction of Clock Generation PLLs: A Ring Oscillator Based PLL and an LC Oscillator Based PLL,IEICE Transactions on Electronics,Q6,out,,no
+10.1016/b978-075065802-7/50002-x,2003,Park,Microcontroller basics,Practical Embedded Controllers,Q10,out,,no
+10.1016/b978-075065802-7/50003-1,2003,Park,Microcontroller programming,Practical Embedded Controllers,Q10,out,,no
+10.1016/b978-075065802-7/50004-3,2003,Park,Microcontroller memory,Practical Embedded Controllers,Q10,out,,no
+10.1016/b978-075065802-7/50005-5,2003,Park,Microcontroller inputs and outputs,Practical Embedded Controllers,Q10,out,,no
+arxiv:cond-mat/0306047v1,2003,Bertram,Local Relaxation and Collective Stochastic Dynamics,arXiv,Q3,out,,no
+10.1007/978-1-4615-2323-9_2,2002,Vanoostende,Retargetable Code Generation : Key Issues for Successful Introduction,Code Generation for Embedded Processors,Q10,out,,no
+10.1016/b978-187870752-9/50003-0,2001,Arnold,Microcontroller Concepts,Embedded Controller Hardware Design,Q10,out,,no
+10.1007/978-3-642-58300-1_27,2000,Wilczyński,Minimax Estimation Under Random Sample Size,Operations Research Proceedings 1999,Q9,out,,no
+10.1016/b978-012451832-2/50000-0,2000,,Preface,Embedded Microcontroller Interfacing for M-CORE Systems,Q10,out,,no
+10.1016/b978-012451832-2/50001-2,2000,,List of Figures,Embedded Microcontroller Interfacing for M-CORE Systems,Q10,out,,no
+10.1016/b978-012451832-2/50002-4,2000,,List of Tables,Embedded Microcontroller Interfacing for M-CORE Systems,Q10,out,,no
+10.1016/b978-012451832-2/50003-6,2000,,Acknowledgments,Embedded Microcontroller Interfacing for M-CORE Systems,Q10,out,,no
+10.1016/b978-012451832-2/50004-8,2000,,About the Author,Embedded Microcontroller Interfacing for M-CORE Systems,Q10,out,,no
+10.1016/b978-012451832-2/50012-7,2000,Lipovski,Embedded I/O Device Design,Embedded Microcontroller Interfacing for M-CORE Systems,Q10,out,,no
+10.1016/b978-012451832-2/50016-4,2000,,Index,Embedded Microcontroller Interfacing for M-CORE Systems,Q10,out,,no
+10.1049/pbpo031e_ch2,2000,,Embedded generation plant,Embedded Generation,Q10,out,,no
+10.1109/18.825796,2000,Csiszar,Common randomness and secret key generation with a helper,IEEE Transactions on Information Theory,Q5,out,,no
+arxiv:astro-ph/9809178v1,1998,Kandrup,Collisionless Relaxation of Stellar Systems,arXiv,Q3,out,,no
+arxiv:cond-mat/9810353v1,1998,Stamp,"Quantum Environments: Spin Baths, Oscillator Baths, and applications to Quantum Magnetism",arXiv,Q3,out,,no
+arxiv:cond-mat/9701003v1,1997,Artemenko,Linear response and collective oscillations in superconductors with d-wave pairing,arXiv,Q3,out,,no
+10.1016/s0031-3203(96)00049-0,1996,Yeung,A fuzzy substroke extractor for handwritten Chinese characters,Pattern Recognition,Q8,out,,no
+10.1103/physreve.49.5863,1994,Petrani,Characterization of the attractor governing the neon bulb<i>RC</i>relaxation oscillator,Physical Review E,Q3,out,,no
+10.1007/978-3-642-48678-4_50,1992,Hothorn,Sample Size Estimation for Several Trend Tests in the k-Sample Problem,Computational Statistics,Q9,out,,no
+10.1049/el:19920404,1992,Pfister,Novel CMOS Schmitt trigger with controllable hysteresis,Electronics Letters,Q2,out,,no
+10.1049/el:19890273,1989,Wang,CMOS current schmitt trigger with fully adjustable hysteresis,Electronics Letters,Q2,out,,no
+10.1080/00207218608920814,1986,RIDDERS,Simulation of the hysteresis of a Schmitt trigger,International Journal of Electronics,Q2,out,,no
+10.1016/s0026-2692(84)80030-0,1984,Dokić,CMOS schmitt trigger with wide hysteresis,Microelectronics Journal,Q2,out,,no
+10.1007/978-94-009-7772-3_5,1982,Terrenoire,Sample Size Sensitive Entropy,Pattern Recognition Theory and Applications,Q9,out,,no
+10.1080/00401706.1962.10489987,1962,Johnson,Estimation of Sample Size,Technometrics,Q9,out,,no
+10.1007/3-540-34783-6_23,,Rouhani,A Fuzzy Feature Extractor Neural Network and its Application in License Plate Recognition,"Computational Intelligence, Theory and Applications",Q8,out,,no
+10.1007/3-540-39205-x_65,,Li,Fuzzy Multiple Synapses Neural Network and Fuzzy Clustering,Lecture Notes in Computer Science,Q8,out,,no
+10.1007/978-3-540-85053-3_12,,Bösch,Efficient Helper Data Key Extractor on FPGAs,Lecture Notes in Computer Science,Q8,in,C helper-data attack/defence,no
+10.1007/springerreference_23370,,,relaxation oscillator,SpringerReference,Q3,out,,no
+10.1007/springerreference_453,,,Related Key Attack,SpringerReference,Q5,out,,no
+10.1021/acs.jpcc.2c07597.s001,,,Modeling Short-Range and Three-Membered Ring Structures in Lithium Borosilicate Glasses Using a Machine-Learning Potential,,Q7,out,,no
+10.1021/acs.langmuir.5c05543.s001,,,Intrinsic Structure of Lipoplexes Embedded in Polyelectrolyte Multilayers,,Q10,out,,no
+10.1021/acs.nanolett.3c01145.s001,,,A Graphene-Based Straintronic Physically Unclonable Function,,Q1;Q2;Q3,out,,no
+10.1021/acsaelm.2c01533.s001,,,Memristive True Random Number Generator with Intrinsic Two-Dimensional Physical Unclonable Function,,Q1;Q2;Q3;Q4,out,,no
+10.1021/acsaelm.9b00166.s001,,,Physically Unclonable Function by an All-Printed Carbon Nanotube Network,,Q1,out,,no
+10.1021/acsami.4c03283.s001,,,Robust Optical Physical Unclonable Function Based on Total Internal Reflection for Portable Authentication,,Q1;Q2;Q3;Q4,out,,no
+10.1021/acsami.6c05306.s001,,,Inkjet-Printed BaTiO3 Nanoparticle-Embedded Capacitor Array for Physical Unclonable Function,,Q1;Q2;Q3;Q4,out,,no
+10.1021/acsami.6c05829.s001,,,Electrical Physically Unclonable Function via Stochastic-Defect-Driven Invisible Current Pathways,,Q1,out,,no
+10.1021/acsnano.4c00078.s001,,,Highly Reliable Magnetic Memory-Based Physical Unclonable Functions,,Q1,out,,no
+10.1021/acsnano.4c03136.s001,,,Near-Infrared Circularly Polarized Luminescent Physical Unclonable Functions,,Q1,out,,no
+10.1021/acsnano.4c18621.s001,,,Physical Unclonable Function with 3D Stacked Memristor Crossbar Array Using Self-Differential Pair,,Q1;Q2;Q3;Q4,out,,no
+10.1021/acsnano.5c04831.s001,,,CoIr/Pt Multilayers Enabling Physical Unclonable Function via Domain Wall Motion,,Q1;Q2;Q3;Q4,out,,no
+10.1021/acsnano.5c04831.s002,,,CoIr/Pt Multilayers Enabling Physical Unclonable Function via Domain Wall Motion,,Q1;Q2;Q3;Q4,out,,no
+10.1021/acsnano.5c04831.s003,,,CoIr/Pt Multilayers Enabling Physical Unclonable Function via Domain Wall Motion,,Q1;Q2;Q3;Q4,out,,no
+10.1021/acsnano.7b06658.s001,,,Nano-electromechanical Switch Based on a Physical Unclonable Function for Highly Robust and Stable Performance in Harsh Environments,,Q1;Q2;Q3;Q4,out,,no
+10.1021/acsphotonics.4c00071.s001,,,Dynamic Physical Unclonable Function Relying on Lasing Polarization,,Q1;Q2;Q3;Q4,out,,no
+10.1021/acsphotonics.6c00808.s001,,,Spatial-Spectral Physical Unclonable Functions Based on Photonic Crystal Slabs for High-Entropy Key Generation and Secure Digital Signatures,,Q4,in,C helper-data attack/defence,no
+10.1109/access.2024.3523918/mm1,,Das,sThing: A Novel Configurable Ring Oscillator based PUF for Hardware-Assisted Security and Recycled IC Detection_supp1-3523918.docx,,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/access.2026.3670084/mm1,,PANJA,Robust and Reusable Fuzzy Extractor for Low-Entropy Distributions and Application to User Authentication_supp1-3670084.pdf,,Q8,in,C helper-data attack/defence;E reuse/multiple enrollment,no
+10.1109/aero.2006.1655953,,Marshall,An Embedded Microcontroller for Spacecraft Applications,2006 IEEE Aerospace Conference,Q10,out,,no
+10.1109/cvprw.2006.185,,Uludag,Securing Fingerprint Template: Fuzzy Vault with Helper Data,2006 Conference on Computer Vision and Pattern Recognition Workshop (CVPRW'06),Q8,in,C helper-data attack/defence,no
+10.1109/dcc.2005.17,,Reznik,"Asymptotic Properties of Sample-Based Entropy, Information Divergence, and Related Metrics",Data Compression Conference,Q9,out,,no
+10.1109/iscas.1988.14916,,Cimagalli,Charge bifurcation structure of a basic RC driven relaxation oscillator,"1988., IEEE International Symposium on Circuits and Systems",Q3,out,,no
+10.1109/iscas45731.2020.9180409/video,,,Video for CT PUF: Configurable Tristate PUF against Machine Learning Attacks,,Q7,in,D comparison/RO PUF attacks,no
+10.1109/iscas45731.2020.9180552/video,,,Video for Programmable Ring Oscillator PUF Based on Switch Matrix,,Q6;Q7,in,D comparison/RO PUF attacks,no
+10.1109/iscas45731.2020.9180582/video,,,Video for PL-MRO PUF: High Speed Pseudo-LFSR PUF Based on Multiple Ring Oscillators,,Q6;Q8,in,D comparison/RO PUF attacks,no
+10.1109/iscas45731.2020.9180597/video,,,Video for A 6.4pJ/Bit Strong Physical Unclonable Function Based on Multiple-Stage Amplifier Chain,,Q1;Q2;Q3;Q4,out,,no
+10.1109/iscas45731.2020.9180780/video,,,Video for Bit-Cell Selection Analysis for Embedded SRAM-Based PUF,,Q10,out,,no
+10.1109/isit.1997.613072,,Csiszar,Common randomness and secret key generation with a helper,Proceedings of IEEE International Symposium on Information Theory,Q5,out,,no
+10.1109/itcom.1999.781417,,Caiszar,Common randomness and secret key generation with a helper,Proceedings of the 1999 IEEE Information Theory and Communications Workshop (Cat. No. 99EX253),Q5,out,,no
+10.1109/lra.2026.3671535/mm1,,Zhao,High-Fidelity Simulated Data Generation for Real-World Zero-Shot Robotic Manipulation Learning With Gaussian Splatting_supp1-3671535.mp4,,Q5,out,,no
+10.1109/melcon.1998.692469,,Popov,CMOS Schmitt trigger with zero hysteresis,MELECON '98. 9th Mediterranean Electrotechnical Conference. Proceedings (Cat. No.98CH36056),Q2,out,,no
+10.1109/ted.2024.3449256/mm1,,Cattaneo,A Strong Physical Unclonable Function With Virgin State Embedded Phase Change Memory_supp2-3449256.pdf,,Q1;Q2;Q3;Q4,out,,no
+10.1109/ted.2024.3449256/mm2,,Cattaneo,A Strong Physical Unclonable Function With Virgin State Embedded Phase Change Memory_supp3-3449256.pdf,,Q1;Q2;Q3;Q4,out,,no
+10.1109/ted.2024.3449256/mm3,,Cattaneo,A Strong Physical Unclonable Function With Virgin State Embedded Phase Change Memory_supp1-3449256.pdf,,Q1;Q2;Q3;Q4,out,,no
+10.1109/tifs.2025.3626945/mm1,,Yan,PosGKG: Lightweight Position-based Group Key Generation and Management in BC Systems_supp1-3626945.pdf,,Q6,out,,no
+10.1109/vtsa.2001.934540,,Kuang,PD/SOI CMOS Schmitt trigger circuits with controllable hysteresis,"2001 International Symposium on VLSI Technology, Systems, and Applications. Proceedings of Technical Papers (Cat. No.01TH8517)",Q2,out,,no
+10.17760/d20002560,,Daniel,"Embedded software design for a microcontroller-based data logger for stepper
+                    motor fault diagnosis",,Q10,out,,no
+10.17918/00010855,,Hou,Sample size estimation for correlated count data with changes in dispersion,,Q9,out,,no
+10.18260/1-2--10898,,Chaya,An Embedded Systems Course Using The Oopic Microcontroller,2002 Annual Conference Proceedings,Q10,out,,no
+10.18260/1-2--39174,,Gatson,DRIVING GPIO PINS WITH RISC-V INSTRUCTION SET ARCHITECTURE,2022 ASEE Gulf Southwest Annual Conference Proceedings,Q1,out,,no
+10.23860/thesis-ding-lin-1993,,,"The Effects of Sample Size, Reliability, Number of Indicators Per Factor and Estimation Method on Fit Indices",,Q9,out,,no
+10.31274/etd-180810-3358,,Roy Chowdhury,"Explorations of the lineup protocol for visual inference: application to high dimension, low sample size problems and metrics to assess the quality",,Q9,out,,no
+10.32657/10220/46622,,Zalivaka,Arbiter PUF based FPGA chip identification and authentication methods with enhanced reliability and modeling attack resistance,,Q5;Q7,in,D comparison/RO PUF attacks,no
+10.32657/10356/137808,,,"Physical unclonable function based solutions to unification of user, device and data authentication",,Q1;Q2;Q3;Q4,out,,no
+10.32657/10356/221537,,Chang,A digital twin-based framework for model updating and damage simulation of inservice-shield tunnels,,Q4,out,,no
+10.32657/10356/73380,,,Design of lightweight buffer-free sram and robust ring oscillator based physical unclonable functions,,Q3,in,D comparison/RO PUF attacks,no
+10.54337/aau796823550,,,Practical and Low-Cost Authentication using Physical Unclonable Function for Resource-Constrained IoT Devices,,Q1;Q2;Q3;Q4,out,,no
+10.70675/71ace4a6z571ez4448z9d6bzb544de4de3bf,,Carlier,Calibration of complex system models for the construction of the digital twin of the autonomous vehicle,,Q4,out,,no
+10.7554/elife.15691.022,,,Supplementary file 4. Sample size estimation for the randomized study.,,Q9,out,,no
+10.7554/elife.25051.030,,,Figure 7—source data 4. List of parameters for simulations in Figure 7—figure supplement 1B on an interaction between three species through a shared reusable mediator affecting multiple species.,,Q8,out,,no
+10.7717/peerj-cs.3279/table-7,,,Table 7: Performance analysis of control flow manipulation attack scenario.,,Q5,out,,no
+10.7717/peerj-cs.4149/table-8,,,Table 8: Effect of batch size on evaluation metrics.,,Q9,out,,no
+10.7717/peerj.11660/fig-3,,,Figure 3: The relationship between intra-subject sample size (number of steps per subject) and the range of values for simple pressure metrics.,,Q9,out,,no
+10.7717/peerj.13063/supp-1,,,Supplemental Information 1: Estimation of necessary sample size and exclusion criteria.,,Q9,out,,no
+10.7717/peerj.18691/supp-2,,,Supplemental Information 2: Sample Size estimation.,,Q9,out,,no
+10.7717/peerj.20865/supp-2,,,Supplemental Information 2: Sample Size Estimation,,Q9,out,,no
+10.7717/peerj.6851/supp-3,,,"Supplemental Information 3: Population by quarter, sample size estimation and number of participants.",,Q9,out,,no
+10.7717/peerj.7904/fig-3,,,"Figure 3: Percentage of entropy of the sample against sample size for a given DN sequence and rotamer, UU and 1a, respectively, in this case.",,Q9,out,,no
+10.7717/peerjcs.1249/fig-8,,,Figure 8: Attack graph generation.,,Q5,out,,no
+10.7717/peerjcs.404/table-1,,,Table 1: Execution time of each single-threaded NIST program for the entropy estimation process (noise source: GetTickCount; noise sample size: 8 bits).,,Q9,out,,no

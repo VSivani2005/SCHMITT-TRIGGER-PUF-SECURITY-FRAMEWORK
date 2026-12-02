@@ -1,0 +1,212 @@
+{
+ "stage": "embedded",
+ "profile": "full",
+ "seconds": 1.1651744842529297,
+ "schema": 3,
+ "code_hash": "1eb97ffd6bc5a114",
+ "params": {
+  "v8n": 24,
+  "val_quick": false,
+  "fleets": 200,
+  "n1m": 10,
+  "n1rounds": [
+   100,
+   1000,
+   10000
+  ],
+  "n2m": 40,
+  "n3q": false,
+  "hm_reps": 20,
+  "n4m": 10,
+  "n4G": [
+   3,
+   4,
+   5
+  ],
+  "n4t": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "n4tr": 40,
+  "n4modes": [
+   0,
+   1
+  ],
+  "n4margins": [
+   1.0,
+   2.0,
+   3.0
+  ],
+  "ncand": 4,
+  "v6n": 96,
+  "v6m": 6,
+  "v6tr": 20,
+  "kf_m": 8,
+  "kf_tr": 30,
+  "v1dev": 60,
+  "v3cases": 12,
+  "v3reps": 24,
+  "v4f": [
+   0.5,
+   0.75,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "v5f": 200,
+  "v5lr": 60,
+  "v7df": [
+   0,
+   10,
+   5,
+   3
+  ],
+  "v7q": false,
+  "a1q": 500,
+  "a1fleet": [
+   100,
+   1000
+  ],
+  "a2m": 10,
+  "a2s": 200,
+  "a3m": 10,
+  "a3tr": 60,
+  "emb": 8,
+  "n5m": 60,
+  "n5fw": 24,
+  "n5reps": 2,
+  "n5quick": false,
+  "n6quick": false,
+  "n7dev": 300,
+  "n7small": 40,
+  "n8dev": 10,
+  "n8sizes": [
+   25,
+   50,
+   100,
+   200,
+   400,
+   800,
+   1600
+  ],
+  "n8quick": false,
+  "cmdev": 6,
+  "cmquick": false,
+  "n9dev": 16,
+  "n9months": 120,
+  "n9aging": [
+   0.0,
+   1.0,
+   2.0,
+   5.0
+  ],
+  "v9quick": false
+ },
+ "versions": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "cryptography": "50.0.1",
+  "unicorn": "2.1.4",
+  "capstone": "5.0.7",
+  "sklearn": "1.9.1"
+ },
+ "python": "3.13.18",
+ "data": {
+  "size": {
+   "text": 2664,
+   "data": 0,
+   "bss": 774,
+   "stack": {
+    "gf_mul": 0,
+    "sha256_init": 8,
+    "sha256_update": 336,
+    "sha256_final": 40,
+    "hash3": 136,
+    "bch_decode": 664,
+    "pufkey_reconstruct": 1208,
+    "memcpy": 8,
+    "memset": 0,
+    "strlen": 0,
+    "emu_entry": 32
+   }
+  },
+  "runs": [
+   {
+    "status": 0,
+    "n_errors": 0,
+    "instructions": 65282,
+    "cycles": 91122,
+    "time_ms": 0.728976
+   },
+   {
+    "status": 1,
+    "n_errors": -1,
+    "instructions": 38488,
+    "cycles": 55950,
+    "time_ms": 0.4476
+   },
+   {
+    "status": 0,
+    "n_errors": 0,
+    "instructions": 63018,
+    "cycles": 87857,
+    "time_ms": 0.7028559999999999
+   },
+   {
+    "status": 2,
+    "n_errors": 1,
+    "instructions": 58281,
+    "cycles": 83082,
+    "time_ms": 0.664656
+   },
+   {
+    "status": 0,
+    "n_errors": 0,
+    "instructions": 63153,
+    "cycles": 88095,
+    "time_ms": 0.70476
+   },
+   {
+    "status": 0,
+    "n_errors": 0,
+    "instructions": 63374,
+    "cycles": 88348,
+    "time_ms": 0.706784
+   },
+   {
+    "status": 0,
+    "n_errors": 0,
+    "instructions": 63310,
+    "cycles": 88230,
+    "time_ms": 0.70584
+   },
+   {
+    "status": 0,
+    "n_errors": 0,
+    "instructions": 63124,
+    "cycles": 88035,
+    "time_ms": 0.70428
+   },
+   {
+    "status": 0,
+    "n_errors": 1,
+    "instructions": 84650,
+    "cycles": 119680,
+    "time_ms": 0.9574400000000001
+   },
+   {
+    "status": 0,
+    "n_errors": 1,
+    "instructions": 84203,
+    "cycles": 119065,
+    "time_ms": 0.95252
+   }
+  ],
+  "mismatches": 0,
+  "clock_hz": 125000000.0
+ }
+}

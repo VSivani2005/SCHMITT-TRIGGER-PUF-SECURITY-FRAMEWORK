@@ -1,0 +1,371 @@
+{
+ "meta": {
+  "timestamp_utc": "20261130T185329Z",
+  "seconds": 420.0,
+  "python": "3.13.18",
+  "versions": {
+   "numpy": "2.5.3",
+   "scipy": "1.18.1",
+   "matplotlib": "3.11.2",
+   "cryptography": "50.0.1",
+   "unicorn": "2.1.4",
+   "capstone": "5.0.7",
+   "sklearn": "1.9.1"
+  },
+  "code_hash": "776a2c191c6e4f5d",
+  "fast": false
+ },
+ "checks": [
+  {
+   "check": "0 results/ untouched",
+   "status": "PASS",
+   "summary": "151 files; changed 0",
+   "seconds": 0.0
+  },
+  {
+   "check": "1 tests (unit, property, adversarial, independent, C vs Python)",
+   "status": "PASS",
+   "summary": "56 passed in 15.36s",
+   "seconds": 16.0
+  },
+  {
+   "check": "2 helper fuzzing (Python, C+ASan/UBSan, emulated M0+)",
+   "status": "PASS",
+   "summary": "718 cases; failures 0",
+   "seconds": 1.7
+  },
+  {
+   "check": "3 numerical convergence",
+   "status": "PASS",
+   "summary": "steadiness finite-k error 0.603 -> 0.0006 (log-log slope -1.21); LHS |err| n=16/64/256: 0.175/0.0531/0.0051; CI-width slope -0.516",
+   "seconds": 2.8
+  },
+  {
+   "check": "3b conclusion convergence (bigger simulations)",
+   "status": "PASS",
+   "summary": "emulator 40->80 devices: WAIC ranking heavy < base < white -> heavy < base < white (unchanged); published-value verdicts unchanged; cell-level Table 2 change 20->40 / 40->80: 1.28 / 0.41 points (emulator Monte-Carlo error, reported as a limitation); H_min(K|W) median at 300 / 600 devices: 24.1 / 24.8 bits (change 0.7 < 1)",
+   "seconds": 31.5
+  },
+  {
+   "check": "4 seed sensitivity (5 seeds)",
+   "status": "PASS",
+   "summary": "BT acc @200 CRPs 92.4 +- 1.4%; key reconstruction 100-100%; key generator's residual bits (median of 3 devices per seed) 26.1-50.1",
+   "seconds": 0.2
+  },
+  {
+   "check": "4b multi-population reproducibility (N10)",
+   "status": "PASS",
+   "summary": "5 populations, 1500 devices, 12 metrics; seed-sensitive (homogeneity p < 0.01): none",
+   "seconds": 0.0
+  },
+  {
+   "check": "5 reproducibility (smoke re-run vs reference)",
+   "status": "PASS",
+   "summary": "200 reference numbers, 200 generated, 0 differ",
+   "seconds": 367.3
+  },
+  {
+   "check": "6 versioning and data lineage of results/",
+   "status": "PASS",
+   "summary": "23 stages, stale (code changed since the stage ran): none; profiles ['full']; 207 numbers, untraced 0, stage-file hash mismatches 0, value mismatches 0",
+   "seconds": 0.0
+  },
+  {
+   "check": "7 evidence audit (Q1)",
+   "status": "PASS",
+   "summary": "207 numbers classified (assumption-dependent 28, derived 37, metadata 10, simulated 132); unclassified 0; published-input fingerprint matches; published values reproduced by heavy: 40/42",
+   "seconds": 0.0
+  },
+  {
+   "check": "8 Bayesian convergence (V9 + V12)",
+   "status": "PASS",
+   "summary": "V9 converged: base, white, heavy; correlated model by parallel tempering: converged (rank R-hat 1.004, bulk/tail ESS 10657/8349)",
+   "seconds": 0.0
+  }
+ ],
+ "detail": {
+  "1 tests (unit, property, adversarial, independent, C vs Python)": {
+   "tail": "........................................................                 [100%]\n56 passed in 15.36s\n"
+  },
+  "2 helper fuzzing (Python, C+ASan/UBSan, emulated M0+)": {
+   "cases": 718,
+   "python": {
+    "exceptions": 0,
+    "accepted_malformed": 0
+   },
+   "c_sanitized": {
+    "default": {
+     "sanitizers": true,
+     "executed": 717,
+     "crashes_or_sanitizer_reports": 0,
+     "accepted": 0,
+     "status_counts": {
+      "3": 672,
+      "2": 37,
+      "1": 8
+     }
+    },
+    "uniform": {
+     "sanitizers": true,
+     "executed": 717,
+     "crashes_or_sanitizer_reports": 0,
+     "accepted": 0,
+     "status_counts": {
+      "3": 672,
+      "1": 45
+     }
+    }
+   },
+   "m0plus": {
+    "executed": 59,
+    "memory_faults": 0,
+    "accepted": 0
+   }
+  },
+  "3 numerical convergence": {
+   "k": [
+    10,
+    40,
+    160,
+    640,
+    2560
+   ],
+   "steadiness_err": [
+    0.6027499819451521,
+    0.16788379895676542,
+    0.042882993482763254,
+    0.008187993701866958,
+    0.0006432080865863554
+   ],
+   "slope": -1.2050963048609697,
+   "lhs_err": {
+    "16": 0.17545100823974025,
+    "64": 0.05311239758338644,
+    "256": 0.005101530792050823
+   },
+   "ci_width": {
+    "100": 0.1272179085185367,
+    "400": 0.06127156409664766,
+    "1600": 0.030022258028797155,
+    "6400": 0.014855778382223322
+   },
+   "ci_slope": -0.5161901100705375
+  },
+  "3b conclusion convergence (bigger simulations)": {
+   "cell_change": {
+    "c20_40": 1.2814892486784402,
+    "c40_80": 0.41091553298078054
+   },
+   "waic40": {
+    "base": 85.51657004565868,
+    "white": 111.72179204694523,
+    "heavy": 56.35738286705355
+   },
+   "waic80": {
+    "base": 92.34179986608623,
+    "white": 110.26166779621575,
+    "heavy": 84.3387264998
+   },
+   "flags40": {
+    "base": [
+     "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)"
+    ],
+    "white": [
+     "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)"
+    ],
+    "heavy": [
+     "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)"
+    ]
+   },
+   "flags80": {
+    "base": [
+     "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)"
+    ],
+    "white": [
+     "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)"
+    ],
+    "heavy": [
+     "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)"
+    ]
+   },
+   "entropy": {
+    "300": 24.105928197047724,
+    "600": 24.835835341048877
+   }
+  },
+  "4 seed sensitivity (5 seeds)": [
+   {
+    "seed": 0,
+    "bt_acc": 0.9057471264367816,
+    "key_success": 1.0,
+    "residual_bits_median": 26.065426539493764
+   },
+   {
+    "seed": 1,
+    "bt_acc": 0.9126436781609195,
+    "key_success": 1.0,
+    "residual_bits_median": 50.120208698683705
+   },
+   {
+    "seed": 2,
+    "bt_acc": 0.9310344827586207,
+    "key_success": 1.0,
+    "residual_bits_median": 37.57675306488399
+   },
+   {
+    "seed": 3,
+    "bt_acc": 0.9471264367816092,
+    "key_success": 1.0,
+    "residual_bits_median": 26.90608351268407
+   },
+   {
+    "seed": 4,
+    "bt_acc": 0.9241379310344827,
+    "key_success": 1.0,
+    "residual_bits_median": 35.87457902104979
+   }
+  ],
+  "4b multi-population reproducibility (N10)": {
+   "min_p": 0.24869912296816982
+  },
+  "6 versioning and data lineage of results/": {
+   "stages": {
+    "apps": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "60f0a327dd9c682847ebc379ca7a013aac6f2d6944e77eaf89cb07bd8d8a7380"
+    },
+    "calibration": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "ba8634870e23b6eed51c795fb1306de37685870ee6e742021c798f42c4c47c48"
+    },
+    "cm": {
+     "code_hash": "a458bc01310faad4",
+     "profile": "full",
+     "sha": "ffb3848fa9f277c58178af222901c3d4e7a2ed21bedfb028913149998036d818"
+    },
+    "embedded": {
+     "code_hash": "1eb97ffd6bc5a114",
+     "profile": "full",
+     "sha": "81fea3804ea9cf90c7642c03abbd679e7e5edbff09799d7841d3b9de92fbfb81"
+    },
+    "enrol": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "1ba703d7c4f34be2e43a5382121e11dc7e622534d8e773414a93b89972bef829"
+    },
+    "keyfinal": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "e9d488af9514b59fb335ddeb2caf6ff5d09576828fb7242f26a65a411def368c"
+    },
+    "n1": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "8ba428a4f69013d10bde196ddaa071c428f8ecfb8b747ca3659290c96cdfa0cf"
+    },
+    "n10": {
+     "code_hash": "43de86a93611fe40",
+     "profile": "full",
+     "sha": "6067f116fe6e732455ef1d29f41f32252c56eccc98734a1f0b0acaede956ad2c"
+    },
+    "n2": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "d8b0ec25c6dd8c6331a6c3e626d4873bccb2f2f5b829195aa54db68b4979b137"
+    },
+    "n3": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "3b62742d7f0350b4607fc15f229b5066ae5f922ec4a623dd25762256cb337c77"
+    },
+    "n4": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "e955aa3818ee354c1b5ea3effc80f46d3690b66fb5f1c3445e3e526701a3b179"
+    },
+    "n5": {
+     "code_hash": "0e993ac4f9945bf2",
+     "profile": "full",
+     "sha": "e466adb6b9ebbe5613185bce11449d83dbf55d7d3f8c8a6127c571a1a89ace1b"
+    },
+    "n6": {
+     "code_hash": "a458bc01310faad4",
+     "profile": "full",
+     "sha": "d7497f7190199083ab0480c3b92cf1ea0a068629c8f754d35f1b002c16e6f6cd"
+    },
+    "n7": {
+     "code_hash": "7376663544454099",
+     "profile": "full",
+     "sha": "98de0dc9c7c15d8eff10cb16fb67470411f214b230499dbc390410eb22673283"
+    },
+    "n8": {
+     "code_hash": "a458bc01310faad4",
+     "profile": "full",
+     "sha": "1248323bbf535f82d71043d6ea5a236783316ce8096fcfa2d81d0b5ae6b517ef"
+    },
+    "n9": {
+     "code_hash": "7376663544454099",
+     "profile": "full",
+     "sha": "6abd9542665a55cc79ecb0ff586bb718211d1f98d688ec4c9b130636607e2e33"
+    },
+    "robust": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "8d16547d85ef8982e9e3ceb4ea51cc10a44e764e1fe67f551da09aac38277b24"
+    },
+    "v10": {
+     "code_hash": "24522419f9bd6027",
+     "profile": "full",
+     "sha": "b28ef3eede50301316110cc1aa93352533a7bbd397d2f0ba4344f35de86a95a0"
+    },
+    "v11": {
+     "code_hash": "24522419f9bd6027",
+     "profile": "full",
+     "sha": "351e1f9bd1951f613d22627501e4f3bf3f55fe40c603fd55c2cd9c4e8620980a"
+    },
+    "v12": {
+     "code_hash": "24522419f9bd6027",
+     "profile": "full",
+     "sha": "53b4d2686e2d6a6e63c10768dc505d9eae62d1d404d3b6563a49db4d48728ed2"
+    },
+    "v9": {
+     "code_hash": "dc97dd7a80965a11",
+     "profile": "full",
+     "sha": "aa80b7947096bc5e3616f5e775ab71006891e56af13ca703a4142e8b4fc2e4b2"
+    },
+    "validation": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "cbb10b6b0d60072c3da9b2df8e2d27cbc1b12f3724c638fefe54099bd395f667"
+    },
+    "vstats": {
+     "code_hash": "c1b6490c0c07a5e0",
+     "profile": "full",
+     "sha": "11a85856b4a92cb1ae1e4e270ca28b8a6a6d15a2958eb8b8ab898d0f1be477ae"
+    }
+   },
+   "stale": {},
+   "untraced": [],
+   "badsha": [],
+   "badval": []
+  },
+  "7 evidence audit (Q1)": {
+   "missing": [],
+   "bad": []
+  },
+  "5 reproducibility (smoke re-run vs reference)": {
+   "diff": {}
+  },
+  "0 results/ untouched": {
+   "changed": []
+  }
+ }
+}

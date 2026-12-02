@@ -1,0 +1,13 @@
+% generated -- do not edit
+\begin{table}[t]\centering\caption{Statistical validation beyond the fit (V1--V3). RMSE in steadiness or reliability points.}\label{tab:vstats}
+\footnotesize\setlength{\tabcolsep}{3pt}\begin{tabular}{>{\raggedright\arraybackslash}p{0.420\columnwidth}>{\raggedright\arraybackslash}p{0.200\columnwidth}>{\raggedright\arraybackslash}p{0.330\columnwidth}}\toprule
+Test & Result & What it shows\\\midrule
+V1 noise fit on A$\leq$50, predict A$\geq$100 (white+drift / white / drift) & 1.30 / 0.70 / 6.05 & drift-only rejected; drift not predictable from short A\\
+V1 leave-one-A-out (white+drift / white) & 1.63 / 1.94 & drift term needed for the plateau\\
+V2 fit reliability on one board, predict other & 0.48-0.57 & vs board-to-board 0.45\\
+V3 sigma\_w recovery, population / own gaps (median |err|) & 12\% / 4\% & per-board noise identifiable only up to its pin spread\\
+V3 sigma\_d recovery, population / own gaps & 92\% / 37\% & slow drift weakly identified\\
+V3 scale sigma\_v, sigma\_w, sigma\_d by 0.5-2x & max change 0.03 & only ratios are identifiable\\
+V3 finite-k bias at the paper's k = 1000 & 0.14 & k $\to$ infinity model adequate\\
+\bottomrule\end{tabular}\end{table}
+

@@ -1,0 +1,187 @@
+{
+ "timestamp_utc": "20261130T144037Z",
+ "profile": "full",
+ "ok": false,
+ "numbers_compared": 179,
+ "numbers_differing": {
+  "VTenEmuRMS": [
+   "1.23",
+   "1.24"
+  ],
+  "VTenRecCovNinety": [
+   "87",
+   "86"
+  ],
+  "VTwelveRhat": [
+   "1.004",
+   "1.005"
+  ]
+ },
+ "stages": [
+  {
+   "stage": "apps",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 3.2695510387420654,
+   "reproduced_seconds": 3.527299404144287
+  },
+  {
+   "stage": "calibration",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 0.0002543926239013672,
+   "reproduced_seconds": 61.88010549545288
+  },
+  {
+   "stage": "cm",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 27.43042778968811,
+   "reproduced_seconds": 25.998318672180176
+  },
+  {
+   "stage": "embedded",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 1.1651744842529297,
+   "reproduced_seconds": 0.8701446056365967
+  },
+  {
+   "stage": "enrol",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 45.977601528167725,
+   "reproduced_seconds": 46.1385178565979
+  },
+  {
+   "stage": "keyfinal",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 19.09404730796814,
+   "reproduced_seconds": 19.68764591217041
+  },
+  {
+   "stage": "n1",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 1.2576663494110107,
+   "reproduced_seconds": 1.0873525142669678
+  },
+  {
+   "stage": "n10",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 148.98390245437622,
+   "reproduced_seconds": 83.96830010414124
+  },
+  {
+   "stage": "n2",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 0.49979686737060547,
+   "reproduced_seconds": 0.5278041362762451
+  },
+  {
+   "stage": "n3",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 19.851789712905884,
+   "reproduced_seconds": 21.56126570701599
+  },
+  {
+   "stage": "n4",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 143.87424063682556,
+   "reproduced_seconds": 149.7761151790619
+  },
+  {
+   "stage": "n5",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 388.4076840877533,
+   "reproduced_seconds": 406.7144501209259
+  },
+  {
+   "stage": "n6",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 7.527336120605469,
+   "reproduced_seconds": 12.855509757995605
+  },
+  {
+   "stage": "n7",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 38.82810568809509,
+   "reproduced_seconds": 33.92596769332886
+  },
+  {
+   "stage": "n8",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 117.2784194946289,
+   "reproduced_seconds": 118.96346807479858
+  },
+  {
+   "stage": "n9",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 26.57929253578186,
+   "reproduced_seconds": 26.047342777252197
+  },
+  {
+   "stage": "robust",
+   "data_identical": true,
+   "code_hash_identical": true,
+   "shipped_seconds": 324.760689496994,
+   "reproduced_seconds": 341.5956914424896
+  },
+  {
+   "stage": "v10",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 3262.905656814575,
+   "reproduced_seconds": 1939.5060782432556
+  },
+  {
+   "stage": "v11",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 152.21449184417725,
+   "reproduced_seconds": 150.15240049362183
+  },
+  {
+   "stage": "v12",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 2134.163644552231,
+   "reproduced_seconds": 1998.1114819049835
+  },
+  {
+   "stage": "v9",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 5483.626349449158,
+   "reproduced_seconds": 5664.0020117759705
+  },
+  {
+   "stage": "validation",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 10.621467113494873,
+   "reproduced_seconds": 11.102941513061523
+  },
+  {
+   "stage": "vstats",
+   "data_identical": false,
+   "code_hash_identical": true,
+   "shipped_seconds": 545.2021024227142,
+   "reproduced_seconds": 552.6299285888672
+  }
+ ],
+ "run_seconds": 11676.622672319412,
+ "total_seconds": 11696.605303525925,
+ "python": "3.13.18",
+ "workdir": "/home/claude/repro_full"
+}

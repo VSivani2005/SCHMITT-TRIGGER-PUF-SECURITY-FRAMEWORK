@@ -1,0 +1,36 @@
+; relax.pio -- Schmitt-trigger relaxation oscillator + phase counter (RP2040 PIO)
+;
+; PIN_OUT (side-set) drives the external R; the selected PUF input (JMP_PIN,
+; set per channel by the CPU) is the Schmitt-trigger output ST_out,i.
+; This is Fig. 1 of Grossi et al. with the loop closed by the PIO instead of
+; FPGA fabric: PIN_OUT = NOT(ST_out) with a fixed 1-2 cycle latency.
+;
+;   high phase (PIN_OUT=1): wait for ST_out=1 (Vx crossed V_iH), count in X
+;   low  phase (PIN_OUT=0): wait for ST_out=0 (Vx crossed V_iL), count in Y
+;   then push X and Y (autopush, 32 bit each), PIN_OUT already back to 1.
+;
+; Cycle accounting (nx = ~X, ny = ~Y after the phase):
+;   t_H = 2*nx + 4 cycles   (H, I, A, (B,C)*nx, B)
+;   t_L = 2*ny + 3 cycles   (D, (E,G)*ny, E, F)
+; The first pair after (re)start is incomplete and must be discarded.
+
+.program relax
+.side_set 1
+
+.wrap_target
+public start:
+    mov x, ~null        side 1   ; A  charge; X = 0xFFFFFFFF
+hi:
+    jmp pin hi_end      side 1   ; B  ST_out high?  -> end of high phase
+    jmp x-- hi          side 1   ; C
+hi_end:
+    mov y, ~null        side 0   ; D  discharge; Y = 0xFFFFFFFF
+lo:
+    jmp pin lo_cont     side 0   ; E  ST_out still high -> keep counting
+    jmp lo_end          side 0   ; F  ST_out low -> end of low phase
+lo_cont:
+    jmp y-- lo          side 0   ; G
+lo_end:
+    in x, 32            side 1   ; H  charge again immediately; push X
+    in y, 32            side 1   ; I  push Y
+.wrap

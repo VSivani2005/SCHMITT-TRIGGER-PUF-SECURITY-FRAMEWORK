@@ -1,0 +1,1960 @@
+{
+ "stage": "v10",
+ "profile": "full",
+ "seconds": 3262.905656814575,
+ "schema": 3,
+ "code_hash": "24522419f9bd6027",
+ "params": {
+  "v8n": 24,
+  "val_quick": false,
+  "fleets": 200,
+  "n1m": 10,
+  "n1rounds": [
+   100,
+   1000,
+   10000
+  ],
+  "n2m": 40,
+  "n3q": false,
+  "hm_reps": 20,
+  "n4m": 10,
+  "n4G": [
+   3,
+   4,
+   5
+  ],
+  "n4t": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "n4tr": 40,
+  "n4modes": [
+   0,
+   1
+  ],
+  "n4margins": [
+   1.0,
+   2.0,
+   3.0
+  ],
+  "ncand": 4,
+  "v6n": 96,
+  "v6m": 6,
+  "v6tr": 20,
+  "kf_m": 8,
+  "kf_tr": 30,
+  "v1dev": 60,
+  "v3cases": 12,
+  "v3reps": 24,
+  "v4f": [
+   0.5,
+   0.75,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "v5f": 200,
+  "v5lr": 60,
+  "v7df": [
+   0,
+   10,
+   5,
+   3
+  ],
+  "v7q": false,
+  "a1q": 500,
+  "a1fleet": [
+   100,
+   1000
+  ],
+  "a2m": 10,
+  "a2s": 200,
+  "a3m": 10,
+  "a3tr": 60,
+  "emb": 8,
+  "n5m": 60,
+  "n5fw": 24,
+  "n5reps": 2,
+  "n5quick": false,
+  "n6quick": false,
+  "n7dev": 300,
+  "n7small": 40,
+  "n8dev": 10,
+  "n8sizes": [
+   25,
+   50,
+   100,
+   200,
+   400,
+   800,
+   1600
+  ],
+  "n8quick": false,
+  "cmdev": 6,
+  "cmquick": false,
+  "n9dev": 16,
+  "n9months": 120,
+  "n9aging": [
+   0.0,
+   1.0,
+   2.0,
+   5.0
+  ],
+  "v9quick": false
+ },
+ "versions": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "cryptography": "50.0.1",
+  "unicorn": "2.1.4",
+  "capstone": "5.0.7",
+  "sklearn": "1.9.1"
+ },
+ "python": "3.13.18",
+ "data": {
+  "loo": {
+   "base": {
+    "A=1": {
+     "elpd": -7.317838214912632,
+     "k_hat": 1.3081850780888633,
+     "reliable": false,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "A=10": {
+     "elpd": -7.069197657098338,
+     "k_hat": 0.21044722017467798,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "A=50": {
+     "elpd": -5.301549682985473,
+     "k_hat": -0.009923086317263647,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=100": {
+     "elpd": -4.453610562513422,
+     "k_hat": 0.10315799232155846,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=500": {
+     "elpd": -3.9174045179175696,
+     "k_hat": 0.3560911066933754,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=1000": {
+     "elpd": -5.258946614821124,
+     "k_hat": 0.3971837422032739,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "PUF3": {
+     "elpd": -3.8074604856171503,
+     "k_hat": 0.7602967350825576,
+     "reliable": false,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "PUF5": {
+     "elpd": -5.418543474158527,
+     "k_hat": 1.1934690699396073,
+     "reliable": false,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    }
+   },
+   "corr": {
+    "A=1": {
+     "elpd": -8.382182269404494,
+     "k_hat": 1.0283097205493976,
+     "reliable": false,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "A=10": {
+     "elpd": -9.261300094544941,
+     "k_hat": 0.44884075456057926,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "A=50": {
+     "elpd": -6.098468402747858,
+     "k_hat": -0.186602985892372,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "A=100": {
+     "elpd": -5.295879092158293,
+     "k_hat": 0.33915873078661507,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=500": {
+     "elpd": -3.6577669660445005,
+     "k_hat": -0.018152794182234977,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=1000": {
+     "elpd": -3.6097036134338434,
+     "k_hat": 0.4814244273051461,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "PUF3": {
+     "elpd": -2.898022312101722,
+     "k_hat": -0.33788455459036426,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "PUF5": {
+     "elpd": -3.206790853501989,
+     "k_hat": 0.5004016022597662,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    }
+   },
+   "white": {
+    "A=1": {
+     "elpd": -10.655228031332133,
+     "k_hat": 0.9268485453911008,
+     "reliable": false,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "A=10": {
+     "elpd": -7.732800484207706,
+     "k_hat": 0.14247604371949474,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "A=50": {
+     "elpd": -8.841889531069906,
+     "k_hat": 0.18387265890517218,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.6,
+     "covered": 3,
+     "n_points": 5
+    },
+    "A=100": {
+     "elpd": -8.761983167565637,
+     "k_hat": 0.12320176562454041,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.6,
+     "covered": 3,
+     "n_points": 5
+    },
+    "A=500": {
+     "elpd": -6.503216764131846,
+     "k_hat": 0.07557168242272702,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=1000": {
+     "elpd": -5.853228100127563,
+     "k_hat": 0.10920548313761047,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "PUF3": {
+     "elpd": -3.6636956152418847,
+     "k_hat": 0.5860421563712466,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "PUF5": {
+     "elpd": -3.1372389439414925,
+     "k_hat": 0.5499138339144862,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    }
+   },
+   "heavy": {
+    "A=1": {
+     "elpd": -3.691682631069638,
+     "k_hat": 1.2047861407861558,
+     "reliable": false,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=10": {
+     "elpd": -3.0501366518776343,
+     "k_hat": 0.7155813909848217,
+     "reliable": false,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=50": {
+     "elpd": -3.8383939652965284,
+     "k_hat": 0.14734468956853708,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=100": {
+     "elpd": -4.358891495870713,
+     "k_hat": -0.10557670634357152,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "A=500": {
+     "elpd": -0.9337970143678765,
+     "k_hat": 0.37162252029814696,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "A=1000": {
+     "elpd": -2.861592778046599,
+     "k_hat": 0.2564743462670944,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 1.0,
+     "covered": 5,
+     "n_points": 5
+    },
+    "PUF3": {
+     "elpd": -3.6286604657052,
+     "k_hat": 0.46961858771801757,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    },
+    "PUF5": {
+     "elpd": -3.680307501410546,
+     "k_hat": 0.2595876407730707,
+     "reliable": true,
+     "points": 5,
+     "coverage90": 0.8,
+     "covered": 4,
+     "n_points": 5
+    }
+   }
+  },
+  "refits": {
+   "base/A=1": {
+    "elpd": -30.72061496901341,
+    "points": 5,
+    "converged": true,
+    "rhat_max": 1.078832151976813,
+    "ess_min": 679.4283833589762,
+    "steps": 8000
+   },
+   "base/PUF3": {
+    "elpd": -4.513428749227043,
+    "points": 5,
+    "converged": false,
+    "rhat_max": 1.1222039605925849,
+    "ess_min": 570.5471420922212,
+    "steps": 24000
+   },
+   "base/PUF5": {
+    "elpd": -4.682037082020965,
+    "points": 5,
+    "converged": true,
+    "rhat_max": 1.091226349955247,
+    "ess_min": 650.0827394022265,
+    "steps": 8000
+   }
+  },
+  "sbc": {
+   "replications": 40,
+   "draws_per_fit": 99,
+   "per_param": {
+    "log_sw1": {
+     "hist": [
+      3,
+      2,
+      7,
+      1,
+      2,
+      8,
+      5,
+      4,
+      4,
+      4
+     ],
+     "chi2_p": 0.27570893677222197,
+     "cov50": 0.575,
+     "cov90": 0.95
+    },
+    "log_sw2": {
+     "hist": [
+      4,
+      6,
+      3,
+      3,
+      3,
+      4,
+      6,
+      2,
+      7,
+      2
+     ],
+     "chi2_p": 0.6371194071693984,
+     "cov50": 0.45,
+     "cov90": 0.9
+    },
+    "log_sw3": {
+     "hist": [
+      3,
+      2,
+      2,
+      5,
+      3,
+      6,
+      9,
+      3,
+      4,
+      3
+     ],
+     "chi2_p": 0.3115423405622115,
+     "cov50": 0.6,
+     "cov90": 0.95
+    },
+    "log_sw4": {
+     "hist": [
+      4,
+      3,
+      2,
+      3,
+      3,
+      9,
+      6,
+      3,
+      4,
+      3
+     ],
+     "chi2_p": 0.39245576033480606,
+     "cov50": 0.6,
+     "cov90": 0.9
+    },
+    "log_sw5": {
+     "hist": [
+      3,
+      3,
+      2,
+      3,
+      3,
+      5,
+      11,
+      4,
+      2,
+      4
+     ],
+     "chi2_p": 0.0780859925596112,
+     "cov50": 0.625,
+     "cov90": 0.95
+    },
+    "log_sd1": {
+     "hist": [
+      3,
+      4,
+      3,
+      3,
+      6,
+      4,
+      2,
+      6,
+      5,
+      4
+     ],
+     "chi2_p": 0.9114125268316792,
+     "cov50": 0.5,
+     "cov90": 0.9
+    },
+    "log_sd2": {
+     "hist": [
+      6,
+      5,
+      4,
+      1,
+      6,
+      4,
+      2,
+      3,
+      7,
+      2
+     ],
+     "chi2_p": 0.43727418891386693,
+     "cov50": 0.35,
+     "cov90": 0.975
+    },
+    "log_sd3": {
+     "hist": [
+      7,
+      3,
+      5,
+      4,
+      4,
+      6,
+      2,
+      3,
+      3,
+      3
+     ],
+     "chi2_p": 0.7887280055213115,
+     "cov50": 0.45,
+     "cov90": 0.85
+    },
+    "log_sd4": {
+     "hist": [
+      6,
+      6,
+      2,
+      5,
+      5,
+      4,
+      3,
+      3,
+      3,
+      3
+     ],
+     "chi2_p": 0.8755390252983378,
+     "cov50": 0.5,
+     "cov90": 0.875
+    },
+    "log_sd5": {
+     "hist": [
+      5,
+      3,
+      5,
+      5,
+      4,
+      2,
+      6,
+      2,
+      6,
+      2
+     ],
+     "chi2_p": 0.7399182920946538,
+     "cov50": 0.5,
+     "cov90": 0.95
+    },
+    "log_x": {
+     "hist": [
+      3,
+      4,
+      2,
+      2,
+      6,
+      5,
+      7,
+      5,
+      5,
+      1
+     ],
+     "chi2_p": 0.4846458858263931,
+     "cov50": 0.55,
+     "cov90": 0.925
+    },
+    "log_atheta": {
+     "hist": [
+      6,
+      6,
+      3,
+      2,
+      4,
+      2,
+      4,
+      6,
+      1,
+      6
+     ],
+     "chi2_p": 0.4846458858263931,
+     "cov50": 0.35,
+     "cov90": 0.825
+    },
+    "log_sdelta_T2": {
+     "hist": [
+      5,
+      2,
+      3,
+      5,
+      6,
+      3,
+      4,
+      2,
+      6,
+      4
+     ],
+     "chi2_p": 0.8343082601934075,
+     "cov50": 0.525,
+     "cov90": 0.825
+    },
+    "log_sdelta_rel": {
+     "hist": [
+      5,
+      3,
+      4,
+      6,
+      3,
+      4,
+      2,
+      4,
+      7,
+      2
+     ],
+     "chi2_p": 0.7399182920946538,
+     "cov50": 0.525,
+     "cov90": 0.95
+    }
+   },
+   "pooled_hist": [
+    63,
+    52,
+    47,
+    48,
+    58,
+    66,
+    69,
+    50,
+    64,
+    43
+   ],
+   "pooled_chi2_p": 0.14415320604391113,
+   "cov90_mean": 0.9089285714285713,
+   "cov50_mean": 0.5071428571428571
+  },
+  "recovery": {
+   "replications": 20,
+   "boards_per_replication": 5,
+   "K": 1000,
+   "cov90_per_param": {
+    "log_sw1": 0.95,
+    "log_sw2": 0.85,
+    "log_sw3": 0.95,
+    "log_sw4": 0.85,
+    "log_sw5": 0.95,
+    "log_sd1": 0.95,
+    "log_sd2": 0.7,
+    "log_sd3": 0.95,
+    "log_sd4": 0.95,
+    "log_sd5": 0.75,
+    "log_x": 0.95,
+    "log_atheta": 0.95,
+    "log_sdelta_T2": 0.55,
+    "log_sdelta_rel": 0.9
+   },
+   "cov50_per_param": {
+    "log_sw1": 0.35,
+    "log_sw2": 0.45,
+    "log_sw3": 0.45,
+    "log_sw4": 0.45,
+    "log_sw5": 0.4,
+    "log_sd1": 0.5,
+    "log_sd2": 0.5,
+    "log_sd3": 0.35,
+    "log_sd4": 0.5,
+    "log_sd5": 0.45,
+    "log_x": 0.5,
+    "log_atheta": 0.35,
+    "log_sdelta_T2": 0.3,
+    "log_sdelta_rel": 0.65
+   },
+   "cov90_mean": 0.8714285714285714,
+   "cov90_ci": [
+    0.8264695552957266,
+    0.9083005459256103
+   ],
+   "cov50_mean": 0.44285714285714284,
+   "emulator_minus_fresh_boards": {
+    "mean": -0.004620955028819295,
+    "rms": 1.225163194920412,
+    "max_abs": 6.929923019630223,
+    "rms_by_A": {
+     "1": 2.4438256696772354,
+     "10": 1.146093072952069,
+     "50": 0.7682705968338414,
+     "100": 0.6874327623833861,
+     "500": 0.5855913202203604,
+     "1000": 0.5609056804923097
+    }
+   },
+   "table2_pred_cov90": 0.9566666666666663
+  },
+  "never_fitted": {
+   "base": [
+    {
+     "quantity": "Table 2 board 1, A=1",
+     "paper": 93.65,
+     "pred_median": 93.70000635597813,
+     "tail_p": 0.9733333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=10",
+     "paper": 98.38,
+     "pred_median": 98.48082631149654,
+     "tail_p": 0.9066666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=50",
+     "paper": 99.47,
+     "pred_median": 99.41972707496035,
+     "tail_p": 0.92,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=100",
+     "paper": 99.66,
+     "pred_median": 99.60838277496437,
+     "tail_p": 0.9666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=500",
+     "paper": 99.88,
+     "pred_median": 99.83405048284328,
+     "tail_p": 0.9533333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=1000",
+     "paper": 99.96,
+     "pred_median": 99.84098598442338,
+     "tail_p": 0.8133333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=1",
+     "paper": 84.08,
+     "pred_median": 83.80114812240471,
+     "tail_p": 0.6866666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=10",
+     "paper": 93.89,
+     "pred_median": 94.40225890968821,
+     "tail_p": 0.44,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=50",
+     "paper": 96.35,
+     "pred_median": 97.04627540611583,
+     "tail_p": 0.34,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=100",
+     "paper": 96.88,
+     "pred_median": 97.5671968928799,
+     "tail_p": 0.35333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=500",
+     "paper": 98.29,
+     "pred_median": 98.00297787709184,
+     "tail_p": 0.6933333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=1000",
+     "paper": 98.94,
+     "pred_median": 98.25519588708345,
+     "tail_p": 0.32,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=1",
+     "paper": 89.02,
+     "pred_median": 88.90784993970446,
+     "tail_p": 0.8666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=10",
+     "paper": 96.86,
+     "pred_median": 96.89324943919009,
+     "tail_p": 0.9666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=50",
+     "paper": 98.59,
+     "pred_median": 98.94236592556544,
+     "tail_p": 0.54,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=100",
+     "paper": 98.98,
+     "pred_median": 99.22966155530808,
+     "tail_p": 0.7,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=500",
+     "paper": 99.63,
+     "pred_median": 99.58878627845358,
+     "tail_p": 0.9466666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=1000",
+     "paper": 99.78,
+     "pred_median": 99.77936136812659,
+     "tail_p": 1.0,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=1",
+     "paper": 78.25,
+     "pred_median": 77.44863214006548,
+     "tail_p": 0.35333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=10",
+     "paper": 90.19,
+     "pred_median": 91.73993862292954,
+     "tail_p": 0.05333333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=50",
+     "paper": 94.85,
+     "pred_median": 95.7279300888337,
+     "tail_p": 0.2,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=100",
+     "paper": 96.03,
+     "pred_median": 96.6672195771556,
+     "tail_p": 0.3933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=500",
+     "paper": 97.98,
+     "pred_median": 97.39567996688862,
+     "tail_p": 0.47333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=1000",
+     "paper": 98.45,
+     "pred_median": 97.64903581547793,
+     "tail_p": 0.30666666666666664,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=1",
+     "paper": 86.59,
+     "pred_median": 86.33485624814111,
+     "tail_p": 0.7666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=10",
+     "paper": 95.39,
+     "pred_median": 95.80331697960017,
+     "tail_p": 0.5,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=50",
+     "paper": 97.7,
+     "pred_median": 98.29404778755975,
+     "tail_p": 0.36,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=100",
+     "paper": 98.3,
+     "pred_median": 98.7507775283419,
+     "tail_p": 0.48,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=500",
+     "paper": 99.29,
+     "pred_median": 99.24489918246994,
+     "tail_p": 0.98,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=1000",
+     "paper": 99.54,
+     "pred_median": 99.47494535899175,
+     "tail_p": 0.88,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 100%",
+     "paper": 94.53,
+     "pred_median": 95.1888484187484,
+     "tail_p": 0.09333333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 95%",
+     "paper": 96.74,
+     "pred_median": 97.03382328248327,
+     "tail_p": 0.49333333333333335,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 90%",
+     "paper": 97.84,
+     "pred_median": 97.97972790166956,
+     "tail_p": 0.7333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 85%",
+     "paper": 98.75,
+     "pred_median": 98.61450107548936,
+     "tail_p": 0.7666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 80%",
+     "paper": 99.29,
+     "pred_median": 99.06678005322493,
+     "tail_p": 0.6133333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 100%",
+     "paper": 95.19,
+     "pred_median": 95.1888484187484,
+     "tail_p": 0.9866666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 95%",
+     "paper": 97.11,
+     "pred_median": 97.03382328248327,
+     "tail_p": 0.8933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 90%",
+     "paper": 98.38,
+     "pred_median": 97.97972790166956,
+     "tail_p": 0.3333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 85%",
+     "paper": 99.01,
+     "pred_median": 98.61450107548936,
+     "tail_p": 0.3333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 80%",
+     "paper": 99.61,
+     "pred_median": 99.06678005322493,
+     "tail_p": 0.21333333333333335,
+     "flagged": false
+    },
+    {
+     "quantity": "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "paper": 15.0,
+     "pred_median": 0.0,
+     "pred_q95": 0.0,
+     "tail_p": 0.0,
+     "flagged": true
+    },
+    {
+     "quantity": "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)",
+     "paper": 92.0,
+     "pred_median": 3.5666666666666664,
+     "pred_q95": 6.333333333333334,
+     "tail_p": 0.0,
+     "flagged": true
+    }
+   ],
+   "corr": [
+    {
+     "quantity": "Table 2 board 1, A=1",
+     "paper": 93.65,
+     "pred_median": 93.91841340291705,
+     "tail_p": 0.7266666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=10",
+     "paper": 98.38,
+     "pred_median": 97.95094556660452,
+     "tail_p": 0.4533333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=50",
+     "paper": 99.47,
+     "pred_median": 98.983093549229,
+     "tail_p": 0.3933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=100",
+     "paper": 99.66,
+     "pred_median": 99.28692592474819,
+     "tail_p": 0.5733333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=500",
+     "paper": 99.88,
+     "pred_median": 99.65268214128878,
+     "tail_p": 0.6666666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=1000",
+     "paper": 99.96,
+     "pred_median": 99.7040500594989,
+     "tail_p": 0.6466666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=1",
+     "paper": 84.08,
+     "pred_median": 83.80931792728595,
+     "tail_p": 0.7333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=10",
+     "paper": 93.89,
+     "pred_median": 94.2284750092069,
+     "tail_p": 0.6266666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=50",
+     "paper": 96.35,
+     "pred_median": 97.04508240704934,
+     "tail_p": 0.25333333333333335,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=100",
+     "paper": 96.88,
+     "pred_median": 97.74418108858424,
+     "tail_p": 0.26666666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=500",
+     "paper": 98.29,
+     "pred_median": 98.54063611600901,
+     "tail_p": 0.7666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=1000",
+     "paper": 98.94,
+     "pred_median": 98.76636912714429,
+     "tail_p": 0.8133333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=1",
+     "paper": 89.02,
+     "pred_median": 89.29057589144023,
+     "tail_p": 0.72,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=10",
+     "paper": 96.86,
+     "pred_median": 96.33645589553954,
+     "tail_p": 0.46,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=50",
+     "paper": 98.59,
+     "pred_median": 98.33339072588535,
+     "tail_p": 0.6666666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=100",
+     "paper": 98.98,
+     "pred_median": 98.6955335239669,
+     "tail_p": 0.6066666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=500",
+     "paper": 99.63,
+     "pred_median": 99.28916289182058,
+     "tail_p": 0.56,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=1000",
+     "paper": 99.78,
+     "pred_median": 99.51542733840769,
+     "tail_p": 0.66,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=1",
+     "paper": 78.25,
+     "pred_median": 77.32819958911423,
+     "tail_p": 0.37333333333333335,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=10",
+     "paper": 90.19,
+     "pred_median": 91.62944690784909,
+     "tail_p": 0.05333333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=50",
+     "paper": 94.85,
+     "pred_median": 95.78226746175864,
+     "tail_p": 0.10666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=100",
+     "paper": 96.03,
+     "pred_median": 96.8219138040997,
+     "tail_p": 0.23333333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=500",
+     "paper": 97.98,
+     "pred_median": 98.00160413328136,
+     "tail_p": 0.9933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=1000",
+     "paper": 98.45,
+     "pred_median": 98.23005426802726,
+     "tail_p": 0.82,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=1",
+     "paper": 86.59,
+     "pred_median": 86.64230691404364,
+     "tail_p": 0.96,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=10",
+     "paper": 95.39,
+     "pred_median": 95.3145144603007,
+     "tail_p": 0.94,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=50",
+     "paper": 97.7,
+     "pred_median": 97.6627413524277,
+     "tail_p": 0.9733333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=100",
+     "paper": 98.3,
+     "pred_median": 98.32202787497968,
+     "tail_p": 0.9733333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=500",
+     "paper": 99.29,
+     "pred_median": 99.14045267980134,
+     "tail_p": 0.8333333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=1000",
+     "paper": 99.54,
+     "pred_median": 99.40263767592052,
+     "tail_p": 0.8,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 100%",
+     "paper": 94.53,
+     "pred_median": 95.23352355427961,
+     "tail_p": 0.14,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 95%",
+     "paper": 96.74,
+     "pred_median": 97.06202028565656,
+     "tail_p": 0.54,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 90%",
+     "paper": 97.84,
+     "pred_median": 97.98876097651683,
+     "tail_p": 0.7666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 85%",
+     "paper": 98.75,
+     "pred_median": 98.63050772669892,
+     "tail_p": 0.8,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 80%",
+     "paper": 99.29,
+     "pred_median": 99.06023500998825,
+     "tail_p": 0.6333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 100%",
+     "paper": 95.19,
+     "pred_median": 95.23352355427961,
+     "tail_p": 0.9266666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 95%",
+     "paper": 97.11,
+     "pred_median": 97.06202028565656,
+     "tail_p": 0.86,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 90%",
+     "paper": 98.38,
+     "pred_median": 97.98876097651683,
+     "tail_p": 0.4,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 85%",
+     "paper": 99.01,
+     "pred_median": 98.63050772669892,
+     "tail_p": 0.43333333333333335,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 80%",
+     "paper": 99.61,
+     "pred_median": 99.06023500998825,
+     "tail_p": 0.22,
+     "flagged": false
+    },
+    {
+     "quantity": "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "paper": 15.0,
+     "pred_median": 0.0,
+     "pred_q95": 0.0,
+     "tail_p": 0.0,
+     "flagged": true
+    },
+    {
+     "quantity": "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)",
+     "paper": 92.0,
+     "pred_median": 4.866666666666667,
+     "pred_q95": 18.62333333333334,
+     "tail_p": 0.0,
+     "flagged": true
+    }
+   ],
+   "white": [
+    {
+     "quantity": "Table 2 board 1, A=1",
+     "paper": 93.65,
+     "pred_median": 93.53095097788668,
+     "tail_p": 0.9466666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=10",
+     "paper": 98.38,
+     "pred_median": 98.52940871398326,
+     "tail_p": 0.92,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=50",
+     "paper": 99.47,
+     "pred_median": 99.4355477032598,
+     "tail_p": 0.9933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=100",
+     "paper": 99.66,
+     "pred_median": 99.68537546502361,
+     "tail_p": 0.9666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=500",
+     "paper": 99.88,
+     "pred_median": 99.96459250865713,
+     "tail_p": 0.94,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=1000",
+     "paper": 99.96,
+     "pred_median": 99.92898928912828,
+     "tail_p": 0.96,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=1",
+     "paper": 84.08,
+     "pred_median": 83.23736158294622,
+     "tail_p": 0.5466666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=10",
+     "paper": 93.89,
+     "pred_median": 94.76411266105896,
+     "tail_p": 0.5133333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=50",
+     "paper": 96.35,
+     "pred_median": 98.02702277597524,
+     "tail_p": 0.16,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=100",
+     "paper": 96.88,
+     "pred_median": 98.84840756063934,
+     "tail_p": 0.11333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=500",
+     "paper": 98.29,
+     "pred_median": 99.59359324244343,
+     "tail_p": 0.29333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=1000",
+     "paper": 98.94,
+     "pred_median": 99.84240054252768,
+     "tail_p": 0.4666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=1",
+     "paper": 89.02,
+     "pred_median": 88.82324740816185,
+     "tail_p": 0.8933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=10",
+     "paper": 96.86,
+     "pred_median": 96.97350674699936,
+     "tail_p": 0.9266666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=50",
+     "paper": 98.59,
+     "pred_median": 99.12572709946059,
+     "tail_p": 0.56,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=100",
+     "paper": 98.98,
+     "pred_median": 99.28063740487454,
+     "tail_p": 0.7266666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=500",
+     "paper": 99.63,
+     "pred_median": 99.7029664349835,
+     "tail_p": 0.9533333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=1000",
+     "paper": 99.78,
+     "pred_median": 99.92016076528253,
+     "tail_p": 0.86,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=1",
+     "paper": 78.25,
+     "pred_median": 76.72728277802997,
+     "tail_p": 0.3333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=10",
+     "paper": 90.19,
+     "pred_median": 92.034757175802,
+     "tail_p": 0.16666666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=50",
+     "paper": 94.85,
+     "pred_median": 96.83351010556723,
+     "tail_p": 0.04666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=100",
+     "paper": 96.03,
+     "pred_median": 98.03982017718037,
+     "tail_p": 0.06666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=500",
+     "paper": 97.98,
+     "pred_median": 99.28917942138497,
+     "tail_p": 0.18666666666666668,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=1000",
+     "paper": 98.45,
+     "pred_median": 99.66945920038985,
+     "tail_p": 0.28,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=1",
+     "paper": 86.59,
+     "pred_median": 86.30398704938403,
+     "tail_p": 0.8266666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=10",
+     "paper": 95.39,
+     "pred_median": 95.96125600982705,
+     "tail_p": 0.7066666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=50",
+     "paper": 97.7,
+     "pred_median": 98.43325566137054,
+     "tail_p": 0.41333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=100",
+     "paper": 98.3,
+     "pred_median": 99.01836400588877,
+     "tail_p": 0.4866666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=500",
+     "paper": 99.29,
+     "pred_median": 99.63140146064195,
+     "tail_p": 0.7933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=1000",
+     "paper": 99.54,
+     "pred_median": 99.82389532785771,
+     "tail_p": 0.78,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 100%",
+     "paper": 94.53,
+     "pred_median": 95.20175472757205,
+     "tail_p": 0.1,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 95%",
+     "paper": 96.74,
+     "pred_median": 97.03235375965335,
+     "tail_p": 0.4666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 90%",
+     "paper": 97.84,
+     "pred_median": 98.00917840749182,
+     "tail_p": 0.7733333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 85%",
+     "paper": 98.75,
+     "pred_median": 98.63509774936153,
+     "tail_p": 0.8066666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 80%",
+     "paper": 99.29,
+     "pred_median": 99.07878627745161,
+     "tail_p": 0.6666666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 100%",
+     "paper": 95.19,
+     "pred_median": 95.20175472757205,
+     "tail_p": 0.9666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 95%",
+     "paper": 97.11,
+     "pred_median": 97.03235375965335,
+     "tail_p": 0.86,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 90%",
+     "paper": 98.38,
+     "pred_median": 98.00917840749182,
+     "tail_p": 0.4266666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 85%",
+     "paper": 99.01,
+     "pred_median": 98.63509774936153,
+     "tail_p": 0.36666666666666664,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 80%",
+     "paper": 99.61,
+     "pred_median": 99.07878627745161,
+     "tail_p": 0.24666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "paper": 15.0,
+     "pred_median": 0.0,
+     "pred_q95": 0.0,
+     "tail_p": 0.0,
+     "flagged": true
+    },
+    {
+     "quantity": "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)",
+     "paper": 92.0,
+     "pred_median": 7.2,
+     "pred_q95": 9.399999999999999,
+     "tail_p": 0.0,
+     "flagged": true
+    }
+   ],
+   "heavy": [
+    {
+     "quantity": "Table 2 board 1, A=1",
+     "paper": 93.65,
+     "pred_median": 93.79960398394806,
+     "tail_p": 0.7666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=10",
+     "paper": 98.38,
+     "pred_median": 98.08865146408516,
+     "tail_p": 0.6,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=50",
+     "paper": 99.47,
+     "pred_median": 99.28902654790599,
+     "tail_p": 0.72,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=100",
+     "paper": 99.66,
+     "pred_median": 99.56734372582872,
+     "tail_p": 0.8333333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=500",
+     "paper": 99.88,
+     "pred_median": 99.84716040847148,
+     "tail_p": 0.9066666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 1, A=1000",
+     "paper": 99.96,
+     "pred_median": 99.86277927529153,
+     "tail_p": 0.76,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=1",
+     "paper": 84.08,
+     "pred_median": 84.16275586908397,
+     "tail_p": 0.9066666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=10",
+     "paper": 93.89,
+     "pred_median": 93.53989445589278,
+     "tail_p": 0.4666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=50",
+     "paper": 96.35,
+     "pred_median": 96.88236912137486,
+     "tail_p": 0.26,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=100",
+     "paper": 96.88,
+     "pred_median": 97.56498663927832,
+     "tail_p": 0.18666666666666668,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=500",
+     "paper": 98.29,
+     "pred_median": 98.20775726875085,
+     "tail_p": 0.7933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 2, A=1000",
+     "paper": 98.94,
+     "pred_median": 98.35548900792875,
+     "tail_p": 0.20666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=1",
+     "paper": 89.02,
+     "pred_median": 89.23987266387581,
+     "tail_p": 0.74,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=10",
+     "paper": 96.86,
+     "pred_median": 96.26453007381313,
+     "tail_p": 0.21333333333333335,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=50",
+     "paper": 98.59,
+     "pred_median": 98.67493416723445,
+     "tail_p": 0.8266666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=100",
+     "paper": 98.98,
+     "pred_median": 99.0877504238293,
+     "tail_p": 0.74,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=500",
+     "paper": 99.63,
+     "pred_median": 99.58451681511713,
+     "tail_p": 0.9066666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 3, A=1000",
+     "paper": 99.78,
+     "pred_median": 99.77680115522364,
+     "tail_p": 0.9866666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=1",
+     "paper": 78.25,
+     "pred_median": 77.93023694951242,
+     "tail_p": 0.5533333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=10",
+     "paper": 90.19,
+     "pred_median": 90.4308934220667,
+     "tail_p": 0.62,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=50",
+     "paper": 94.85,
+     "pred_median": 95.44602861460304,
+     "tail_p": 0.17333333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=100",
+     "paper": 96.03,
+     "pred_median": 96.59822697138361,
+     "tail_p": 0.24,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=500",
+     "paper": 97.98,
+     "pred_median": 97.77704540053544,
+     "tail_p": 0.6866666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 4, A=1000",
+     "paper": 98.45,
+     "pred_median": 98.05220105222544,
+     "tail_p": 0.43333333333333335,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=1",
+     "paper": 86.59,
+     "pred_median": 86.62602656021022,
+     "tail_p": 0.9666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=10",
+     "paper": 95.39,
+     "pred_median": 94.99747518485307,
+     "tail_p": 0.4533333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=50",
+     "paper": 97.7,
+     "pred_median": 98.06242235612828,
+     "tail_p": 0.37333333333333335,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=100",
+     "paper": 98.3,
+     "pred_median": 98.69802488161193,
+     "tail_p": 0.38666666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=500",
+     "paper": 99.29,
+     "pred_median": 99.33840354612303,
+     "tail_p": 0.9,
+     "flagged": false
+    },
+    {
+     "quantity": "Table 2 board 5, A=1000",
+     "paper": 99.54,
+     "pred_median": 99.53169290536641,
+     "tail_p": 0.9533333333333334,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 100%",
+     "paper": 94.53,
+     "pred_median": 95.21489458721476,
+     "tail_p": 0.12666666666666668,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 95%",
+     "paper": 96.74,
+     "pred_median": 97.0519175011174,
+     "tail_p": 0.47333333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 90%",
+     "paper": 97.84,
+     "pred_median": 97.99933290155121,
+     "tail_p": 0.7733333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 85%",
+     "paper": 98.75,
+     "pred_median": 98.5890148129259,
+     "tail_p": 0.7933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF3, keep 80%",
+     "paper": 99.29,
+     "pred_median": 99.03450055865989,
+     "tail_p": 0.5466666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 100%",
+     "paper": 95.19,
+     "pred_median": 95.21489458721476,
+     "tail_p": 0.96,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 95%",
+     "paper": 97.11,
+     "pred_median": 97.0519175011174,
+     "tail_p": 0.8933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 90%",
+     "paper": 98.38,
+     "pred_median": 97.99933290155121,
+     "tail_p": 0.3933333333333333,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 85%",
+     "paper": 99.01,
+     "pred_median": 98.5890148129259,
+     "tail_p": 0.38666666666666666,
+     "flagged": false
+    },
+    {
+     "quantity": "reliability PUF5, keep 80%",
+     "paper": 99.61,
+     "pred_median": 99.03450055865989,
+     "tail_p": 0.20666666666666667,
+     "flagged": false
+    },
+    {
+     "quantity": "acceptable CRPs @1e-7, A=1 (Fig. 9-12, not fitted)",
+     "paper": 15.0,
+     "pred_median": 0.0,
+     "pred_q95": 0.0,
+     "tail_p": 0.0,
+     "flagged": true
+    },
+    {
+     "quantity": "acceptable CRPs @1e-7, A=1000 (Fig. 9-12, not fitted)",
+     "paper": 92.0,
+     "pred_median": 3.166666666666667,
+     "pred_q95": 4.670000000000001,
+     "tail_p": 0.0,
+     "flagged": true
+    }
+   ]
+  },
+  "converged_models": [
+   "base",
+   "white",
+   "heavy"
+  ],
+  "seconds": 3262.847501039505
+ }
+}

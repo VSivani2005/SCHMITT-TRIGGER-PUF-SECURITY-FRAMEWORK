@@ -1,0 +1,4 @@
+/home/claude/puf_twin/embedded/emu/entry.c:9:7:memcpy	8	static
+/home/claude/puf_twin/embedded/emu/entry.c:14:7:memset	0	static
+/home/claude/puf_twin/embedded/emu/entry.c:19:8:strlen	0	static
+/home/claude/puf_twin/embedded/emu/entry.c:31:6:emu_entry	32	static

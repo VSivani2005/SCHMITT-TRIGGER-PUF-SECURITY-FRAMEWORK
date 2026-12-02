@@ -1,0 +1,16 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+cryptography>=41
+scikit-learn>=1.3        # N8 attack benchmark, N7 metadata predictor
+pandas>=2.0              # dashboard tables
+# embedded cost emulation (optional; also needs arm-none-eabi-gcc on PATH)
+unicorn>=2.0
+capstone>=5.0
+# tests and validation
+pytest>=8
+hypothesis>=6.100        # property-based and adversarial tests
+# interactive dashboard (optional)
+streamlit>=1.40
+# only for real hardware later
+pyserial>=3.5

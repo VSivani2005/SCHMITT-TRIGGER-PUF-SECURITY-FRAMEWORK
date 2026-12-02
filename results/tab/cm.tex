@@ -1,0 +1,13 @@
+% generated -- do not edit
+\begin{table*}[t]\centering\caption{Countermeasures (CM): best attack, reliability and authentication forgery.}\label{tab:cm}
+\footnotesize\setlength{\tabcolsep}{3pt}\begin{tabular}{>{\raggedright\arraybackslash}p{0.170\textwidth}>{\raggedright\arraybackslash}p{0.170\textwidth}>{\raggedright\arraybackslash}p{0.250\textwidth}>{\raggedright\arraybackslash}p{0.130\textwidth}>{\raggedright\arraybackslash}p{0.100\textwidth}>{\raggedright\arraybackslash}p{0.070\textwidth}}\toprule
+Scheme & Best attack & Attack accuracy & BER noise / env. & Forgery & Usable\\\midrule
+original raw CRPs & Bradley-Terry & 500 bits: 95.8\%, 2000 bits: 97.4\% & 2.5\% / 10.9\% & 1 & no\\
+secret pin relabelling & Bradley-Terry & 500 bits: 96.1\%, 2000 bits: 97.3\% & 2.0\% / 10.4\% & 1 & no\\
+XOR of 2 comparisons & structure-aware 2-XOR model & 500 bits: 93.4\%, 2000 bits: 95.2\% & 4.6\% / 19.4\% & 1 & no\\
+XOR of 4 comparisons & structure-aware 4-XOR model & 500 bits: 70.0\%, 2000 bits: 92.6\% & 8.1\% / 29.9\% & 1 & no\\
+DNL-COM (feedback + 3-XOR) & structure-aware 3-XOR model & 500 bits: 92.2\%, 2000 bits: 93.6\% & 20.5\% / - & 1 & no\\
+stateful (each pair used once) & Bradley-Terry on earlier sessions & 92.7\% on the last of 3 sessions & 2.5\% / 10.9\% & 1 & no\\
+key-based (HKDF/HMAC, anchored helper) & no CRPs exposed; HMAC forgery & - & - & 0 & yes\\
+\bottomrule\end{tabular}\end{table*}
+

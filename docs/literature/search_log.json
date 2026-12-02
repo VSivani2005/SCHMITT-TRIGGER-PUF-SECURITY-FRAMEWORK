@@ -1,0 +1,160 @@
+{
+ "log": [
+  {
+   "source": "crossref",
+   "qid": "Q1",
+   "query": "GPIO physical unclonable function microcontroller pins",
+   "total": 3406950,
+   "retrieved": 100
+  },
+  {
+   "source": "crossref",
+   "qid": "Q2",
+   "query": "Schmitt trigger hysteresis physical unclonable function",
+   "total": 3530053,
+   "retrieved": 100
+  },
+  {
+   "source": "crossref",
+   "qid": "Q3",
+   "query": "relaxation oscillator RC physical unclonable function",
+   "total": 3591766,
+   "retrieved": 100
+  },
+  {
+   "source": "crossref",
+   "qid": "Q4",
+   "query": "digital twin physical unclonable function simulation model calibration",
+   "total": 8784875,
+   "retrieved": 100
+  },
+  {
+   "source": "crossref",
+   "qid": "Q5",
+   "query": "helper data manipulation attack PUF key generation",
+   "total": 4457119,
+   "retrieved": 100
+  },
+  {
+   "source": "crossref",
+   "qid": "Q6",
+   "query": "ring oscillator PUF key generation ordering group-based Lehmer",
+   "total": 9163058,
+   "retrieved": 100
+  },
+  {
+   "source": "crossref",
+   "qid": "Q7",
+   "query": "modeling attack ring oscillator PUF machine learning ranking",
+   "total": 4619558,
+   "retrieved": 100
+  },
+  {
+   "source": "crossref",
+   "qid": "Q8",
+   "query": "reusable fuzzy extractor PUF multiple enrollment helper data leakage",
+   "total": 4341704,
+   "retrieved": 100
+  },
+  {
+   "source": "crossref",
+   "qid": "Q9",
+   "query": "PUF min-entropy estimation evaluation metrics sample size",
+   "total": 3697598,
+   "retrieved": 100
+  },
+  {
+   "source": "crossref",
+   "qid": "Q10",
+   "query": "microcontroller intrinsic PUF key generation embedded",
+   "total": 1512063,
+   "retrieved": 100
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q1",
+   "query": "all:GPIO AND all:physical AND all:unclonable",
+   "retrieved": 0
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q2",
+   "query": "all:Schmitt AND all:trigger AND all:hysteresis",
+   "retrieved": 5
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q3",
+   "query": "all:relaxation AND all:oscillator AND all:physical",
+   "retrieved": 50
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q4",
+   "query": "all:digital AND all:twin AND all:physical",
+   "retrieved": 50
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q5",
+   "query": "all:helper AND all:data AND all:manipulation AND all:unclonable",
+   "retrieved": 0
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q6",
+   "query": "all:ring AND all:oscillator AND all:generation AND all:unclonable",
+   "retrieved": 10
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q7",
+   "query": "all:modeling AND all:attack AND all:ring AND all:unclonable",
+   "retrieved": 2
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q8",
+   "query": "all:reusable AND all:fuzzy AND all:extractor AND all:unclonable",
+   "retrieved": 0
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q9",
+   "query": "all:min-entropy AND all:estimation AND all:evaluation AND all:unclonable",
+   "retrieved": 1
+  },
+  {
+   "source": "arxiv",
+   "qid": "Q10",
+   "query": "all:microcontroller AND all:intrinsic AND all:generation AND all:unclonable",
+   "retrieved": 0
+  }
+ ],
+ "queries": {
+  "Q1": "GPIO physical unclonable function microcontroller pins",
+  "Q2": "Schmitt trigger hysteresis physical unclonable function",
+  "Q3": "relaxation oscillator RC physical unclonable function",
+  "Q4": "digital twin physical unclonable function simulation model calibration",
+  "Q5": "helper data manipulation attack PUF key generation",
+  "Q6": "ring oscillator PUF key generation ordering group-based Lehmer",
+  "Q7": "modeling attack ring oscillator PUF machine learning ranking",
+  "Q8": "reusable fuzzy extractor PUF multiple enrollment helper data leakage",
+  "Q9": "PUF min-entropy estimation evaluation metrics sample size",
+  "Q10": "microcontroller intrinsic PUF key generation embedded"
+ },
+ "topic_rules": {
+  "A io-pin/hysteresis/RC PUF": "\\bgpio\\b|schmitt|hysteresis|input.?output pin|\\bi/o\\b.*puf|relaxation oscillator|\\brc\\b.*puf|pull.?up|io.?puf",
+  "B PUF digital twin/simulation": "digital twin|simulat|emulat|model(l)?ing framework|virtual",
+  "C helper-data attack/defence": "helper.?data|fuzzy extractor|key generat|code.?offset|syndrome",
+  "D comparison/RO PUF attacks": "ring.?oscillator|\\bro.?puf|modell?ing attack|machine learning attack|ranking",
+  "E reuse/multiple enrollment": "reusab|multiple enrol|re-?enrol|reusable",
+  "F evaluation statistics": "min-?entropy|entropy estimat|uniqueness|evaluation metric"
+ },
+ "puf_rule": "unclonable|\\bpuf",
+ "counts": {
+  "records": 843,
+  "title_screen_in": 264,
+  "included_from_search": 20
+ }
+}

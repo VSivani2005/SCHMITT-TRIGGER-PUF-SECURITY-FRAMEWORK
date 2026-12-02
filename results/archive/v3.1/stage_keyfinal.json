@@ -1,0 +1,304 @@
+{
+ "stage": "keyfinal",
+ "profile": "full",
+ "seconds": 19.09404730796814,
+ "schema": 3,
+ "code_hash": "c1b6490c0c07a5e0",
+ "params": {
+  "v8n": 24,
+  "val_quick": false,
+  "fleets": 200,
+  "n1m": 10,
+  "n1rounds": [
+   100,
+   1000,
+   10000
+  ],
+  "n2m": 40,
+  "n3q": false,
+  "hm_reps": 20,
+  "n4m": 10,
+  "n4G": [
+   3,
+   4,
+   5
+  ],
+  "n4t": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "n4tr": 40,
+  "n4modes": [
+   0,
+   1
+  ],
+  "n4margins": [
+   1.0,
+   2.0,
+   3.0
+  ],
+  "ncand": 4,
+  "v6n": 96,
+  "v6m": 6,
+  "v6tr": 20,
+  "kf_m": 8,
+  "kf_tr": 30,
+  "v1dev": 60,
+  "v3cases": 12,
+  "v3reps": 24,
+  "v4f": [
+   0.5,
+   0.75,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "v5f": 200,
+  "v5lr": 60,
+  "v7df": [
+   0,
+   10,
+   5,
+   3
+  ],
+  "v7q": false,
+  "a1q": 500,
+  "a1fleet": [
+   100,
+   1000
+  ],
+  "a2m": 10,
+  "a2s": 200,
+  "a3m": 10,
+  "a3tr": 60,
+  "emb": 8,
+  "n5m": 12,
+  "n5quick": false,
+  "n6quick": false,
+  "n7dev": 300,
+  "n7small": 40,
+  "n8dev": 10,
+  "n8sizes": [
+   25,
+   50,
+   100,
+   200,
+   400,
+   800,
+   1600
+  ],
+  "n8quick": false,
+  "cmdev": 6,
+  "cmquick": false,
+  "n9dev": 16,
+  "n9months": 120,
+  "n9aging": [
+   0.0,
+   1.0,
+   2.0,
+   5.0
+  ],
+  "v9quick": false
+ },
+ "versions": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "cryptography": "50.0.1",
+  "unicorn": "2.1.4",
+  "capstone": "5.0.7",
+  "sklearn": "1.9.1"
+ },
+ "python": "3.13.18",
+ "data": {
+  "config": {
+   "mode": 0,
+   "margin": 3.0,
+   "G": 5,
+   "t": 1
+  },
+  "uncertainty": [
+   {
+    "scenario": "calibrated",
+    "bits_typical": 38.662745271594396,
+    "bits_weak": 22.72702537648437,
+    "worst_fail_mean": 0.0,
+    "worst_fail_max": 0.0,
+    "worst_fail_env": 0.0,
+    "worst_fail_aged": 0.0,
+    "residual_median": 40.53762315263283,
+    "residual_min": 36.17113218084579,
+    "dropped_median": 8.0
+   },
+   {
+    "scenario": "kappa 0 (fixed thresholds)",
+    "bits_typical": 37.0877111390181,
+    "bits_weak": 20.724393322191215,
+    "worst_fail_mean": 0.0,
+    "worst_fail_max": 0.0,
+    "worst_fail_env": 0.0,
+    "worst_fail_aged": 0.0,
+    "residual_median": 39.24514190227225,
+    "residual_min": 33.849204085958426,
+    "dropped_median": 8.0
+   },
+   {
+    "scenario": "kappa 1 (ratiometric)",
+    "bits_typical": 39.15645561703685,
+    "bits_weak": 22.98207830187774,
+    "worst_fail_mean": 0.0,
+    "worst_fail_max": 0.0,
+    "worst_fail_env": 0.0,
+    "worst_fail_aged": 0.0,
+    "residual_median": 40.53762315263283,
+    "residual_min": 33.849204085958426,
+    "dropped_median": 7.5
+   },
+   {
+    "scenario": "rho_HL 0.9",
+    "bits_typical": 20.577193020630496,
+    "bits_weak": 7.357892706786197,
+    "worst_fail_mean": 0.0,
+    "worst_fail_max": 0.0,
+    "worst_fail_env": 0.0,
+    "worst_fail_aged": 0.0,
+    "residual_median": 28.317119532895394,
+    "residual_min": 17.339422265831683,
+    "dropped_median": 23.0
+   },
+   {
+    "scenario": "temp split 0",
+    "bits_typical": 38.76546125400192,
+    "bits_weak": 23.046531765308924,
+    "worst_fail_mean": 0.0,
+    "worst_fail_max": 0.0,
+    "worst_fail_env": 0.0,
+    "worst_fail_aged": 0.0,
+    "residual_median": 39.714793993835286,
+    "residual_min": 35.689907965877055,
+    "dropped_median": 9.5
+   },
+   {
+    "scenario": "2x temperature spread",
+    "bits_typical": 29.499309666871994,
+    "bits_weak": 19.167377483177724,
+    "worst_fail_mean": 0.0,
+    "worst_fail_max": 0.0,
+    "worst_fail_env": 0.0,
+    "worst_fail_aged": 0.0,
+    "residual_median": 32.63382312656095,
+    "residual_min": 26.731741339767495,
+    "dropped_median": 13.5
+   },
+   {
+    "scenario": "aging 2 mV / 0.5 mV (10 y)",
+    "bits_typical": 38.662745271594396,
+    "bits_weak": 22.72702537648437,
+    "worst_fail_mean": 0.4375,
+    "worst_fail_max": 1.0,
+    "worst_fail_env": 0.0,
+    "worst_fail_aged": 1.0,
+    "residual_median": 40.53762315263283,
+    "residual_min": 36.17113218084579,
+    "dropped_median": 8.0
+   },
+   {
+    "scenario": "aging 5 mV / 1 mV (10 y)",
+    "bits_typical": 38.662745271594396,
+    "bits_weak": 22.72702537648437,
+    "worst_fail_mean": 1.0,
+    "worst_fail_max": 1.0,
+    "worst_fail_env": 0.0,
+    "worst_fail_aged": 1.0,
+    "residual_median": 40.53762315263283,
+    "residual_min": 36.17113218084579,
+    "dropped_median": 8.0
+   },
+   {
+    "scenario": "aging 20 mV / 5 mV (10 y)",
+    "bits_typical": 38.662745271594396,
+    "bits_weak": 22.72702537648437,
+    "worst_fail_mean": 1.0,
+    "worst_fail_max": 1.0,
+    "worst_fail_env": 0.0,
+    "worst_fail_aged": 1.0,
+    "residual_median": 40.53762315263283,
+    "residual_min": 36.17113218084579,
+    "dropped_median": 8.0
+   }
+  ],
+  "scaling": [
+   {
+    "n_pins": 30,
+    "platform": "fpga",
+    "tick_ns": 10.0,
+    "mode": 0,
+    "margin": 3.0,
+    "G": 5,
+    "t": 1,
+    "residual_median": 40.53762315263283,
+    "residual_min": 36.17113218084579,
+    "bits_typical": 38.662745271594396,
+    "bits_weak": 22.72702537648437,
+    "instances_weak": 6,
+    "worst_fail_max": 0.0,
+    "instances_for_target": 4,
+    "union_fail_bound": 0.0,
+    "log2_N_factorial": 107.70906734197344
+   },
+   {
+    "n_pins": 24,
+    "platform": "mcu",
+    "tick_ns": 8.0,
+    "mode": 0,
+    "margin": 3.0,
+    "G": 4,
+    "t": 1,
+    "residual_median": 22.898731931868742,
+    "residual_min": 14.29283775342681,
+    "bits_typical": 26.62078655942396,
+    "bits_weak": 19.90789384521537,
+    "instances_weak": 7,
+    "worst_fail_max": 0.0,
+    "instances_for_target": 5,
+    "union_fail_bound": 0.0,
+    "log2_N_factorial": 79.03765741910046
+   }
+  ],
+  "aging_scan": [
+   {
+    "age_mean_mV": 0.1,
+    "worst_fail_aged": 0.0
+   },
+   {
+    "age_mean_mV": 0.25,
+    "worst_fail_aged": 0.0
+   },
+   {
+    "age_mean_mV": 0.5,
+    "worst_fail_aged": 0.0
+   },
+   {
+    "age_mean_mV": 1.0,
+    "worst_fail_aged": 0.3333333333333333
+   },
+   {
+    "age_mean_mV": 1.5,
+    "worst_fail_aged": 1.0
+   },
+   {
+    "age_mean_mV": 2.0,
+    "worst_fail_aged": 1.0
+   },
+   {
+    "age_mean_mV": 5.0,
+    "worst_fail_aged": 1.0
+   }
+  ]
+ },
+ "code_hash_global": "e1573bf0b6efd26d",
+ "code_hash_note": "per-stage dependency hash stamped 2026-11-30; tree verified identical to global hash e1573bf0b6efd26d"
+}

@@ -1,0 +1,7 @@
+/home/claude/puf_twin/embedded/common/pufkey.c:92:12:gf_mul	0	static
+/home/claude/puf_twin/embedded/common/pufkey.c:42:6:sha256_init	8	static
+/home/claude/puf_twin/embedded/common/pufkey.c:50:6:sha256_update	336	static
+/home/claude/puf_twin/embedded/common/pufkey.c:58:6:sha256_final	40	static
+/home/claude/puf_twin/embedded/common/pufkey.c:210:13:hash3	136	static
+/home/claude/puf_twin/embedded/common/pufkey.c:96:5:bch_decode	664	static
+/home/claude/puf_twin/embedded/common/pufkey.c:231:5:pufkey_reconstruct	1208	static

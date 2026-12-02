@@ -1,0 +1,200 @@
+{
+ "stage": "cm",
+ "profile": "full",
+ "seconds": 27.609033823013306,
+ "schema": 3,
+ "code_hash": "37d329b1f33a61a1",
+ "params": {
+  "v8n": 24,
+  "val_quick": false,
+  "fleets": 200,
+  "n1m": 10,
+  "n1rounds": [
+   100,
+   1000,
+   10000
+  ],
+  "n2m": 40,
+  "n3q": false,
+  "hm_reps": 20,
+  "n4m": 10,
+  "n4G": [
+   3,
+   4,
+   5
+  ],
+  "n4t": [
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "n4tr": 40,
+  "n4modes": [
+   0,
+   1
+  ],
+  "n4margins": [
+   1.0,
+   2.0,
+   3.0
+  ],
+  "ncand": 4,
+  "v6n": 96,
+  "v6m": 6,
+  "v6tr": 20,
+  "kf_m": 8,
+  "kf_tr": 30,
+  "v1dev": 60,
+  "v3cases": 12,
+  "v3reps": 24,
+  "v4f": [
+   0.5,
+   0.75,
+   1.0,
+   1.5,
+   2.0
+  ],
+  "v5f": 200,
+  "v5lr": 60,
+  "v7df": [
+   0,
+   10,
+   5,
+   3
+  ],
+  "v7q": false,
+  "a1q": 500,
+  "a1fleet": [
+   100,
+   1000
+  ],
+  "a2m": 10,
+  "a2s": 200,
+  "a3m": 10,
+  "a3tr": 60,
+  "emb": 8,
+  "n5m": 60,
+  "n5fw": 24,
+  "n5reps": 2,
+  "n5quick": false,
+  "n6quick": false,
+  "n7dev": 300,
+  "n7small": 40,
+  "n8dev": 10,
+  "n8sizes": [
+   25,
+   50,
+   100,
+   200,
+   400,
+   800,
+   1600
+  ],
+  "n8quick": false,
+  "cmdev": 6,
+  "cmquick": false,
+  "n9dev": 16,
+  "n9months": 120,
+  "n9aging": [
+   0.0,
+   1.0,
+   2.0,
+   5.0
+  ],
+  "v9quick": false
+ },
+ "versions": {
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "cryptography": "50.0.1",
+  "unicorn": "2.1.4",
+  "capstone": "5.0.7",
+  "sklearn": "1.9.1"
+ },
+ "python": "3.13.18",
+ "data": {
+  "original raw CRPs": {
+   "attack": "Bradley-Terry",
+   "attack_acc": {
+    "500": 0.9575833333333333,
+    "2000": 0.9735
+   },
+   "ber_noise": 0.02516666666666667,
+   "ber_env": 0.10933333333333335,
+   "tau": 23,
+   "forgery_after_q_bits": 0.9999999999999402,
+   "usable": false
+  },
+  "secret pin relabelling": {
+   "attack": "Bradley-Terry",
+   "attack_acc": {
+    "500": 0.9605833333333335,
+    "2000": 0.973
+   },
+   "ber_noise": 0.02041666666666667,
+   "ber_env": 0.10391666666666667,
+   "tau": 22,
+   "forgery_after_q_bits": 0.9999999999992609,
+   "usable": false
+  },
+  "XOR of 2 comparisons": {
+   "attack": "structure-aware 2-XOR model",
+   "attack_acc": {
+    "500": 0.93425,
+    "2000": 0.9516666666666667
+   },
+   "ber_noise": 0.04616666666666667,
+   "ber_env": 0.19416666666666668,
+   "tau": 36,
+   "forgery_after_q_bits": 1.0,
+   "usable": false
+  },
+  "XOR of 4 comparisons": {
+   "attack": "structure-aware 4-XOR model",
+   "attack_acc": {
+    "500": 0.7004166666666668,
+    "2000": 0.926
+   },
+   "ber_noise": 0.08091666666666668,
+   "ber_env": 0.299,
+   "tau": 51,
+   "forgery_after_q_bits": 1.0,
+   "usable": false
+  },
+  "DNL-COM (feedback + 3-XOR)": {
+   "attack": "structure-aware 3-XOR model",
+   "attack_acc": {
+    "500": 0.9218333333333333,
+    "2000": 0.9358333333333334
+   },
+   "ber_noise": 0.20524739583333332,
+   "ber_env": null,
+   "note": "BER from single measurements (as in N3); environment not evaluated",
+   "tau": 37,
+   "forgery_after_q_bits": 0.9999999999999993,
+   "usable": false
+  },
+  "stateful (each pair used once)": {
+   "attack": "Bradley-Terry on earlier sessions",
+   "lifetime_sessions": 3,
+   "attack_acc_last_session": 0.9270833333333334,
+   "ber_noise": 0.02516666666666667,
+   "ber_env": 0.10933333333333335,
+   "tau": 23,
+   "forgery_after_q_bits": 0.9999827609620427,
+   "usable": false
+  },
+  "key-based (HKDF/HMAC, anchored helper)": {
+   "attack": "no CRPs exposed; HMAC forgery",
+   "attack_acc": null,
+   "forgery_after_q_bits": 0.0,
+   "ber_noise": null,
+   "ber_env": null,
+   "usable": true,
+   "note": "reliability = key failure from the keyfinal stage; security = N5 with helper anchor + N6"
+  }
+ }
+}
