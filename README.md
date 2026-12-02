@@ -1,8 +1,7 @@
 
 # GPIO SCHMITT-TRIGGER PHYSICAL UNCLONABLE FUNCTION (PUF)
 
-> **Domain:** Hardware Security | Physical Unclonable Functions | Embedded Systems | FPGA | Computational Modelling
-
+> **Domain:** Hardware Security | Physical Unclonable Functions 
 ---
 
 ## Overview
@@ -35,7 +34,7 @@ The computational study is designed to reproduce and investigate published behav
 
 ## Key Contributions
 
-- Developed a paper-calibrated computational model of a GPIO Schmitt-trigger PUF.
+- Developed a calibrated computational model of a GPIO Schmitt-trigger PUF.
 - Implemented RC oscillation and Schmitt-trigger threshold modelling.
 - Reproduced and evaluated published PUF measurements using computational experiments.
 - Investigated device-to-device and pin-to-pin variations.
@@ -188,10 +187,6 @@ GPIO-SCHMITT-TRIGGER-PUF/
 │   │   ├── scripts/
 │   │   └── sim/
 │   │
-│   └── rp2040/
-│       ├── main.c
-│       ├── relax.pio
-│       └── CMakeLists.txt
 │
 ├── embedded/
 │   ├── common/
