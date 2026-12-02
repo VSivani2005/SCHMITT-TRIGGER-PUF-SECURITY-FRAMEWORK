@@ -6,27 +6,19 @@
 
 Physical Unclonable Functions (PUFs) are hardware security primitives that exploit inherent manufacturing variations in electronic circuits to generate unique device-dependent responses.
 
-This project implements and studies a GPIO-based Schmitt-trigger PUF architecture based on the research paper:
+This project implements and studies a GPIO-based Schmitt-trigger PUF architecture based on the research paper published in IEEE Access (2025).
 
-**"Novel Physical Unclonable Function Implementation for Microcontrollers and Field Programmable Gate Arrays"**
+The architecture exploits variations in the hysteresis threshold voltages of Schmitt triggers available in GPIO interfaces. These variations produce different oscillation periods, which are compared to generate unique Challenge-Response Pairs (CRPs).
 
-Published in IEEE Access, Volume 13, 2025.
-
-The proposed architecture exploits variations in the hysteresis threshold voltages of Schmitt triggers available in GPIO interfaces. These variations produce different oscillation periods, which are compared to generate unique challenge-response pairs (CRPs).
-
-The project focuses on understanding the physical operating principle, developing a computational model, evaluating PUF performance, investigating security properties and providing an FPGA RTL implementation.
+The project combines physical modelling, computational experimentation, PUF performance evaluation, security analysis and FPGA RTL implementation.
 
 ## 2. Research Reference
 
 **Base Paper:** Novel Physical Unclonable Function Implementation for Microcontrollers and Field Programmable Gate Arrays
 
-**Authors:** Marco Grossi, Martin Omaña, Cecilia Metra and Andrea Acquaviva.
-
 **Journal:** IEEE Access, Volume 13, 2025.
 
 **DOI:** https://doi.org/10.1109/ACCESS.2025.3555438
-
-The implementation follows the operating principle and mathematical model described in the reference paper, with additional computational analysis and security investigations.
 
 ## 3. Working Principle
 
@@ -34,11 +26,11 @@ The proposed PUF architecture uses the inherent differences in the upper and low
 
 The operating principle consists of the following stages:
 
-1. **RC Oscillator Formation:** Multiple GPIO input pins are connected to a common RC network consisting of an external resistor and capacitor.
+1. **RC Oscillator Formation:** GPIO pins are connected to an RC network consisting of an external resistor and capacitor.
 
-2. **Schmitt Trigger Operation:** Each selected GPIO pin has its own Schmitt trigger characteristics. Its upper and lower switching thresholds determine the charging and discharging behaviour of the capacitor.
+2. **Schmitt Trigger Operation:** Each selected GPIO pin has its own Schmitt trigger characteristics.
 
-3. **Oscillation Generation:** The selected Schmitt trigger and GPIO output driver form an astable oscillator through feedback.
+3. **Oscillation Generation:** The selected Schmitt trigger and GPIO output driver form an oscillator through feedback.
 
 4. **Period Measurement:** The oscillation period associated with each selected GPIO pin is measured using a clock-driven counter.
 
@@ -54,17 +46,18 @@ R(i,j) = 0, otherwise.
 
 Here, P(i) and P(j) represent the measured oscillation periods of two selected GPIO pins.
 
-By combining multiple comparison bits, a device-specific response is generated.
+By combining multiple comparison bits, a device-dependent response is generated.
 
 ## 4. Project Architecture
 
-The project is organised into the following major components.
+The project consists of four major components.
 
 ### A. Physical PUF Modelling
 
 The computational model represents the behaviour of GPIO Schmitt-trigger oscillators using the RC charging and discharging equations described in the reference paper.
 
 It incorporates:
+
 - Schmitt trigger threshold variations.
 - RC oscillator period modelling.
 - Device and pin-dependent variations.
@@ -75,20 +68,21 @@ It incorporates:
 
 ### B. PUF Performance Evaluation
 
-The PUF response data are analysed using standard performance metrics:
+The generated responses are analysed using the following metrics:
 
 | Metric | Purpose |
 |---|---|
-| Uniqueness | Measures the difference between responses of different devices |
-| Uniformity | Measures the proportion of 1s and 0s in the responses |
-| Randomness | Evaluates response unpredictability based on uniformity |
-| Steadiness | Measures response consistency under repeated identical conditions |
-| Reliability | Measures response consistency under changing operating conditions |
-| Minimum Entropy | Evaluates the unpredictability of response bits across devices |
+| Uniqueness | Measures differences between responses of different devices |
+| Uniformity | Measures the proportion of 1s and 0s |
+| Randomness | Evaluates response-bit distribution |
+| Steadiness | Measures consistency under repeated identical conditions |
+| Reliability | Evaluates consistency under changing operating conditions |
+| Minimum Entropy | Evaluates response unpredictability across devices |
 
 ### C. Security Analysis
 
-Additional security investigations examine:
+Additional investigations examine:
+
 - Challenge-response predictability.
 - Machine-learning-based response prediction.
 - Response correlation and transitivity.
@@ -102,13 +96,14 @@ Additional security investigations examine:
 The project also includes a Verilog-based FPGA implementation.
 
 The RTL architecture contains:
+
 - UART receiver and transmitter.
 - UART command controller.
 - GPIO pin-selection multiplexer.
 - Period measurement module.
 - Top-level PUF integration.
 - FPGA constraints and build scripts.
-- RTL simulation testbench.
+- RTL simulation testbenches.
 
 The FPGA implementation provides the digital control and measurement architecture required to operate the PUF.
 
@@ -124,152 +119,36 @@ The FPGA implementation provides the digital control and measurement architectur
 | Data Analysis | Pandas |
 | Visualisation | Matplotlib, Streamlit |
 | Testing | Pytest |
-| Embedded Analysis | ARM Cortex-M0+ emulation |
 | Communication | UART |
 
 ## 6. Repository Structure
 
 ```text
-pufkit/          - PUF modelling, metrics, response processing
-twin/            - Physical modelling, calibration and experiments
-hardware_ready/  - FPGA RTL, constraints and implementation scripts
-results/         - Generated results, figures and analysis reports
-tests/           - Software validation and testing
-docs/            - Methodology and hardware documentation
-```
-
-## 7. Experimental and Computational Results
-
-The computational study evaluates the proposed PUF architecture using a paper-calibrated model.
-
-The following results are obtained from the final simulation report:
-
-| Performance Metric | Reference Paper | Computational Model |
-|---|---:|---:|
-| Uniqueness | 49.75% | 52.12% |
-| Uniformity | Approximately 50% | 49.89–50.34% |
-| Randomness | At least 99.73% | 99.03% |
-| Steadiness (1000 measurements) | 99.33% average | 99.10% |
-| Minimum Entropy | 0.56 | 0.593 |
-
-Additional analysis includes:
-
-- Validation against published experimental measurements.
-- Evaluation of temperature-dependent behaviour.
-- RC oscillator characterisation.
-- Challenge-response security analysis.
-- Machine learning attack evaluation.
-- Robust key-generation investigations.
-- Helper-data security analysis.
-- Embedded implementation cost estimation.
-
-The complete computational results and supporting figures are available in the `results/` directory.
-
-**Important:** The computational model is calibrated against measurements reported in the reference paper. The model-generated results are simulations and must not be interpreted as new physical FPGA measurements. Embedded performance figures are also based on emulation rather than physical-device benchmarking.
-
-## 8. Running the Software
-
-### Prerequisites
-
-- Python 3.10 or later.
-- pip package manager.
-- Git.
-
-### Step 1: Clone the Repository
-
-```bash
-git clone https://github.com/USERNAME/REPOSITORY-NAME.git
-cd REPOSITORY-NAME
-```
-
-### Step 2: Create a Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-Activate it on Windows:
-
-```powershell
-.venv\Scripts\Activate.ps1
-```
-
-### Step 3: Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Step 4: Run Tests
-
-```bash
-python -m pytest -q tests
-```
-
-### Step 5: Run the Computational Model
-
-For a quick execution:
-
-```bash
-python -m twin.run_all --quick
-```
-
-For the complete computational study:
-
-```bash
-python -m twin.run_all
-```
-
-The full execution involves multiple stages and can take considerably longer than the quick run.
-
-### Step 6: View Results
-
-Open the generated reports and figures inside the `results/` directory.
-
-If the optional Streamlit dashboard and its complete supporting results are included:
-
-```bash
-streamlit run dashboard/app.py
-```
-
-## 9. FPGA Implementation
-
-The FPGA source code is available under:
-
-`hardware_ready/fpga/`
-
-It contains the Verilog RTL modules, FPGA pin constraints, simulation testbench and Vivado implementation scripts.
-
-The target FPGA is the Xilinx Artix-7 XC7A35T on the Digilent Basys 3 development board.
-
-The reference paper uses an external 22 kΩ resistor and 1 nF capacitor for its RC oscillator implementation.
-
-The FPGA source files provide the digital control, GPIO selection, period measurement and UART communication functionality.
-
-Physical hardware measurements and validation should be reported separately from computational simulation results.
-
-## 10. Limitations
-
-- The computational model is calibrated using the experimental data published in the reference paper.
-- Several physical parameters are not independently measured and therefore require assumptions and sensitivity analysis.
-- Simulation results do not establish the performance of a physical PUF implementation.
-- FPGA RTL availability does not, by itself, demonstrate successful physical validation.
-- Further multi-board hardware measurements are required to establish the real-device performance and robustness of the implementation.
-
-## 11. Conclusion
-
-This project investigates the implementation and security characteristics of a GPIO Schmitt-trigger-based Physical Unclonable Function.
-
-It combines physical modelling, computational experimentation, PUF performance evaluation, security analysis and FPGA RTL development into a unified research-oriented implementation.
-
-The work provides a foundation for studying low-cost hardware authentication architectures that exploit inherent electrical variations in GPIO interfaces.
-
-## 12. Reference
-
-Grossi, M., Omaña, M., Metra, C., and Acquaviva, A., "Novel Physical Unclonable Function Implementation for Microcontrollers and Field Programmable Gate Arrays," IEEE Access, vol. 13, 2025.
-
-https://doi.org/10.1109/ACCESS.2025.3555438
-
----
-
-**Project Focus:** Hardware Security | Physical Unclonable Functions | FPGA Design | Verilog HDL | Embedded Systems | Python-Based Analysis
+GPIO-SCHMITT-TRIGGER-PUF/
+│
+├── README.md
+├── requirements.txt
+│
+├── pufkit/
+│   └── PUF modelling, metrics and response processing
+│
+├── twin/
+│   └── Physical modelling, calibration and experiments
+│
+├── hardware_ready/
+│   └── FPGA RTL, constraints and implementation scripts
+│
+├── results/
+│   ├── REPORT.md
+│   ├── claims.md
+│   ├── evidence_audit.md
+│   ├── numbers.json
+│   ├── figures/
+│   └── selected_results/
+│
+├── tests/
+│   └── Software validation and testing
+│
+└── docs/
+    ├── METHODS.md
+    └── HARDWARE_FPGA.md
