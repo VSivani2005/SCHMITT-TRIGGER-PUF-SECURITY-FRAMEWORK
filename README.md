@@ -233,28 +233,10 @@ GPIO-SCHMITT-TRIGGER-PUF/
 │   ├── check_paper.py
 │   └── verify_noise_ratio.py
 │
-├── docs/
-│   ├── PROJECT_PLAN.md
-│   ├── METHODS.md
-│   ├── RELATED_WORK.md
-│   ├── LITERATURE_REVIEW.md
-│   └── SUBMISSION_CHECK.md
-│
-├── paper/
-│   ├── main.tex
-│   ├── main.pdf
-│   ├── authors.tex
-│   └── refs.bib
 │
 ├── validation_runs/
-│
-├── requirements.txt
 ├── requirements-lock.txt
-├── Dockerfile
 ├── README.md
-└── .github/
-    └── workflows/
-        └── ci.yml
 ```
 
 ---
@@ -524,12 +506,10 @@ The computational model is calibrated against published experimental measurement
 
 The following distinctions are important:
 
-- **Published evidence:** Measurements and findings reported in the reference paper.
 - **Calibrated or reproduced evidence:** Computational results derived from or compared against published measurements.
 - **Conditional predictions:** Model-based predictions that depend on physical parameters not fully constrained by published measurements.
 - **Hardware validation:** Physical characterization required to establish agreement between the model and real devices.
-
-The FPGA RTL implementation is available for further experimentation, but physical validation remains ongoing.
+-The FPGA RTL implementation is available for further experimentation, but physical validation remains ongoing.
 
 ---
 
