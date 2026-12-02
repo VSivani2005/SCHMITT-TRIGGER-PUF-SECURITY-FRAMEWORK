@@ -1,620 +1,275 @@
-# SCHMITT-TRIGGER PUF SECURITY FRAMEWORK
+# GPIO SCHMITT-TRIGGER PHYSICAL UNCLONABLE FUNCTION (PUF)
 
-## Physics-Informed Analysis, Structural Cryptanalysis, Reliability Evaluation, and Lightweight Firmware Hardening of GPIO-Based Physical Unclonable Functions
+### A Research-Based Implementation, Modelling and Security Analysis
 
 ## 1. Project Overview
 
-This project presents a comprehensive software-based research framework for the modelling, analysis, validation, and security evaluation of Schmitt-trigger-based Physical Unclonable Functions (PUFs).
-
-The framework is based on the research paper:
-
-**"Novel PUF Implementation for Microcontrollers and Field Programmable Gate Arrays" — IEEE Access, 2025.**
-
-The project investigates the behaviour of Schmitt-trigger-based RC oscillators and their application in generating challenge-response pairs (CRPs) for device identification and authentication.
-
-The implementation extends beyond basic PUF response generation by incorporating physics-informed oscillator modelling, virtual device variation, experimental calibration, structural cryptanalysis, reliability analysis, entropy evaluation, helper-data security analysis, authentication, and embedded firmware hardening.
-
-The framework also includes statistical validation tools, reproducibility checks, research evidence tracking, and interactive dashboards for examining experimental outputs.
-
-The primary objective is to establish a complete software-based research and analysis environment for studying the performance and security characteristics of Schmitt-trigger-based PUF architectures before physical hardware validation.
-
-## 2. Research Objectives
-
-The main objectives of this project are:
-
-- Develop a physics-informed model of Schmitt-trigger-based RC oscillators.
-- Model oscillator and device-level variations.
-- Generate challenge-response pairs using pairwise oscillator comparisons.
-- Investigate PUF uniqueness and response uniformity.
-- Evaluate response reliability under environmental variations.
-- Analyse response stability and error probabilities.
-- Investigate the structural security of the generated PUF responses.
-- Evaluate helper-data leakage and associated security risks.
-- Study entropy-based key generation and authentication.
-- Perform calibration and predictive validation against published research data.
-- Investigate statistical uncertainty and parameter identifiability.
-- Develop lightweight firmware-hardening and embedded-analysis components.
-- Provide interactive dashboards for research exploration and result interpretation.
-- Maintain reproducible experiments and traceable research evidence.
-
-## 3. System Architecture
-
-The framework is organised into multiple interconnected research and analysis components.
-
-The overall workflow is:
-
-```text
-          Schmitt-Trigger PUF Model
-                     |
-                     v
-          Physics-Informed Modelling
-                     |
-                     v
-          Oscillator Period Estimation
-                     |
-                     v
-          Challenge-Response Generation
-                     |
-                     v
-          Virtual Device Population
-                     |
-          +----------+----------+
-          |                     |
-          v                     v
-   PUF Characterisation   Reliability Analysis
-          |                     |
-          v                     v
-   Uniqueness Analysis    Environmental Effects
-   Uniformity Analysis    Response Stability
-   Randomness Analysis    Error Probability
-          |                     |
-          +----------+----------+
-                     |
-                     v
-             Security Analysis
-                     |
-          +----------+----------+
-          |                     |
-          v                     v
-    Structural Attacks    Helper-Data Analysis
-          |                     |
-          +----------+----------+
-                     |
-                     v
-          Entropy and Key Generation
-                     |
-                     v
-          Authentication Analysis
-                     |
-                     v
-       Statistical Validation and Audit
-                     |
-                     v
-          Results and Evidence Storage
-                     |
-                     v
-             Interactive Dashboards
-```
-
-The framework separates the physical modelling, experimental analysis, security evaluation, validation, and visualisation components to support independent examination of the research results.
-
-## 4. Repository Structure
-
-The repository is organised into separate directories for modelling, security analysis, experimental results, validation, embedded implementation, and documentation.
-
-```text
-SCHMITT-TRIGGER-PUF-SECURITY-FRAMEWORK/
-│
-├── twin/
-│   └── Physics-informed modelling and experimental pipeline
-│
-├── pufkit/
-│   └── PUF analysis and security-related components
-│
-├── dashboard/
-│   ├── app.py
-│   └── app_expert.py
-│
-├── results/
-│   ├── Experimental result files
-│   ├── Calibration outputs
-│   ├── Validation outputs
-│   ├── Security analysis outputs
-│   ├── Statistical diagnostic outputs
-│   ├── CSV datasets
-│   ├── JSON reports
-│   ├── Visualisations
-│   ├── MANIFEST.json
-│   ├── lineage.json
-│   ├── evidence_audit.json
-│   └── claims.md
-│
-├── tests/
-│   └── Automated software tests
-│
-├── tools/
-│   ├── validate_all.py
-│   ├── verify_repro.py
-│   ├── reproduce_full.py
-│   └── check_paper.py
-│
-├── embedded/
-│   └── Embedded firmware and analysis components
-│
-├── hardware_ready/
-│   └── Hardware-oriented RTL and firmware source
-│
-├── docs/
-│   └── Project documentation
-│
-├── paper/
-│   └── Research manuscript and supporting material
-│
-├── validation_runs/
-│   └── Validation reports and execution summaries
-│
-├── .github/
-│   └── Repository workflow configuration
-│
-├── requirements.txt
-├── requirements-lock.txt
-├── Dockerfile
-└── README.md
-```
-
-The `results/` directory contains the stored experimental outputs and supporting evidence. The `dashboard/` directory contains the guided and expert interfaces used to examine the project.
-
-## 5. Physical Modelling and PUF Response Generation
-
-The framework models the behaviour of Schmitt-trigger-based RC oscillators using their charging and discharging characteristics.
-
-The oscillation period depends on the resistance, capacitance, supply voltage, and Schmitt-trigger threshold voltages.
-
-### 5.1 Schmitt-Trigger Threshold Modelling
+Physical Unclonable Functions (PUFs) are hardware security primitives that exploit inherent manufacturing variations in electronic circuits to generate unique device-dependent responses.
 
-The model incorporates variations in the upper and lower Schmitt-trigger thresholds.
+This project implements and studies a GPIO-based Schmitt-trigger PUF architecture based on the research paper:
 
-These variations represent differences in oscillator characteristics and contribute to the simulated device-specific behaviour.
+**"Novel Physical Unclonable Function Implementation for Microcontrollers and Field Programmable Gate Arrays"**
 
-The model uses threshold variation parameters to represent the differences between individual oscillator instances.
+Published in IEEE Access, Volume 13, 2025.
 
-### 5.2 RC Oscillator Period Model
+The proposed architecture exploits variations in the hysteresis threshold voltages of Schmitt triggers available in GPIO interfaces. These variations produce different oscillation periods, which are compared to generate unique challenge-response pairs (CRPs).
 
-The oscillator period is calculated using the RC-based relationship described in the reference paper.
+The project focuses on understanding the physical operating principle, developing a computational model, evaluating PUF performance, investigating security properties and providing an FPGA RTL implementation.
 
-The model uses:
+## 2. Research Reference
 
-```text
-P_i = RC × ln(
-       [V_iH × (V_DD - V_iL)]
-       /
-       [V_iL × (V_DD - V_iH)]
-      )
-```
+**Base Paper:** Novel Physical Unclonable Function Implementation for Microcontrollers and Field Programmable Gate Arrays
 
-Where:
+**Authors:** Marco Grossi, Martin Omaña, Cecilia Metra and Andrea Acquaviva.
 
-- `P_i` represents the oscillation period of oscillator i.
-- `R` represents resistance.
-- `C` represents capacitance.
-- `V_DD` represents the supply voltage.
-- `V_iH` represents the upper Schmitt-trigger threshold.
-- `V_iL` represents the lower Schmitt-trigger threshold.
+**Journal:** IEEE Access, Volume 13, 2025.
 
-This equation provides the basis for calculating oscillator periods within the software model.
+**DOI:** https://doi.org/10.1109/ACCESS.2025.3555438
 
-### 5.3 Challenge-Response Generation
+The implementation follows the operating principle and mathematical model described in the reference paper, with additional computational analysis and security investigations.
 
-The PUF response is generated by comparing the oscillation periods of two selected oscillators.
+## 3. Working Principle
 
-For oscillators i and j:
+The proposed PUF architecture uses the inherent differences in the upper and lower hysteresis thresholds of GPIO Schmitt triggers.
 
-```text
-R_ij = 1, if P_i > P_j
-R_ij = 0, if P_i <= P_j
-```
+The operating principle consists of the following stages:
 
-The resulting comparison bits form the PUF response.
+1. **RC Oscillator Formation:** Multiple GPIO input pins are connected to a common RC network consisting of an external resistor and capacitor.
 
-Different oscillator selections produce different challenges, and the corresponding comparison results generate the challenge-response pairs.
+2. **Schmitt Trigger Operation:** Each selected GPIO pin has its own Schmitt trigger characteristics. Its upper and lower switching thresholds determine the charging and discharging behaviour of the capacitor.
 
-### 5.4 Virtual Device Modelling
+3. **Oscillation Generation:** The selected Schmitt trigger and GPIO output driver form an astable oscillator through feedback.
 
-The framework uses virtual devices to investigate the behaviour of a PUF population.
+4. **Period Measurement:** The oscillation period associated with each selected GPIO pin is measured using a clock-driven counter.
 
-Each virtual device contains modelled oscillator characteristics, allowing the framework to study variations between devices and evaluate the resulting PUF performance.
+5. **Challenge Selection:** An input challenge selects pairs of GPIO pins whose oscillation periods must be compared.
 
-The virtual device population is used for software experiments and does not represent physically measured FPGA boards.
+6. **Response Generation:** The measured periods are compared to generate one response bit.
 
-## 6. Experimental and Research Modules
+The response bit is defined as:
 
-The project contains multiple modules for characterising PUF behaviour and investigating its reliability and security.
+R(i,j) = 1, if P(i) > P(j)
 
-### 6.1 PUF Characterisation
+R(i,j) = 0, otherwise.
 
-The characterisation module evaluates the fundamental performance properties of the generated PUF responses.
+Here, P(i) and P(j) represent the measured oscillation periods of two selected GPIO pins.
 
-It includes:
+By combining multiple comparison bits, a device-specific response is generated.
 
-- Uniqueness analysis.
-- Uniformity analysis.
-- Randomness analysis.
-- Minimum entropy evaluation.
-- Challenge-response examination.
-- Device-level response comparison.
+## 4. Project Architecture
 
-### 6.2 Environmental and Reliability Analysis
+The project is organised into the following major components.
 
-The environmental analysis module investigates how operating conditions affect the generated PUF responses.
+### A. Physical PUF Modelling
 
-It includes:
+The computational model represents the behaviour of GPIO Schmitt-trigger oscillators using the RC charging and discharging equations described in the reference paper.
 
-- Temperature-related response variation.
-- Response steadiness.
-- Repeated measurement analysis.
-- Error probability evaluation.
-- Reliability under different operating conditions.
-- Lifecycle failure analysis.
+It incorporates:
+- Schmitt trigger threshold variations.
+- RC oscillator period modelling.
+- Device and pin-dependent variations.
+- Measurement noise.
+- Temperature-dependent behaviour.
+- Supply voltage variations.
+- Ageing-related assumptions.
 
-### 6.3 Structural Cryptanalysis
+### B. PUF Performance Evaluation
 
-The security analysis module investigates potential weaknesses in the structure of the generated PUF responses.
+The PUF response data are analysed using standard performance metrics:
 
-It includes:
-
-- Structural response analysis.
-- Challenge-response relationship examination.
-- Attack-oriented analysis.
-- Security evaluation of the modelled PUF architecture.
-
-### 6.4 Helper-Data Security
-
-The helper-data analysis module investigates the security implications of information exposed during helper-data-based PUF operations.
-
-It examines the relationship between helper data, response information, and potential leakage.
-
-### 6.5 Entropy and Key Generation
-
-The key-generation module investigates the use of PUF responses as a source of security-related information.
-
-It includes:
-
-- Response entropy analysis.
-- Conditional key entropy evaluation.
-- Minimum entropy examination.
-- Key-generation-related analysis.
-- Security assessment of the generated information.
-
-### 6.6 Authentication Analysis
-
-The authentication components investigate the use of PUF responses for device identification and verification.
-
-The framework includes authentication-oriented analysis to examine how generated responses can support device recognition.
-
-### 6.7 Embedded Implementation
-
-The embedded components provide hardware-oriented and firmware-related source material for exploring lightweight PUF implementation and security hardening.
-
-These components include embedded firmware analysis and hardware-ready implementation sources.
-
-## 7. Statistical Validation and Model Evaluation
-
-The framework includes statistical validation components to evaluate the reliability of the modelling assumptions and the consistency of the research outputs.
-
-### 7.1 Published-Value Reproduction
-
-The calibration process compares model outputs against published measurements from the reference study.
-
-This provides a basis for examining how closely the software model reproduces the reported behaviour.
-
-### 7.2 Held-Out Predictive Validation
-
-The framework includes predictive validation using held-out data.
-
-This is intended to examine whether the calibrated model can predict observations that were not directly used during calibration.
-
-### 7.3 Simulation-Based Calibration
-
-Simulation-based calibration is included to investigate the statistical behaviour of the model and its parameter estimation process.
-
-### 7.4 Parameter Recovery
-
-Parameter recovery analysis examines whether the model can recover known parameter values under simulated conditions.
-
-### 7.5 Bayesian Model Comparison
-
-The framework includes Bayesian model comparison to investigate alternative model assumptions and their relative support.
-
-### 7.6 Posterior Diagnostics
-
-Statistical diagnostics include:
-
-- Posterior predictive checks.
-- Convergence examination.
-- R-hat diagnostics.
-- Effective sample size (ESS).
-- Parameter uncertainty analysis.
-- Parallel tempering.
-- Statistical uncertainty evaluation.
-
-These components provide additional evidence for examining the quality and consistency of the statistical modelling process.
-
-## 8. Results and Research Evidence
-
-The project stores experimental results, validation outputs, and research evidence in the `results/` directory.
-
-The stored outputs include:
-
-- Stage-wise JSON results.
-- Experimental CSV datasets.
-- Calibration results.
-- Predictive validation outputs.
-- Security analysis results.
-- Bayesian statistical diagnostics.
-- Visualisation files.
-- Research claims and evidence records.
-- Result manifests.
-- Experimental lineage information.
-- Evidence audit information.
-
-### 8.1 Evidence Classification
-
-The framework uses evidence classifications to distinguish different levels of research support.
-
-The classifications include:
-
-| Classification | Description |
+| Metric | Purpose |
 |---|---|
-| S | Simulation-based evidence |
-| C | Calibration-related evidence |
-| P | Published-data-related evidence |
+| Uniqueness | Measures the difference between responses of different devices |
+| Uniformity | Measures the proportion of 1s and 0s in the responses |
+| Randomness | Evaluates response unpredictability based on uniformity |
+| Steadiness | Measures response consistency under repeated identical conditions |
+| Reliability | Measures response consistency under changing operating conditions |
+| Minimum Entropy | Evaluates the unpredictability of response bits across devices |
 
-The `claims.md` file provides a record of research claims and their associated evidence.
+### C. Security Analysis
 
-### 8.2 Result Provenance
+Additional security investigations examine:
+- Challenge-response predictability.
+- Machine-learning-based response prediction.
+- Response correlation and transitivity.
+- Helper-data manipulation.
+- Replay and authentication attacks.
+- Key generation and reconstruction.
+- Countermeasures for helper-data attacks.
 
-The project includes files that support result traceability and provenance.
+### D. FPGA RTL Implementation
 
-| File | Purpose |
+The project also includes a Verilog-based FPGA implementation.
+
+The RTL architecture contains:
+- UART receiver and transmitter.
+- UART command controller.
+- GPIO pin-selection multiplexer.
+- Period measurement module.
+- Top-level PUF integration.
+- FPGA constraints and build scripts.
+- RTL simulation testbench.
+
+The FPGA implementation provides the digital control and measurement architecture required to operate the PUF.
+
+## 5. Technologies Used
+
+| Category | Technologies |
 |---|---|
-| `MANIFEST.json` | Records result information and associated metadata |
-| `lineage.json` | Tracks experimental result lineage |
-| `evidence_audit.json` | Records evidence-related audit information |
-| `claims.md` | Documents research claims and supporting evidence |
+| Programming | Python, C |
+| Hardware Description | Verilog HDL |
+| FPGA Platform | Digilent Basys 3, Xilinx Artix-7 |
+| FPGA Development | Xilinx Vivado |
+| Numerical Analysis | NumPy, SciPy |
+| Data Analysis | Pandas |
+| Visualisation | Matplotlib, Streamlit |
+| Testing | Pytest |
+| Embedded Analysis | ARM Cortex-M0+ emulation |
+| Communication | UART |
 
-The stored results are intended to support examination of the experiments without requiring immediate regeneration of the complete research pipeline.
+## 6. Repository Structure
 
-## 9. Interactive Dashboards
-
-The project includes two Streamlit dashboards for exploring the research framework.
-
-### 9.1 Guided Dashboard
-
-The guided dashboard is designed to provide a structured overview of the main research components.
-
-Run it using:
-
-```bash
-python -m streamlit run dashboard/app.py
+```text
+pufkit/          - PUF modelling, metrics, response processing
+twin/            - Physical modelling, calibration and experiments
+hardware_ready/  - FPGA RTL, constraints and implementation scripts
+results/         - Generated results, figures and analysis reports
+tests/           - Software validation and testing
+docs/            - Methodology and hardware documentation
 ```
 
-The guided dashboard includes five main areas:
+## 7. Experimental and Computational Results
 
-1. **Matches the Paper** – Examines the relationship between the model and 42 published values.
-2. **Predicts Unseen Data** – Explores predictive behaviour using unseen data.
-3. **Paper Inconsistency** – Examines noise-ratio-related inconsistencies across boards.
-4. **Operating Conditions** – Investigates lifecycle failures and operating-point behaviour.
-5. **Security and Key** – Examines helper-data attacks and conditional key entropy.
+The computational study evaluates the proposed PUF architecture using a paper-calibrated model.
 
-### 9.2 Expert Dashboard
+The following results are obtained from the final simulation report:
 
-The expert dashboard provides a more detailed research-oriented interface.
+| Performance Metric | Reference Paper | Computational Model |
+|---|---:|---:|
+| Uniqueness | 49.75% | 52.12% |
+| Uniformity | Approximately 50% | 49.89–50.34% |
+| Randomness | At least 99.73% | 99.03% |
+| Steadiness (1000 measurements) | 99.33% average | 99.10% |
+| Minimum Entropy | 0.56 | 0.593 |
 
-Run it using:
+Additional analysis includes:
 
-```bash
-python -m streamlit run dashboard/app_expert.py
-```
+- Validation against published experimental measurements.
+- Evaluation of temperature-dependent behaviour.
+- RC oscillator characterisation.
+- Challenge-response security analysis.
+- Machine learning attack evaluation.
+- Robust key-generation investigations.
+- Helper-data security analysis.
+- Embedded implementation cost estimation.
 
-The expert dashboard contains seven main areas:
+The complete computational results and supporting figures are available in the `results/` directory.
 
-1. Digital Twin.
-2. Calibration.
-3. Environment.
-4. Security.
-5. Key Generation.
-6. Embedded Analysis.
-7. Validation and Evidence.
+**Important:** The computational model is calibrated against measurements reported in the reference paper. The model-generated results are simulations and must not be interpreted as new physical FPGA measurements. Embedded performance figures are also based on emulation rather than physical-device benchmarking.
 
-The expert interface provides access to the more detailed modelling, statistical, security, and validation components.
+## 8. Running the Software
 
-### 9.3 Dashboard Results
+### Prerequisites
 
-The dashboards are designed to examine the stored project outputs and provide interactive views of the research results.
-
-The dashboards also provide visualisations and analysis controls for exploring the available data.
-
-Interactive dashboard exploration should be distinguished from regenerating the underlying experimental datasets.
-
-## 10. Technologies and Dependencies
-
-The project uses multiple software tools and technologies for modelling, numerical analysis, security evaluation, testing, and visualisation.
-
-| Technology | Purpose |
-|---|---|
-| Python | Main software implementation |
-| NumPy | Numerical calculations |
-| SciPy | Scientific and statistical computations |
-| Pandas | Experimental data processing |
-| Matplotlib | Data visualisation |
-| Scikit-learn | Machine learning and analytical components |
-| Cryptography | Cryptographic operations |
-| Streamlit | Interactive research dashboards |
-| Pytest | Automated software testing |
-| Hypothesis | Property-based testing |
-| Unicorn | Firmware emulation |
-| Capstone | Binary and instruction analysis |
-| Verilog | Hardware-oriented RTL implementation |
-| ARM GNU Toolchain | Embedded firmware development |
-
-The repository also includes dependency files for setting up the software environment.
-
-## 11. Installation and Execution
+- Python 3.10 or later.
+- pip package manager.
+- Git.
 
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/USERNAME/REPOSITORY-NAME.git
+cd REPOSITORY-NAME
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with the actual GitHub repository URL.
-
-### Step 2: Navigate to the Project
+### Step 2: Create a Virtual Environment
 
 ```bash
-cd SCHMITT-TRIGGER-PUF-SECURITY-FRAMEWORK
+python -m venv .venv
 ```
 
-### Step 3: Create a Virtual Environment
-
-For Windows:
+Activate it on Windows:
 
 ```powershell
-python -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
-For Linux or macOS:
+### Step 3: Install Dependencies
 
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-### Step 4: Install Dependencies
-
-Install the general project dependencies:
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-The repository also includes `requirements-lock.txt` for the locked dependency environment.
-
-### Step 5: Run Automated Tests
+### Step 4: Run Tests
 
 ```bash
 python -m pytest -q tests
 ```
 
-### Step 6: Run Validation
+### Step 5: Run the Computational Model
+
+For a quick execution:
 
 ```bash
-python tools/validate_all.py
+python -m twin.run_all --quick
 ```
 
-For a faster validation run:
+For the complete computational study:
 
 ```bash
-python tools/validate_all.py --fast
+python -m twin.run_all
 ```
 
-The validation tool generates a summary under `validation_runs/`.
+The full execution involves multiple stages and can take considerably longer than the quick run.
 
-### Step 7: Verify Reproducibility
+### Step 6: View Results
 
-For a smoke verification:
+Open the generated reports and figures inside the `results/` directory.
+
+If the optional Streamlit dashboard and its complete supporting results are included:
 
 ```bash
-python tools/verify_repro.py --smoke
+streamlit run dashboard/app.py
 ```
 
-For a full reproduction workflow:
+## 9. FPGA Implementation
 
-```bash
-python tools/reproduce_full.py
-```
+The FPGA source code is available under:
 
-The full reproduction workflow is computationally intensive and may take several hours.
+`hardware_ready/fpga/`
 
-### Step 8: Run the Guided Dashboard
+It contains the Verilog RTL modules, FPGA pin constraints, simulation testbench and Vivado implementation scripts.
 
-```bash
-python -m streamlit run dashboard/app.py
-```
+The target FPGA is the Xilinx Artix-7 XC7A35T on the Digilent Basys 3 development board.
 
-### Step 9: Run the Expert Dashboard
+The reference paper uses an external 22 kΩ resistor and 1 nF capacitor for its RC oscillator implementation.
 
-```bash
-python -m streamlit run dashboard/app_expert.py
-```
+The FPGA source files provide the digital control, GPIO selection, period measurement and UART communication functionality.
 
-The dashboards can be opened through the local address displayed by Streamlit in the terminal.
+Physical hardware measurements and validation should be reported separately from computational simulation results.
 
-### Important Execution Note
+## 10. Limitations
 
-The repository contains completed experimental results.
+- The computational model is calibrated using the experimental data published in the reference paper.
+- Several physical parameters are not independently measured and therefore require assumptions and sensitivity analysis.
+- Simulation results do not establish the performance of a physical PUF implementation.
+- FPGA RTL availability does not, by itself, demonstrate successful physical validation.
+- Further multi-board hardware measurements are required to establish the real-device performance and robustness of the implementation.
 
-Running the dashboards allows the existing outputs to be explored. However, executing the complete experimental pipeline may regenerate result files.
+## 11. Conclusion
 
-The stored results should therefore be preserved when the objective is only to inspect or demonstrate the existing experiments.
+This project investigates the implementation and security characteristics of a GPIO Schmitt-trigger-based Physical Unclonable Function.
 
-## 12. Hardware-Related Source Code
+It combines physical modelling, computational experimentation, PUF performance evaluation, security analysis and FPGA RTL development into a unified research-oriented implementation.
 
-The repository also contains hardware-oriented source material under the `hardware_ready/` and `embedded/` directories.
+The work provides a foundation for studying low-cost hardware authentication architectures that exploit inherent electrical variations in GPIO interfaces.
 
-These components support further development towards hardware implementation.
+## 12. Reference
 
-The hardware-related material includes:
+Grossi, M., Omaña, M., Metra, C., and Acquaviva, A., "Novel Physical Unclonable Function Implementation for Microcontrollers and Field Programmable Gate Arrays," IEEE Access, vol. 13, 2025.
 
-- FPGA-oriented RTL source code.
-- RP2040 firmware components.
-- Embedded C implementation.
-- Hardware-related analysis and emulation components.
-
-The hardware-ready source is intended to support future implementation and validation work.
-
-The software-generated research results should not be interpreted as measurements obtained from physical FPGA hardware.
-
-## 13. Research Limitations
-
-The current framework has the following limitations:
-
-- The experimental results are generated using a software-based model.
-- The virtual device population does not represent physically measured devices.
-- Calibration is based on published measurements from the reference study.
-- Some model parameters may not be uniquely identifiable from the available published data.
-- Environmental behaviour is evaluated using software modelling assumptions.
-- Embedded implementation components do not establish completed physical hardware validation.
-- The investigated attack scenarios represent the implemented security-analysis scope and do not establish resistance against every possible attack.
-- Physical FPGA measurements are required to establish actual hardware performance and validate the model against real devices.
-
-The framework therefore provides a software-based research and security-analysis environment rather than a completed physical hardware validation.
-
-## 14. Future Work
-
-Future development will focus on:
-
-1. Completing physical FPGA implementation and validation.
-2. Comparing measured oscillator periods with software model predictions.
-3. Evaluating PUF uniqueness across physically measured devices.
-4. Investigating response reliability under real operating conditions.
-5. Expanding structural cryptanalysis and security evaluation.
-6. Improving helper-data security analysis.
-7. Evaluating hardware-backed key generation and authentication.
-8. Further developing lightweight embedded firmware hardening.
-9. Comparing software predictions with experimentally measured hardware data.
-10. Extending the framework with additional validation and reproducibility studies.
-
-## 15. Reference
-
-M. Grossi et al., **"Novel PUF Implementation for Microcontrollers and Field Programmable Gate Arrays,"** IEEE Access, vol. 13, pp. 55970–55983, 2025.
-
-DOI: 10.1109/ACCESS.2025.3555438
-
-This project is developed for academic research involving Schmitt-trigger-based Physical Unclonable Functions, physics-informed software modelling, statistical analysis, hardware security, and embedded-system implementation.
+https://doi.org/10.1109/ACCESS.2025.3555438
 
 ---
 
-**Project:** Schmitt-Trigger PUF Security Framework  
-**Repository:** SCHMITT-TRIGGER-PUF-SECURITY-FRAMEWORK
+**Project Focus:** Hardware Security | Physical Unclonable Functions | FPGA Design | Verilog HDL | Embedded Systems | Python-Based Analysis
